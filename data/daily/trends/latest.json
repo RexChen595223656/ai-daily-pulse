@@ -158,44 +158,44 @@
       {
         "model": "Claude Opus 5.5 (Adaptive Reasoning, Max Effort, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 95.8,
-        "ttft": 479.92
+        "outputSpeed": 96.5,
+        "ttft": 477.23
       },
       {
         "model": "Claude Opus 5.5 (Adaptive Reasoning, Xhigh Effort, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 80.0,
-        "ttft": 41.48
+        "outputSpeed": 80.1,
+        "ttft": 41.16
       },
       {
         "model": "Claude Sonnet 5.5 (Adaptive Reasoning, Max Effort, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 145.2,
-        "ttft": 254.18
+        "outputSpeed": 142.5,
+        "ttft": 286.92
       },
       {
         "model": "Claude Opus 5.5 (Adaptive Reasoning, High Effort, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 76.1,
-        "ttft": 15.53
+        "outputSpeed": 79.6,
+        "ttft": 16.77
       },
       {
         "model": "Claude Fable 5.1 (Adaptive Reasoning, Max Effort, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 69.2,
-        "ttft": 113.7
+        "outputSpeed": 69.0,
+        "ttft": 127.39
       },
       {
         "model": "Claude Fable 5.1 (Adaptive Reasoning, Xhigh Effort, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 61.5,
-        "ttft": 37.37
+        "outputSpeed": 62.9,
+        "ttft": 35.41
       },
       {
         "model": "GPT-6 Astra (Max)",
         "org": "OpenAI",
-        "outputSpeed": 53.7,
-        "ttft": 184.74
+        "outputSpeed": 55.8,
+        "ttft": 192.95
       },
       {
         "model": "Gemini 4 Argon (High)",
@@ -206,14 +206,14 @@
       {
         "model": "GPT-6 Astra (Xhigh)",
         "org": "OpenAI",
-        "outputSpeed": 51.6,
-        "ttft": 74.83
+        "outputSpeed": 51.8,
+        "ttft": 70.89
       },
       {
         "model": "Claude Sonnet 5.5 (Adaptive Reasoning, Xhigh Effort, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 109.2,
-        "ttft": 14.46
+        "outputSpeed": 111.1,
+        "ttft": 14.8
       }
     ]
   },
@@ -284,63 +284,63 @@
     "perf": [
       {
         "model": "Wan 3.0",
-        "elo": 1129,
+        "elo": 1128,
         "rank": 1,
         "org": "Alibaba",
         "type": ""
       },
       {
-        "model": "MiniMax H3 (768p)",
-        "elo": 1118,
+        "model": "MiniMax H3 Max (based on MiniMax H3)",
+        "elo": 1117,
         "rank": 2,
+        "org": "Fal",
+        "type": ""
+      },
+      {
+        "model": "MiniMax H3 (768p)",
+        "elo": 1115,
+        "rank": 3,
         "org": "MiniMax",
         "type": ""
       },
       {
         "model": "Dreamina Seedance 2.5",
-        "elo": 1103,
-        "rank": 3,
+        "elo": 1100,
+        "rank": 4,
         "org": "ByteDance Seed",
         "type": ""
       },
       {
         "model": "FLUX 3",
-        "elo": 1095,
-        "rank": 4,
+        "elo": 1093,
+        "rank": 5,
         "org": "Black Forest Labs",
         "type": ""
       },
       {
         "model": "SkyReels V4",
-        "elo": 1086,
-        "rank": 5,
+        "elo": 1083,
+        "rank": 6,
         "org": "Skywork AI",
         "type": ""
       },
       {
         "model": "Dreamina Seedance 2.0",
-        "elo": 1083,
-        "rank": 6,
+        "elo": 1080,
+        "rank": 7,
         "org": "ByteDance Seed",
         "type": ""
       },
       {
         "model": "Gemini Omni Flash 1.1",
-        "elo": 1071,
-        "rank": 7,
-        "org": "Google",
-        "type": ""
-      },
-      {
-        "model": "Agnes-Video-2.5",
-        "elo": 1052,
+        "elo": 1069,
         "rank": 8,
-        "org": "Sapiens AI",
+        "org": "Google",
         "type": ""
       }
     ],
     "price": [],
     "speed": []
   },
-  "_fetched_at": "2026-10-01T08:06:41.934165+08:00"
+  "_fetched_at": "2026-10-02T08:15:10.152371+08:00"
 }
