@@ -1,4 +1,16 @@
 {
+  "2026-10-04": {
+    "date": "2026-10-04",
+    "highlight": "OpenAI安全负责人离职炮轰公司文化崩坏，AI安全治理再成焦点。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 3,
+      "strategy_count": 3,
+      "tool_count": 4,
+      "policy_count": 2
+    }
+  },
   "2026-10-03": {
     "date": "2026-10-03",
     "highlight": "AI 摘要暂时不可用，请稍后刷新",
@@ -705,18 +717,6 @@
       "strategy_count": 5,
       "tool_count": 5,
       "policy_count": 1
-    }
-  },
-  "2026-07-30": {
-    "date": "2026-07-30",
-    "highlight": "AI巨头齐押注个人智能体，微软Copilot超级应用年内登场，行业加速迈向Agent时代。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 1,
-      "strategy_count": 5,
-      "tool_count": 3,
-      "policy_count": 3
     }
   }
 }
