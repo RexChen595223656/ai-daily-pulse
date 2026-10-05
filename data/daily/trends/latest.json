@@ -158,44 +158,44 @@
       {
         "model": "Claude Opus 5.5 (Max, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 97.3,
-        "ttft": 482.46
+        "outputSpeed": 96.8,
+        "ttft": 449.11
       },
       {
         "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 137.5,
-        "ttft": 261.12
+        "outputSpeed": 138.4,
+        "ttft": 261.06
       },
       {
         "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 77.3,
-        "ttft": 51.19
+        "outputSpeed": 78.5,
+        "ttft": 55.97
       },
       {
         "model": "Claude Opus 5.5 (High, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 72.9,
-        "ttft": 19.52
+        "outputSpeed": 72.7,
+        "ttft": 19.82
       },
       {
         "model": "Claude Fable 5.1 (Max, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 70.2,
-        "ttft": 157.88
+        "outputSpeed": 70.4,
+        "ttft": 137.87
       },
       {
         "model": "Claude Fable 5.1 (Xhigh, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 60.1,
-        "ttft": 37.16
+        "outputSpeed": 60.4,
+        "ttft": 33.04
       },
       {
         "model": "GPT-6 Astra (Max)",
         "org": "OpenAI",
-        "outputSpeed": 55.6,
-        "ttft": 202.53
+        "outputSpeed": 65.1,
+        "ttft": 178.85
       },
       {
         "model": "Gemini 4 Argon (High)",
@@ -206,14 +206,14 @@
       {
         "model": "GPT-6 Astra (Xhigh)",
         "org": "OpenAI",
-        "outputSpeed": 50.9,
-        "ttft": 73.39
+        "outputSpeed": 60.5,
+        "ttft": 72.13
       },
       {
         "model": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 107.6,
-        "ttft": 15.44
+        "outputSpeed": 105.0,
+        "ttft": 13.18
       }
     ]
   },
@@ -284,42 +284,42 @@
     "perf": [
       {
         "model": "Wan 3.0",
-        "elo": 1127,
+        "elo": 1128,
         "rank": 1,
         "org": "Alibaba",
         "type": ""
       },
       {
         "model": "MiniMax H3 (768p)",
-        "elo": 1114,
+        "elo": 1115,
         "rank": 2,
         "org": "MiniMax",
         "type": ""
       },
       {
         "model": "MiniMax H3 Max (based on MiniMax H3)",
-        "elo": 1111,
+        "elo": 1115,
         "rank": 3,
         "org": "Fal",
         "type": ""
       },
       {
         "model": "Dreamina Seedance 2.5",
-        "elo": 1102,
+        "elo": 1100,
         "rank": 4,
         "org": "ByteDance Seed",
         "type": ""
       },
       {
         "model": "FLUX 3",
-        "elo": 1091,
+        "elo": 1090,
         "rank": 5,
         "org": "Black Forest Labs",
         "type": ""
       },
       {
         "model": "SkyReels V4",
-        "elo": 1084,
+        "elo": 1083,
         "rank": 6,
         "org": "Skywork AI",
         "type": ""
@@ -333,7 +333,7 @@
       },
       {
         "model": "Gemini Omni Flash 1.1",
-        "elo": 1070,
+        "elo": 1069,
         "rank": 8,
         "org": "Google",
         "type": ""
@@ -342,5 +342,5 @@
     "price": [],
     "speed": []
   },
-  "_fetched_at": "2026-10-03T08:43:08.112073+08:00"
+  "_fetched_at": "2026-10-05T08:00:36.540859+08:00"
 }
