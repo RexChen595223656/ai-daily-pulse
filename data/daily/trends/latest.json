@@ -159,43 +159,43 @@
         "model": "Claude Opus 5.5 (Max, Default Fallback)",
         "org": "Anthropic",
         "outputSpeed": 96.8,
-        "ttft": 449.11
+        "ttft": 470.12
       },
       {
         "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 138.4,
-        "ttft": 261.06
+        "outputSpeed": 137.5,
+        "ttft": 269.76
       },
       {
         "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 78.5,
-        "ttft": 55.97
+        "outputSpeed": 76.1,
+        "ttft": 64.89
       },
       {
         "model": "Claude Opus 5.5 (High, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 72.7,
-        "ttft": 19.82
+        "outputSpeed": 70.2,
+        "ttft": 17.12
       },
       {
         "model": "Claude Fable 5.1 (Max, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 70.4,
-        "ttft": 137.87
+        "outputSpeed": 69.3,
+        "ttft": 140.45
       },
       {
         "model": "Claude Fable 5.1 (Xhigh, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 60.4,
-        "ttft": 33.04
+        "outputSpeed": 52.5,
+        "ttft": 36.7
       },
       {
         "model": "GPT-6 Astra (Max)",
         "org": "OpenAI",
-        "outputSpeed": 65.1,
-        "ttft": 178.85
+        "outputSpeed": 50.7,
+        "ttft": 205.37
       },
       {
         "model": "Gemini 4 Argon (High)",
@@ -206,14 +206,14 @@
       {
         "model": "GPT-6 Astra (Xhigh)",
         "org": "OpenAI",
-        "outputSpeed": 60.5,
-        "ttft": 72.13
+        "outputSpeed": 51.5,
+        "ttft": 78.08
       },
       {
         "model": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 105.0,
-        "ttft": 13.18
+        "outputSpeed": 92.0,
+        "ttft": 11.48
       }
     ]
   },
@@ -221,42 +221,42 @@
     "perf": [
       {
         "model": "GPT Image 2.5 Sunburst (max)",
-        "elo": 1197,
+        "elo": 1196,
         "rank": 1,
         "org": "OpenAI",
         "date": "2026-09"
       },
       {
         "model": "GPT Image 2.5 Flare (max)",
-        "elo": 1191,
+        "elo": 1190,
         "rank": 2,
         "org": "OpenAI",
         "date": "2026-09"
       },
       {
         "model": "GPT Image 2 (high)",
-        "elo": 1172,
+        "elo": 1174,
         "rank": 3,
         "org": "OpenAI",
         "date": "2026-04"
       },
       {
         "model": "Grok Imagine Image 2.0",
-        "elo": 1155,
+        "elo": 1152,
         "rank": 4,
         "org": "SpaceXAI",
         "date": "2026-08"
       },
       {
         "model": "MAI-Image-2.6",
-        "elo": 1151,
+        "elo": 1150,
         "rank": 5,
         "org": "Microsoft AI",
         "date": "2026-08"
       },
       {
         "model": "Nano Banana 2 (Gemini 3.1 Flash Image)",
-        "elo": 1125,
+        "elo": 1126,
         "rank": 6,
         "org": "Google",
         "date": "2026-02"
@@ -290,50 +290,50 @@
         "type": ""
       },
       {
-        "model": "MiniMax H3 (768p)",
-        "elo": 1115,
-        "rank": 2,
-        "org": "MiniMax",
-        "type": ""
-      },
-      {
         "model": "MiniMax H3 Max (based on MiniMax H3)",
-        "elo": 1115,
-        "rank": 3,
+        "elo": 1117,
+        "rank": 2,
         "org": "Fal",
         "type": ""
       },
       {
+        "model": "MiniMax H3 (768p)",
+        "elo": 1116,
+        "rank": 3,
+        "org": "MiniMax",
+        "type": ""
+      },
+      {
         "model": "Dreamina Seedance 2.5",
-        "elo": 1100,
+        "elo": 1103,
         "rank": 4,
         "org": "ByteDance Seed",
         "type": ""
       },
       {
         "model": "FLUX 3",
-        "elo": 1090,
+        "elo": 1092,
         "rank": 5,
         "org": "Black Forest Labs",
         "type": ""
       },
       {
         "model": "SkyReels V4",
-        "elo": 1083,
+        "elo": 1085,
         "rank": 6,
         "org": "Skywork AI",
         "type": ""
       },
       {
         "model": "Dreamina Seedance 2.0",
-        "elo": 1078,
+        "elo": 1079,
         "rank": 7,
         "org": "ByteDance Seed",
         "type": ""
       },
       {
         "model": "Gemini Omni Flash 1.1",
-        "elo": 1069,
+        "elo": 1071,
         "rank": 8,
         "org": "Google",
         "type": ""
@@ -342,5 +342,5 @@
     "price": [],
     "speed": []
   },
-  "_fetched_at": "2026-10-05T08:00:36.540859+08:00"
+  "_fetched_at": "2026-10-07T08:00:41.826199+08:00"
 }
