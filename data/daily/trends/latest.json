@@ -158,44 +158,44 @@
       {
         "model": "Claude Opus 5.5 (Max, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 96.8,
-        "ttft": 534.53
+        "outputSpeed": 97.3,
+        "ttft": 524.16
       },
       {
         "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 136.8,
+        "outputSpeed": 137.7,
         "ttft": 270.9
       },
       {
         "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 76.3,
+        "outputSpeed": 76.9,
         "ttft": 79.82
       },
       {
         "model": "Claude Opus 5.5 (High, Default Fallback)",
         "org": "Anthropic",
         "outputSpeed": 74.5,
-        "ttft": 21.31
+        "ttft": 23.34
       },
       {
         "model": "Claude Fable 5.1 (Max, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 69.2,
-        "ttft": 154.38
+        "outputSpeed": 71.9,
+        "ttft": 155.99
       },
       {
         "model": "Claude Fable 5.1 (Xhigh, Default Fallback)",
         "org": "Anthropic",
-        "outputSpeed": 56.4,
-        "ttft": 52.77
+        "outputSpeed": 59.2,
+        "ttft": 50.68
       },
       {
         "model": "GPT-6 Astra (Max)",
         "org": "OpenAI",
-        "outputSpeed": 48.0,
-        "ttft": 246.84
+        "outputSpeed": 50.2,
+        "ttft": 235.25
       },
       {
         "model": "Gemini 4 Argon (High)",
@@ -206,14 +206,14 @@
       {
         "model": "GPT-6 Astra (Xhigh)",
         "org": "OpenAI",
-        "outputSpeed": 51.3,
-        "ttft": 96.97
+        "outputSpeed": 49.2,
+        "ttft": 93.68
       },
       {
         "model": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
         "org": "Anthropic",
         "outputSpeed": 96.7,
-        "ttft": 15.56
+        "ttft": 15.67
       }
     ]
   },
@@ -269,11 +269,11 @@
         "date": "2026-02"
       },
       {
-        "model": "Muse Image",
-        "elo": 1115,
+        "model": "FLUX 3 Image",
+        "elo": 1117,
         "rank": 8,
-        "org": "Meta",
-        "date": "2026-07"
+        "org": "Black Forest Labs",
+        "date": "2026-10"
       }
     ],
     "price": [],
@@ -284,49 +284,49 @@
     "perf": [
       {
         "model": "Wan 3.0",
-        "elo": 1127,
+        "elo": 1129,
         "rank": 1,
         "org": "Alibaba",
         "type": ""
       },
       {
         "model": "MiniMax H3 Max",
-        "elo": 1117,
+        "elo": 1119,
         "rank": 2,
         "org": "Fal",
         "type": ""
       },
       {
         "model": "MiniMax H3 (768p)",
-        "elo": 1116,
+        "elo": 1119,
         "rank": 3,
         "org": "MiniMax",
         "type": ""
       },
       {
         "model": "Dreamina Seedance 2.5",
-        "elo": 1104,
+        "elo": 1107,
         "rank": 4,
         "org": "ByteDance Seed",
         "type": ""
       },
       {
         "model": "FLUX 3",
-        "elo": 1092,
+        "elo": 1091,
         "rank": 5,
         "org": "Black Forest Labs",
         "type": ""
       },
       {
         "model": "SkyReels V4",
-        "elo": 1085,
+        "elo": 1087,
         "rank": 6,
         "org": "Skywork AI",
         "type": ""
       },
       {
         "model": "Dreamina Seedance 2.0",
-        "elo": 1079,
+        "elo": 1080,
         "rank": 7,
         "org": "ByteDance Seed",
         "type": ""
@@ -342,5 +342,5 @@
     "price": [],
     "speed": []
   },
-  "_fetched_at": "2026-10-09T08:02:07.421235+08:00"
+  "_fetched_at": "2026-10-10T08:00:41.257743+08:00"
 }
