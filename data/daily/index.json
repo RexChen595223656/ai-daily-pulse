@@ -1,4 +1,16 @@
 {
+  "2026-11-08": {
+    "date": "2026-11-08",
+    "highlight": "AI 摘要暂时不可用，请稍后刷新",
+    "count": 10,
+    "stats": {
+      "total": 10,
+      "model_count": 3,
+      "strategy_count": 4,
+      "tool_count": 2,
+      "policy_count": 1
+    }
+  },
   "2026-11-07": {
     "date": "2026-11-07",
     "highlight": "OpenAI估值飙至1.25万亿美元，AI芯片安全与数据中心监管成焦点。",
@@ -705,18 +717,6 @@
       "strategy_count": 3,
       "tool_count": 4,
       "policy_count": 1
-    }
-  },
-  "2026-08-30": {
-    "date": "2026-08-30",
-    "highlight": "今日焦点：索尼音乐与华纳联合起诉Anthropic版权侵权，同时Google发布Gemini Omni 1.1 Flash视频模型，英伟达加速布局GPU之外的数据中心智能。",
-    "count": 9,
-    "stats": {
-      "total": 9,
-      "model_count": 1,
-      "strategy_count": 2,
-      "tool_count": 4,
-      "policy_count": 2
     }
   }
 }
