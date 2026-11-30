@@ -1,4 +1,16 @@
 {
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "highlight": "LlamaIndex 发布 8.1M 参数 OCR 模型，可在 CPU 上运行，文档解析门槛进一步降低。",
+    "count": 5,
+    "stats": {
+      "total": 5,
+      "model_count": 1,
+      "strategy_count": 1,
+      "tool_count": 1,
+      "policy_count": 2
+    }
+  },
   "2026-11-29": {
     "date": "2026-11-29",
     "highlight": "",
@@ -705,18 +717,6 @@
       "strategy_count": 4,
       "tool_count": 5,
       "policy_count": 1
-    }
-  },
-  "2026-09-24": {
-    "date": "2026-09-24",
-    "highlight": "Meta Connect 2026 一口气发布无摄像头AI眼镜与Muse智能体升级，AI硬件与代理助手加速融合。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 2,
-      "strategy_count": 5,
-      "tool_count": 5,
-      "policy_count": 0
     }
   }
 }

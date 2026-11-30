@@ -1,14 +1,79 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T08:10:18.074977+08:00",
-  "highlight": "",
-  "fun": {},
-  "articles": [],
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:13:00.802626+08:00",
+  "highlight": "LlamaIndex 发布 8.1M 参数 OCR 模型，可在 CPU 上运行，文档解析门槛进一步降低。",
+  "fun": {
+    "lucky": "OCRia-nano-1",
+    "advice": "宜：用 CPU 跑小模型省钱\n忌：把智能隐形眼镜当美瞳买",
+    "joke": "为什么 OCR 模型从不加班？因为它一眼就能看出哪里是下班时间。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "tool",
+      "title": "从智能隐形眼镜到智能绷带，科技正越来越贴近人体",
+      "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "time": "2小时前",
+      "published": "2026-11-29T21:54:57+00:00",
+      "summary": "两家初创公司正在探索可穿戴技术的下一个前沿，把电子器件直接带到人眼和皮肤上。智能隐形眼镜试图在眼球表面集成传感与显示能力，而智能绷带则把柔性电子与伤口监测结合，实时追踪愈合状态。这类产品的共同思路是让硬件从“戴在身上”变成“长在身上”，从而获得更连续、更真实的生理数据。不过，眼睛和皮肤都是极其敏感的器官，材料生物相容性、长期佩戴安全性以及数据隐私都是绕不开的难题。目前这些产品仍处于早期探索阶段，距离大规模商用还有相当距离，但它们指向了一个明确方向：AI 与生物传感的融合正在把可穿戴设备推向更侵入、也更贴近人体的形态。",
+      "snark": "以后约会戴智能隐形眼镜，对方以为你在深情凝视，其实你在看数据面板。"
+    },
+    {
+      "id": 2,
+      "cat": "policy",
+      "title": "黄仁勋本周将赴国会作证",
+      "title_en": "Jensen Huang scheduled to testify before Congress this week",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "time": "2小时前",
+      "published": "2026-11-29T21:43:48+00:00",
+      "summary": "英伟达首席执行官黄仁勋本周计划在国会两院作证，公司总法律顾问蒂姆·泰特也将于周三在众议院多个委员会的非公开会议上接受质询。周二，三个众议院委员会的成员将就相关议题展开问询。此举发生在 AI 芯片出口管制、反垄断审查与国家安全担忧持续升温的背景下，英伟达作为 AI 算力核心供应商正处于监管聚光灯下。国会关注的重点可能包括高端 GPU 的出口流向、对华销售限制的执行情况，以及公司在 AI 供应链中的市场地位。对英伟达而言，这既是合规压力，也是向立法者解释其商业行为与安全承诺的机会。作证结果可能影响未来芯片出口政策走向。",
+      "snark": "黄仁勋去国会，大概得先解释清楚显卡为什么比国会山还难抢。"
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "无论你用 AI 做什么，都别用它偷偷录约会",
+      "title_en": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "time": "2小时前",
+      "published": "2026-11-29T21:29:31+00:00",
+      "summary": "一名对冲基金经理为了“优化”自己的恋爱追求，竟然用 AI 偷偷录下了约会过程。这则报道提醒人们，AI 录音与转写工具正在被滥用到私人场景中，而未经对方同意的秘密录音在多数司法辖区都可能触犯法律，也严重侵犯隐私。随着 AI 转录、情感分析和对话总结工具越来越易用，类似行为的技术门槛正在降低，但伦理与法律边界并未随之清晰。文章的核心建议很直接：不要把约会当成需要 A/B 测试和数据分析的项目，更不要用 AI 在对方不知情时记录私密对话。技术可以辅助沟通，但不能替代尊重与同意。",
+      "snark": "用 AI 优化约会，结果优化掉的是自己的道德和对方的信任。"
+    },
+    {
+      "id": 4,
+      "cat": "strategy",
+      "title": "印度版 Lovable 与 Replit 竞品 Rocket 即将关停",
+      "title_en": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "time": "8小时前",
+      "published": "2026-11-29T15:36:00+00:00",
+      "summary": "曾获 Accel 和 Salesforce Ventures 投资的印度 AI 编程初创公司 Rocket 宣布关停。公司表示，在投资者取消了一轮计划中的融资后，账上现金仅够维持数月运营。Rocket 被视为 Lovable 和 Replit 在印度市场的竞争对手，主打用 AI 辅助生成应用与网站，属于“氛围编程”赛道的一员。它的倒下反映出该赛道竞争之激烈：头部产品凭借用户规模和生态迅速拉开差距，而中小玩家在融资环境收紧时很难独立支撑。对开发者工具创业者来说，这是一个提醒——AI 编程助手的故事很好听，但获客成本、模型调用成本和留存率才是生死线。",
+      "snark": "Rocket 没飞起来，倒是给“氛围编程”赛道放了一朵烟花。"
+    },
+    {
+      "id": 5,
+      "cat": "model",
+      "title": "LlamaIndex 发布 OCRia-nano-1：面向 CPU 的 810 万参数 OCR 模型",
+      "title_en": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "time": "18小时前",
+      "published": "2026-11-29T05:22:39+00:00",
+      "summary": "LlamaIndex 发布了 OCRia-nano-1，这是一个 810 万参数的开源权重 OCR 模型，可在 LiteParse 中于 CPU 上运行。它不仅能读取文字，还能重建表格并恢复版面布局，在 ParseBench-2 基准上得分 59.2，单页处理耗时约 426 毫秒。这个模型的意义在于把文档解析能力从依赖 GPU 的大模型下沉到普通 CPU 环境，降低了部署成本和硬件门槛。对于需要批量处理发票、报表、扫描件的企业来说，小模型加 CPU 的组合在成本和隐私上都更有吸引力。当然，59.2 的分数说明它在复杂版面上仍有提升空间，但作为轻量级开源方案，它给文档 AI 应用提供了一个务实的起点。",
+      "snark": "810 万参数就敢做 OCR，大模型看了沉默，CPU 看了流泪。"
+    }
+  ],
   "stats": {
-    "total": 0,
-    "model_count": 0,
-    "strategy_count": 0,
-    "tool_count": 0,
-    "policy_count": 0
+    "total": 5,
+    "model_count": 1,
+    "strategy_count": 1,
+    "tool_count": 1,
+    "policy_count": 2
   }
 }
