@@ -1,4 +1,16 @@
 {
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "highlight": "Anthropic神秘密码学论文引发AI安全恐慌，OpenAI与Anthropic齐声呼吁为超级智能踩刹车。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 3,
+      "strategy_count": 2,
+      "tool_count": 4,
+      "policy_count": 3
+    }
+  },
   "2026-11-30": {
     "date": "2026-11-30",
     "highlight": "LlamaIndex 发布 8.1M 参数 OCR 模型，可在 CPU 上运行，文档解析门槛进一步降低。",
@@ -705,18 +717,6 @@
       "strategy_count": 4,
       "tool_count": 3,
       "policy_count": 3
-    }
-  },
-  "2026-09-25": {
-    "date": "2026-09-25",
-    "highlight": "谷歌Gemini升级实时数字人，Meta的Muse智能体却因泄露文件系统漏洞抢镜，AI安全与产品化同台竞技。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 2,
-      "strategy_count": 4,
-      "tool_count": 5,
-      "policy_count": 1
     }
   }
 }
