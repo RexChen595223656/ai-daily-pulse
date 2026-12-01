@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:01:04.413394+08:00",
+  "highlight": "Anthropic神秘密码学论文引发AI安全恐慌，OpenAI与Anthropic齐声呼吁为超级智能踩刹车。",
+  "fun": {
+    "lucky": "Anthropic",
+    "advice": "宜：发布神秘论文制造悬念\n忌：在X上发没头没尾的链接",
+    "joke": "为什么AI不怕密码学？因为它早就把密钥当训练数据背下来了。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "policy",
+      "title": "一篇神秘网络安全论文在AI界引发恐慌",
+      "title_en": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "time": "54分钟前",
+      "published": "2026-11-30T23:06:28+00:00",
+      "summary": "Anthropic软件工程师史蒂夫·韦斯在社交平台X上发布了一条 cryptic 消息，附上一个极简网站链接，网站列出了一群来自斯坦福、麻省理工和IBM研究院等机构的密码学家。这篇论文的具体内容尚未公开，但已在AI圈内引发广泛恐慌，外界猜测其可能涉及AI模型对现有密码学体系的根本性威胁，或与量子计算破解加密算法有关。由于信息极度匮乏，社区反应从好奇迅速转为焦虑，多位安全研究者呼吁相关方尽快披露细节，避免谣言扩散。此事也再次将AI安全与密码学的交叉风险推上风口浪尖。",
+      "snark": "发个链接就跑，这营销手法比论文本身还神秘。"
+    },
+    {
+      "id": 2,
+      "cat": "model",
+      "title": "面向整数格与模格的银河准多项式量子算法",
+      "title_en": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "source": "Hacker News",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "time": "1小时前",
+      "published": "2026-11-30T23:00:42+00:00",
+      "summary": "Anthropic在GitHub上发布的正式数学仓库中新增了一篇论文，题为《面向整数格与模格的银河准多项式量子算法》。该研究探讨利用量子算法在格密码学相关的整数格和模格问题上实现准多项式时间复杂度的求解路径，属于量子计算与密码学交叉领域的前沿理论工作。格问题正是当前主流后量子密码方案的安全基础，因此这类算法进展对后量子密码标准的长期安全性具有潜在影响。论文以PDF形式公开，在Hacker News上引发近八十点讨论，社区关注点集中在算法假设是否现实、对现有格基密码体系的威胁程度，以及Anthropic为何涉足这一方向。",
+      "snark": "Anthropic一边喊AI危险，一边研究量子破格，真是又当裁判又当运动员。"
+    },
+    {
+      "id": 3,
+      "cat": "strategy",
+      "title": "OpenAI呼应Anthropic的放缓AI呼吁，但缺乏细节",
+      "title_en": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "time": "2小时前",
+      "published": "2026-11-30T21:17:40+00:00",
+      "summary": "在Anthropic首席执行官达里奥·阿莫代伊提出以立法手段为AI发展节奏设限数小时后，OpenAI的萨姆·奥尔特曼和格雷格·布罗克曼也公开呼吁对超级智能施加限制。然而与Anthropic明确提出政府角色和执法机制不同，OpenAI的表态并未说明政府应扮演何种角色，也没有给出任何执行层面的具体方案。两家头部实验室在“放缓AI”这一议题上形成表面共识，但OpenAI的模糊立场引发外界质疑：这究竟是真正的安全关切，还是应对监管压力的公关姿态。分析人士指出，缺乏可操作细节的呼吁难以转化为实际政策。",
+      "snark": "喊刹车谁不会，关键是你倒是说怎么踩啊。"
+    },
+    {
+      "id": 4,
+      "cat": "tool",
+      "title": "这些游戏本网络星期一 deals 为最新英伟达GPU提供更优价格",
+      "title_en": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "time": "3小时前",
+      "published": "2026-11-30T20:38:00+00:00",
+      "summary": "当前购买游戏笔记本颇为棘手：英伟达自2025年以来未发布新GPU，2026年机型基本只是CPU小幅升级，却因内存价格暴涨而整体涨价。在此背景下，网络星期一期间多家厂商对搭载最新英伟达RTX显卡的游戏本给出较大折扣，覆盖惠普、华硕、宏碁等品牌，部分机型价格明显优于平日。对于急需换机的玩家而言，这波促销是近期少有的入手窗口，但需注意分辨是真正的新GPU机型还是仅换CPU的改款。报道同时调侃，连《侠盗猎车手6》的发售等待时间都还未知，买本之前最好先想清楚。",
+      "snark": "GPU没新的，内存还涨价，这波促销叫“矮子里拔将军”。"
+    },
+    {
+      "id": 5,
+      "cat": "policy",
+      "title": "美国大学理事会称SAT考生数据遭AI辅助入侵泄露",
+      "title_en": "The College Board says SAT test taker data was breached with help from AI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "time": "3小时前",
+      "published": "2026-11-30T20:32:52+00:00",
+      "summary": "美国大学理事会证实遭遇数据泄露事件，涉及参加SAT和大学先修课程考试的学生及专业人士的姓名和电子邮箱地址。该机构在博客文章中表示，攻击者可能使用了“复杂的AI工具”来实施入侵，但未披露具体攻击手法和受影响人数。此事由美国国家公共电台率先报道。教育领域掌握大量未成年人敏感信息，此次事件凸显AI工具正被攻击者用于降低网络攻击门槛。大学理事会表示已采取措施通知受影响个人并加强安全防护，但消费者权益倡导者批评其披露迟缓、信息不透明，呼吁监管机构介入审查教育数据安全实践。",
+      "snark": "AI帮考生作弊还没管完，先帮黑客把考生信息偷了。"
+    },
+    {
+      "id": 6,
+      "cat": "tool",
+      "title": "网络星期一最佳Mac Mini优惠不在M6版本上",
+      "title_en": "The best Mac Mini deal during Cyber Monday isn’t on the M6 version",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1046543/mac-mini-m4-pro-cyber-monday-deal-2026-sale",
+      "time": "3小时前",
+      "published": "2026-11-30T20:30:00+00:00",
+      "summary": "出人意料的是，百思买在网络星期一期间对苹果上一代搭载M4 Pro处理器的Mac Mini给出限时抢购价：24GB内存、512GB存储版本从1599.99美元降至1099.99美元，价格优于其他零售商甚至苹果官方翻新机。这一折扣力度使上一代机型成为当前性价比之选，尤其适合需要较强本地算力运行AI工作负载的开发者。报道指出，由于苹果已推出M6版本，旧款清库存压力带来这波降价，消费者若不追求最新芯片，此时入手M4 Pro机型可节省可观预算。优惠仅限网络星期一当天。",
+      "snark": "苹果新品一发布，旧款立刻从“旗舰”变“真香”。"
+    },
+    {
+      "id": 7,
+      "cat": "model",
+      "title": "OpenAI最新模型破解一桩历史谜案，这对未来是个警告",
+      "title_en": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "time": "3小时前",
+      "published": "2026-11-30T20:09:28+00:00",
+      "summary": "OpenAI的最新模型成功识别出一本1808年匿名速写本背后的法国贵族身份，破解了一桩长期悬而未决的历史谜案。该模型通过分析笔迹、历史档案和图像线索，将速写本与一位此前未被关联的法国贵族联系起来。TechCrunch指出，这一案例展示了AI在历史研究和档案鉴定中的强大能力，但同时也构成警告：当AI能够大规模关联和推断个人身份信息时，匿名性与隐私保护将面临前所未有的挑战。研究者认为，此类能力若被滥用，可能用于去匿名化、追踪历史人物后代甚至现代个人，亟需建立相应的伦理与法律框架。",
+      "snark": "AI连两百年前的匿名者都能扒出来，你今天的马甲还保得住吗？"
+    },
+    {
+      "id": 8,
+      "cat": "model",
+      "title": "CrowdGPT——一个协作训练的AI",
+      "title_en": "CrowdGPT – A Collaboratively Trained AI",
+      "source": "Hacker News",
+      "url": "https://www.crowdgpt.net/",
+      "time": "4小时前",
+      "published": "2026-11-30T19:48:01+00:00",
+      "summary": "CrowdGPT是一个以众包方式协作训练AI模型的项目，在Hacker News上获得近两百五十点关注和近百条讨论。该项目主张让社区成员共同参与模型训练过程，而非由单一机构集中控制，试图探索去中心化的AI开发路径。网站未披露模型规模和技术细节，但社区讨论集中在众包训练的数据质量、激励机制、算力来源以及如何防止恶意参与者污染模型等核心难题。支持者认为这能降低AI开发门槛、提升透明度，批评者则质疑众包模式在模型能力和安全性上难以与集中式大厂竞争。",
+      "snark": "众包训练AI，最后训练出来的怕是评论区杠精合集。"
+    },
+    {
+      "id": 9,
+      "cat": "strategy",
+      "title": "OpenAI反诉苹果，指控其窃取商业机密",
+      "title_en": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "time": "4小时前",
+      "published": "2026-11-30T19:14:07+00:00",
+      "summary": "苹果数月前起诉OpenAI涉嫌窃取商业机密，如今OpenAI在加州提起反诉，称苹果通过一名前OpenAI员工获取了机密信息，并指控苹果阻碍市场竞争。反诉文件显示，OpenAI主张苹果的行为构成不正当竞争，利用其平台优势压制AI领域的竞争对手。此案标志着两家科技巨头在法律战线上全面交火，从商业竞争延伸至司法对抗。分析人士指出，案件核心涉及人才流动中的知识产权边界，以及平台巨头与AI新贵之间的权力博弈，判决结果可能对AI行业的人才竞争和商业机密保护产生示范效应。",
+      "snark": "两家巨头互诉窃密，说到底都是“你的人跳槽带走了我的代码”。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 10,
+      "cat": "tool",
+      "title": "新AI驱动的化学发现指向“外星科学”之路",
+      "title_en": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "time": "7小时前",
+      "published": "2026-11-30T17:00:00+00:00",
+      "summary": "谷歌与Molecule.one合作，利用AI发现了一条具有商业价值的化学反应路径，展示了自动化实验室在药物发现和材料科学等领域的颠覆潜力。该研究让AI系统自主提出并验证化学反应方案，而非仅辅助人类筛选已知反应，标志着从“AI辅助”向“AI主导发现”的转变。研究者用“外星科学”形容这类发现——它们可能超出人类化学家的直觉框架，却真实可行。这一成果意味着自动化实验室有望大幅加速研发周期，但也引发对科研可解释性和知识产权归属的讨论，因为AI提出的反应路径可能难以为人类完全理解。",
+      "snark": "AI搞出人类看不懂的化学反应，下一步是不是要发外星专利。"
+    },
+    {
+      "id": 11,
+      "cat": "tool",
+      "title": "智能体如何重塑软件工程",
+      "title_en": "How agents are reshaping software engineering",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "time": "7小时前",
+      "published": "2026-11-30T17:00:00+00:00",
+      "summary": "谷歌AI博客刊文介绍其Antigravity项目负责人瓦伦·莫汉的观点，探讨AI智能体如何重塑软件工程实践。文章指出，智能体正从简单的代码补全工具演变为能够自主规划、执行多步骤开发任务的协作伙伴，覆盖需求拆解、代码编写、测试调试和部署运维等环节。莫汉认为，这并非取代工程师，而是将工程师的角色从写代码转向定义问题、审查结果和把控架构。谷歌通过Antigravity项目探索开发者工具与智能体深度集成的路径，目标是让智能体处理重复性工作，使人类专注于更高层次的系统设计与决策。",
+      "snark": "智能体重塑软件工程，工程师重塑简历。"
+    },
+    {
+      "id": 12,
+      "cat": "policy",
+      "title": "谷歌在争议性AI训练政策上让步",
+      "title_en": "Google backtracks on controversial AI training policy",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "time": "7小时前",
+      "published": "2026-11-30T16:44:41+00:00",
+      "summary": "谷歌在消费者权益倡导者和一家律师事务所对其AI训练实践展开调查后，撤回了此前一项引发争议的政策。该政策涉及谷歌如何使用用户数据训练AI模型，批评者认为其数据使用范围过宽、透明度不足，可能侵犯用户隐私。律师事务所的调查聚焦于谷歌是否在未充分告知或取得同意的情况下将用户内容用于模型训练。谷歌此次让步的具体调整内容尚未完全披露，但外界视其为监管与舆论压力下的妥协。此事反映出AI训练数据合规正成为科技巨头面临的核心风险之一，消费者组织呼吁更严格的数据使用披露规则。",
+      "snark": "先偷偷用你数据训练，被查了再改政策，标准流程了。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 3,
+    "strategy_count": 2,
+    "tool_count": 4,
+    "policy_count": 3
+  }
+}
