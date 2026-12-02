@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T08:04:57.730046+08:00",
+  "highlight": "英伟达CEO黄仁勋因丑闻辞职又复职，国会作证与对华芯片出口管制成焦点。",
+  "fun": {
+    "lucky": "Claude",
+    "advice": "宜：用手表语音聊天\n忌：在国会山被记者围堵",
+    "joke": "为什么AI不会出轨？因为它只会在训练集里找对象。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "strategy",
+      "title": "黄仁勋丑闻时间线：从辞职到复职的戏剧性转折",
+      "title_en": "The unfolding Jensen Huang scandal: a timeline",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "time": "18分钟前",
+      "published": "2026-12-01T23:45:58+00:00",
+      "summary": "英伟达首席执行官黄仁勋因与一名疑似中国间谍的女性有染而辞职，此事可能对国家安全产生影响，因为美国和中国正在竞相开发最先进的人工智能基础设施。事件时间线显示，黄仁勋的辞职引发了公司股价震荡和行业震动，随后他又被重新任命为首席执行官，但国会已开始调查其与外国公民的关系是否危及出口管制合规。这一丑闻凸显了人工智能芯片巨头在地缘政治敏感时期的治理风险，也引发了关于科技公司高管背景审查和国家安全审查的广泛讨论。",
+      "snark": "黄老板这剧情比芯片迭代还快，建议拍成商战剧。"
+    },
+    {
+      "id": 2,
+      "cat": "tool",
+      "title": "现在可以通过Apple Watch语音使用Claude了",
+      "title_en": "You can now use Claude by talking to your Apple Watch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "time": "39分钟前",
+      "published": "2026-12-01T23:25:16+00:00",
+      "summary": "一款专为Apple Watch设计的Claude应用正式上线，用户可以通过简单的语音指令与聊天机器人交互。该应用允许用户在手腕上直接唤起Claude，进行提问、设置提醒或获取信息，无需掏出手机。这标志着AI助手向可穿戴设备的进一步渗透，也体现了Anthropic在多模态交互和场景化服务上的布局。分析认为，语音交互在手表等小屏设备上具有天然优势，而Claude的加入将加剧可穿戴AI助手市场的竞争，苹果自身Siri的升级压力也随之增大。",
+      "snark": "以后抬腕骂Claude，它回你一句“已记录您的情绪”。"
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "黄仁勋的国会难关才刚刚开始",
+      "title_en": "Jensen Huang’s congressional gauntlet is just getting started",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "time": "1小时前",
+      "published": "2026-12-01T22:53:54+00:00",
+      "summary": "英伟达新近复职的首席执行官黄仁勋在国会山开始了一周的重头戏，但一开始就陷入混乱。当他进入雷伯恩众议院办公大楼时，迅速被走廊里等候的记者包围，记者们大声追问公司是否遵守人工智能芯片出口管制。这场听证会预计将聚焦英伟达对华芯片销售、出口许可合规以及黄仁勋个人丑闻是否影响公司治理。国会两党议员均表示将严格审查，可能推动更严格的芯片出口立法，这对英伟达的全球业务构成重大不确定性。",
+      "snark": "国会山变成记者追星现场，黄老板体验了一把顶流待遇。"
+    },
+    {
+      "id": 4,
+      "cat": "policy",
+      "title": "谷歌允许用户退出AI训练而不丢失搜索历史",
+      "title_en": "Google will allow you to opt out of AI training without losing your search history",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "time": "1小时前",
+      "published": "2026-12-01T22:15:33+00:00",
+      "summary": "谷歌正在推出一项新设置，允许用户阻止其AI模型利用用户活动进行训练，同时无需关闭搜索历史。这逆转了今年早些时候的政策变化，当时用户必须关闭“搜索服务历史”才能阻止AI训练。新选项将AI训练数据与搜索历史记录解耦，用户可以在保留个性化搜索体验的同时，选择不贡献数据用于模型改进。此举被视为对隐私倡导者压力的回应，也可能影响其他科技公司的数据政策，但具体实施细节和默认设置仍待观察。",
+      "snark": "谷歌终于学会把“不训练”和“不搜索”分开卖了。"
+    },
+    {
+      "id": 5,
+      "cat": "strategy",
+      "title": "SpaceX计划每年向太空发射价值190亿美元的芯片",
+      "title_en": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "time": "2小时前",
+      "published": "2026-12-01T21:31:12+00:00",
+      "summary": "SpaceX与英伟达公布了埃隆·马斯克未来“星脑”星座的芯片配置。SpaceX计划每年将价值190亿美元的芯片送入太空，用于构建轨道数据中心网络。这一规模远超当前任何天基计算项目，旨在利用太空的太阳能和散热优势为AI训练和推理提供算力。英伟达将提供定制化抗辐射芯片，而SpaceX负责发射和组网。分析指出，该项目面临发射成本、在轨维护和辐射防护等挑战，但若成功，将彻底改变AI基础设施的部署范式。",
+      "snark": "芯片上天了，地球上的电费账单终于可以歇歇了。"
+    },
+    {
+      "id": 6,
+      "cat": "policy",
+      "title": "曾估值超10亿美元的Character.AI破产，拟以1000万美元出售用户数据给匿名买家",
+      "title_en": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "time": "2小时前",
+      "published": "2026-12-01T21:21:29+00:00",
+      "summary": "曾经估值超过10亿美元的聊天机器人公司Character.AI已破产，目前计划以1000万美元将用户数据出售给匿名竞标者。42位州总检察长正试图阻止这笔交易，认为买家没有义务遵守该聊天机器人的隐私政策。此案引发了对破产程序中用户数据作为资产处置的伦理和法律争议，可能为AI公司数据资产化开创先例。隐私倡导者警告，用户与AI的对话可能包含敏感个人信息，若被随意出售将造成严重隐私风险，监管机构需明确数据继承规则。",
+      "snark": "公司死了，数据还得卖身葬父，用户隐私成了遗产。"
+    },
+    {
+      "id": 7,
+      "cat": "model",
+      "title": "Caveling-2-Mini：基于Inkling-2-Mini后训练/微调的模型发布",
+      "title_en": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "source": "Hacker News",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "time": "2小时前",
+      "published": "2026-12-01T21:20:01+00:00",
+      "summary": "开发者社区发布了一款名为Caveling-2-Mini的新模型，它是在Inkling-2-Mini基础上进行后训练和微调得到的版本。该模型主打轻量化和特定任务优化，继承了基础模型的语言理解能力，并通过额外训练提升了在指令遵循和对话场景下的表现。发布页面提供了技术细节和基准测试结果，显示其在同规模模型中具有竞争力。社区讨论集中在微调数据质量、训练成本以及是否开源权重等方面，反映出当前小模型定制化趋势的活跃。",
+      "snark": "又一个微调模型，AI界的“换皮”艺术永无止境。"
+    },
+    {
+      "id": 8,
+      "cat": "policy",
+      "title": "Anthropic似乎要终结隐私，然后其研究发布了",
+      "title_en": "Anthropic seemed poised to end privacy — then its research dropped",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "time": "2小时前",
+      "published": "2026-12-01T21:07:43+00:00",
+      "summary": "连日来，AI界的谣言工厂疯狂运转，不是关于所谓中国间谍或大规模IPO，而是关于互联网加密的终结。知名评论员担心Anthropic的内部AI模型已经破解了2048位RSA加密，这是互联网平台至关重要的加密标准。然而，Anthropic随后发布的研究显示，该模型并未真正破解RSA，而是在特定条件下发现了实现漏洞。这一事件引发了对AI安全研究双用途风险的讨论，也凸显了媒体炒作与科学事实之间的差距，以及加密社区对AI攻击潜力的高度紧张。",
+      "snark": "谣言跑得比模型快，Anthropic：我还没发力你们就倒了。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 9,
+      "cat": "tool",
+      "title": "开源机器人数据突然大量涌现",
+      "title_en": "There’s a lot of open-source robotics data all of a sudden",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "time": "3小时前",
+      "published": "2026-12-01T20:50:04+00:00",
+      "summary": "Hugging Face半年度开源状况报告中有一个数据点格外突出：人们分享机器人数据的数量大幅上升。报告显示，越来越多的开发者和研究机构将机器人传感器数据、操作日志和训练数据集公开，推动了机器人学习领域的协作。这一趋势可能加速具身智能的发展，因为高质量真实世界数据是训练机器人策略的关键瓶颈。开源社区正形成数据共享生态，但同时也带来隐私、安全和标准化挑战，需要行业共同制定数据治理框架。",
+      "snark": "机器人数据开源了，下一步是不是开源机器人的黑历史？"
+    },
+    {
+      "id": 10,
+      "cat": "strategy",
+      "title": "谷歌据报计划用AI“根本性转变”搜索",
+      "title_en": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "time": "3小时前",
+      "published": "2026-12-01T20:45:10+00:00",
+      "summary": "据Business Insider报道，谷歌计划将搜索转变为“个人知识代理”，能够了解用户兴趣并代表用户采取行动。在概述2027年及以后计划的内部路线图中，谷歌搜索负责人利兹·里德据称表示希望“根本性转变”搜索体验。这意味着搜索将从关键词匹配转向主动式、个性化助手，可能整合日历、邮件和任务管理等功能。分析认为，此举是对AI聊天机器人威胁搜索广告模式的回应，但也引发隐私担忧，因为代理需要深度访问用户数据。",
+      "snark": "谷歌搜索要变成你肚子里的蛔虫，还美其名曰“知识代理”。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 11,
+      "cat": "policy",
+      "title": "SpaceX欲绕过主要空气污染法规为星脑数据中心供电",
+      "title_en": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "time": "3小时前",
+      "published": "2026-12-01T20:16:23+00:00",
+      "summary": "SpaceX将购买超过13000个Bloom燃料电池为星脑数据中心供电，但空气污染法规可能阻碍该计划。该公司试图绕过针对主要污染源的规定，以快速部署离网发电设施。Bloom燃料电池虽然相对清洁，但仍产生氮氧化物等排放，大规模部署可能触发环保审查。此事件凸显了AI基础设施扩张与环境保护之间的紧张关系，监管机构需权衡算力需求与空气质量目标，而SpaceX的绕过策略可能引发法律挑战和社区反对。",
+      "snark": "为了AI算力，马斯克连空气都想绕过，环保局：你礼貌吗？"
+    },
+    {
+      "id": 12,
+      "cat": "tool",
+      "title": "Meta的Muse Charm正式开售",
+      "title_en": "Meta’s Muse Charm is officially on sale",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "time": "3小时前",
+      "published": "2026-12-01T20:11:18+00:00",
+      "summary": "社交媒体巨头Meta的新款AI可穿戴设备系列Muse Charm正式上市，成为今年较昂贵的圣诞袜填充礼物之一。该产品定位为AI驱动的时尚配饰，可能集成语音助手、健康监测和社交互动功能。Meta此举旨在将AI能力延伸到手机之外的场景，与苹果、谷歌在可穿戴市场展开竞争。分析认为，Muse Charm的高定价和隐私顾虑可能影响其市场表现，但Meta的品牌效应和社交生态整合仍是优势，其销售数据将检验消费者对AI穿戴设备的真实需求。",
+      "snark": "花大价钱买个AI挂件，就为了让它提醒你该换袜子了。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 1,
+    "strategy_count": 3,
+    "tool_count": 3,
+    "policy_count": 5
+  }
+}

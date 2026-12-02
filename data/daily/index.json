@@ -1,4 +1,16 @@
 {
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "highlight": "英伟达CEO黄仁勋因丑闻辞职又复职，国会作证与对华芯片出口管制成焦点。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 1,
+      "strategy_count": 3,
+      "tool_count": 3,
+      "policy_count": 5
+    }
+  },
   "2026-12-01": {
     "date": "2026-12-01",
     "highlight": "Anthropic神秘密码学论文引发AI安全恐慌，OpenAI与Anthropic齐声呼吁为超级智能踩刹车。",
@@ -705,18 +717,6 @@
       "strategy_count": 4,
       "tool_count": 2,
       "policy_count": 5
-    }
-  },
-  "2026-09-29": {
-    "date": "2026-09-29",
-    "highlight": "AMD 82亿美元吞下World Labs，AI基建与监管同日狂飙，英伟达在华芯片与安全平台双线出击。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 2,
-      "strategy_count": 4,
-      "tool_count": 3,
-      "policy_count": 3
     }
   }
 }
