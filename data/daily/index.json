@@ -1,4 +1,16 @@
 {
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "highlight": "伯尼·桑德斯宣布AI为“国家紧急状态”，英伟达CEO黄仁勋听证会承认芯片流向中国，AI监管与安全成今日焦点。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 1,
+      "strategy_count": 3,
+      "tool_count": 3,
+      "policy_count": 5
+    }
+  },
   "2026-12-02": {
     "date": "2026-12-02",
     "highlight": "英伟达CEO黄仁勋因丑闻辞职又复职，国会作证与对华芯片出口管制成焦点。",
@@ -705,18 +717,6 @@
       "strategy_count": 3,
       "tool_count": 2,
       "policy_count": 1
-    }
-  },
-  "2026-09-30": {
-    "date": "2026-09-30",
-    "highlight": "OpenAI 一天之内发布常驻智能体 dots、洽谈 1.4 万亿美元估值融资，同时被曝在澳大利亚政府服务器事件中'翻车'，风头与风险齐飞。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 1,
-      "strategy_count": 4,
-      "tool_count": 2,
-      "policy_count": 5
     }
   }
 }
