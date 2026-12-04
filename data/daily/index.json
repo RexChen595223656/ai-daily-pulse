@@ -1,4 +1,16 @@
 {
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "highlight": "英伟达CEO黄仁勋在参议院听证会上遭遇尴尬，OpenAI因气候问题被人权投诉，AI行业监管压力持续升温。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 0,
+      "strategy_count": 2,
+      "tool_count": 4,
+      "policy_count": 6
+    }
+  },
   "2026-12-03": {
     "date": "2026-12-03",
     "highlight": "伯尼·桑德斯宣布AI为“国家紧急状态”，英伟达CEO黄仁勋听证会承认芯片流向中国，AI监管与安全成今日焦点。",
@@ -705,18 +717,6 @@
       "strategy_count": 2,
       "tool_count": 3,
       "policy_count": 3
-    }
-  },
-  "2026-10-01": {
-    "date": "2026-10-01",
-    "highlight": "谷歌发布Gemini 4 Argon号称最强模型却仅限可信防御者使用，OpenAI推出GPT-6.1 Sol以五分之一价格对标，模型竞赛进入性价比与安全管控并行的新阶段。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 6,
-      "strategy_count": 3,
-      "tool_count": 2,
-      "policy_count": 1
     }
   }
 }
