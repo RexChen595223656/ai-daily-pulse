@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T10:45:23.303410+08:00",
+  "highlight": "英伟达CEO黄仁勋在参议院听证会上遭遇尴尬，OpenAI因气候问题被人权投诉，AI行业监管压力持续升温。",
+  "fun": {
+    "lucky": "英伟达",
+    "advice": "宜：低调行事，谨言慎行\n忌：在国会山吹牛",
+    "joke": "为什么AI程序员总带着伞？因为代码里全是云。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "policy",
+      "title": "硅谷，这就是你们的王？",
+      "title_en": "Silicon Valley, is this your king?",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "time": "3小时前",
+      "published": "2026-12-03T23:15:00+00:00",
+      "summary": "《The Verge》发表评论文章，质疑英伟达首席执行官黄仁勋在参议院银行委员会听证会上的表现。文章指出，许多人工智能支持者曾宣称黄仁勋是不可或缺的天才，英伟达乃至整个人工智能行业都离不开他，他能力超群且谈成了无人能及的供应链协议。然而作者在听证会上看到的却是另一番景象：黄仁勋在回答议员质询时表现糟糕，暴露出英伟达在芯片出口管制和供应链管理方面的漏洞。文章暗示，硅谷对黄仁勋的个人崇拜可能掩盖了公司治理和合规方面的深层问题。",
+      "snark": "硅谷造神运动翻车现场，原来天才也有嘴瓢的时候。"
+    },
+    {
+      "id": 2,
+      "cat": "policy",
+      "title": "加密末日传言不绝于耳",
+      "title_en": "Rumors of the encryption AI apocalypse keep coming",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "time": "3小时前",
+      "published": "2026-12-03T22:59:14+00:00",
+      "summary": "关于人工智能可能破解现有加密体系的警告正变得越来越严峻。Cloudflare首席执行官马修·普林斯在社交平台X上发文称“不要忽视这一点，不要低估它”，另有热门帖子称“比特币可能完了”。一群全球顶尖密码学家发表声明，呼吁“尽快”采用更先进的加密标准。尽管目前尚无确凿证据表明人工智能已实际破解主流加密算法，但业界对量子计算与人工智能结合可能带来的安全威胁日益担忧。专家指出，现有加密基础设施需要提前升级以应对未来风险，但迁移过程复杂且成本高昂。",
+      "snark": "每次都说狼来了，结果狼还在路上堵车。"
+    },
+    {
+      "id": 3,
+      "cat": "tool",
+      "title": "氛围编程初创公司转向广告增长，垃圾信息风险隐现",
+      "title_en": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "time": "4小时前",
+      "published": "2026-12-03T22:22:38+00:00",
+      "summary": "获得谷歌支持的Emergent和硅谷初创公司Replit正在将谷歌广告集成到其人工智能编程平台中，帮助用户吸引客户。这些所谓“氛围编程”平台允许用户通过自然语言描述来生成代码，如今它们希望通过广告变现来推动增长。然而，这一策略引发了人们对垃圾信息泛滥的担忧：如果每个用户都能轻松创建应用并通过广告推广，平台上可能出现大量低质量、重复性的内容。分析人士指出，广告模式虽然能带来收入，但可能损害用户体验和平台生态的健康发展。",
+      "snark": "写代码靠嘴，赚钱靠广告，这届初创公司真会玩。"
+    },
+    {
+      "id": 4,
+      "cat": "policy",
+      "title": "黄仁勋听证会的九个重要时刻",
+      "title_en": "9 big moments from Jensen Huang’s hearing",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "time": "4小时前",
+      "published": "2026-12-03T21:47:18+00:00",
+      "summary": "英伟达首席执行官黄仁勋在参议院银行委员会接受了约三小时的质询，议员们就国家安全关切和人工智能芯片走私至中国等问题向他施压。听证会还涉及他与前Megaspeed高管、被指为中国间谍的Alice Huang的私人关系，以及英伟达的公司治理问题。黄仁勋在作证时承认，如果客户转售芯片，公司无法可靠追踪其流向，并将芯片走私归咎于供应链“泄漏”。这场听证会暴露出英伟达在出口合规和内部管理方面面临的严峻挑战，也可能影响未来美国对华芯片出口政策的走向。",
+      "snark": "三个小时被拷问，芯片没追踪到，私生活倒被扒了个底朝天。"
+    },
+    {
+      "id": 5,
+      "cat": "policy",
+      "title": "OpenAI因气候污染面临人权投诉",
+      "title_en": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "time": "6小时前",
+      "published": "2026-12-03T20:22:46+00:00",
+      "summary": "一份提交给联合国人权理事会的新投诉指控OpenAI未能防止其高能耗人工智能数据中心对气候变化造成的“人权危害”。投诉称，OpenAI“未能采取充分行动预防或缓解”其运营对气候的负面影响，而这些影响波及全球弱势群体。投诉方认为，人工智能数据中心的巨大能源消耗和碳排放加剧了气候危机，侵犯了人们享有健康环境的权利。OpenAI尚未对此作出回应。此案凸显了人工智能行业在快速扩张过程中面临的环境责任和伦理审查压力。",
+      "snark": "训练模型烧的電，最后变成人权投诉的账单。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 6,
+      "cat": "strategy",
+      "title": "人工智能最重要的指标尚未亮红灯",
+      "title_en": "The most important indicator in AI hasn’t turned red yet",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "time": "6小时前",
+      "published": "2026-12-03T19:59:55+00:00",
+      "summary": "TechCrunch报道称，备受关注的图形处理器租赁价格目前保持稳定，表明计算市场正在评估英伟达的现状。图形处理器租赁价格被视为人工智能行业景气度的关键先行指标，因为算力需求直接反映模型训练和推理的活跃程度。尽管英伟达面临监管压力和供应链问题，租赁价格并未出现大幅下跌，说明市场对算力的需求依然强劲。不过，分析师提醒，如果英伟达的困境持续或加剧，租赁价格可能在未来数月出现波动，届时将成为行业降温的明确信号。",
+      "snark": "GPU租金没跌，说明大家还在疯狂烧钱训练模型，泡沫论者再等等。"
+    },
+    {
+      "id": 7,
+      "cat": "policy",
+      "title": "英伟达CEO黄仁勋将芯片走私归咎于供应链“泄漏”",
+      "title_en": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "time": "6小时前",
+      "published": "2026-12-03T19:52:11+00:00",
+      "summary": "英伟达首席执行官黄仁勋在参议院听证会上作证称，如果客户转售芯片，公司无法可靠追踪其流向，并将芯片走私问题归咎于供应链“泄漏”。他表示，英伟达的芯片一旦售出，经过多层分销商和代理商后，追踪最终用途变得极为困难。议员们对英伟达芯片可能通过第三方渠道流入中国表示严重关切，认为这可能违反美国出口管制规定。黄仁勋的证词暴露了全球芯片供应链的监管盲区，也引发了对英伟达是否应承担更多合规责任的辩论。",
+      "snark": "芯片出门概不负责，这供应链比外卖还难追踪。"
+    },
+    {
+      "id": 8,
+      "cat": "tool",
+      "title": "谷歌推出新游戏制作工具，主打与人工智能“共创”",
+      "title_en": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "time": "8小时前",
+      "published": "2026-12-03T18:00:00+00:00",
+      "summary": "谷歌宣布推出一款名为Pillowfort的实验性人工智能游戏制作工具，旨在实现“与人工智能共创”。该工具由Gemini 4模型系列驱动，允许用户构建、迭代和发布2D及3D游戏。谷歌表示，包括Ustwo在内的多家工作室已参与测试。Pillowfort的推出标志着谷歌在人工智能辅助创意工具领域的进一步布局，旨在降低游戏开发门槛，让非专业开发者也能快速制作游戏。不过，该工具目前仍处于实验阶段，其实际创作质量和可玩性有待验证。",
+      "snark": "以后做游戏不用写代码，只要会许愿就行。"
+    },
+    {
+      "id": 9,
+      "cat": "tool",
+      "title": "Gemini API推出对话中指令功能",
+      "title_en": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "time": "8小时前",
+      "published": "2026-12-03T18:00:00+00:00",
+      "summary": "谷歌在Gemini API中预览推出“对话中指令和工具变更”功能，允许开发者在对话进行过程中动态调整模型指令和可用工具，而无需重新开始对话。这意味着开发者可以在用户交互过程中实时修改人工智能的行为，例如在对话中途切换任务、更新约束条件或启用新的工具。该功能提升了API的灵活性和交互性，适用于需要多轮复杂对话的场景，如客服机器人、教育辅导和协作助手。目前该功能处于预览阶段，开发者可申请测试。",
+      "snark": "终于可以在聊天中途改需求了，产品经理狂喜。"
+    },
+    {
+      "id": 10,
+      "cat": "tool",
+      "title": "我的AI购物代理在黑色星期五让我失望了",
+      "title_en": "My AI shopping agent failed me on Black Friday",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "time": "9小时前",
+      "published": "2026-12-03T17:42:52+00:00",
+      "summary": "在假日购物季来临之际，科技公司推出了面向消费者的机器人，声称能读取用户邮件、浏览网页并代为购物。这些AI代理承诺可以搜索商品、完成结账流程并自动下单。然而，《The Verge》记者在黑色星期五实测中发现，这些代理表现令人失望：它们要么无法正确识别商品规格，要么在结账环节卡住，甚至买错了东西。测试表明，尽管AI购物代理的概念诱人，但在处理复杂电商网站、验证码和支付环节时仍存在明显短板，距离真正可靠的自主购物还有相当距离。",
+      "snark": "让AI帮你抢打折货，结果它给你买了三箱猫粮。"
+    },
+    {
+      "id": 11,
+      "cat": "strategy",
+      "title": "黄仁勋称“董事会没有让我离开”",
+      "title_en": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "time": "9小时前",
+      "published": "2026-12-03T17:36:34+00:00",
+      "summary": "英伟达首席执行官黄仁勋在参议院听证会上作证时表示，他辞去英伟达职务是因为违反了公司行为准则——他与一名高级员工发生了婚外情。黄仁勋强调，董事会并没有要求他离开。这一证词回应了外界对他与公司治理关系的猜测。此前有报道称，黄仁勋与一名被指为中国间谍的前高管存在私人关系，引发了对英伟达内部安全和合规的质疑。黄仁勋的坦白虽然澄清了部分事实，但也让英伟达的公司治理和企业文化问题再次成为焦点。",
+      "snark": "自己辞职和被炒鱿鱼，在国会山上是两个完全不同的故事。"
+    },
+    {
+      "id": 12,
+      "cat": "policy",
+      "title": "领英上的人工智能帖子依然泛滥",
+      "title_en": "LinkedIn still has a ton of AI posts",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "time": "9小时前",
+      "published": "2026-12-03T17:30:05+00:00",
+      "summary": "人工智能内容检测公司GPTZero的数据显示，领英上被检测为完全由人工智能撰写的帖子比例从三月份的约30%上升至七月份的42%。尽管领英在五月份宣布了一项限制人工智能垃圾帖子可见度的政策，但效果似乎有限。彭博社报道称，这一数据表明人工智能生成内容在职业社交平台上持续泛滥，用户对低质量、模板化内容的抱怨不断增加。领英表示将继续改进检测和治理措施，但如何在鼓励内容创作与维护平台质量之间取得平衡，仍是一大挑战。",
+      "snark": "领英上人人都是思想领袖，可惜思想是AI批量生产的。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 0,
+    "strategy_count": 2,
+    "tool_count": 4,
+    "policy_count": 6
+  }
+}
