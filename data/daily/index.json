@@ -1,4 +1,16 @@
 {
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "highlight": "阿里开源Qwen4-35B-A3B支持百万上下文，Mistral推出碰撞模拟基础模型，台积电追加千亿美元扩产。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 3,
+      "strategy_count": 3,
+      "tool_count": 2,
+      "policy_count": 4
+    }
+  },
   "2026-12-04": {
     "date": "2026-12-04",
     "highlight": "英伟达CEO黄仁勋在参议院听证会上遭遇尴尬，OpenAI因气候问题被人权投诉，AI行业监管压力持续升温。",
@@ -705,18 +717,6 @@
       "strategy_count": 4,
       "tool_count": 3,
       "policy_count": 2
-    }
-  },
-  "2026-10-02": {
-    "date": "2026-10-02",
-    "highlight": "谷歌把芯片送上天探索太空数据中心，OpenAI 一边砍安全团队一边让 ChatGPT 试衣服，AI 行业在星辰大海和穿衣镜之间反复横跳。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 4,
-      "strategy_count": 2,
-      "tool_count": 3,
-      "policy_count": 3
     }
   }
 }
