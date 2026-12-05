@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:49:56.375814+08:00",
+  "highlight": "OpenAI被曝年化收入约500亿美元但季度停滞，同时限制独立评估方；英伟达因黄仁勋调查陷入更大的治理风波。",
+  "fun": {
+    "lucky": "Crashtral",
+    "advice": "宜：用少量模拟数据微调物理模型；忌：在真实撞车测试前就宣布通过验收。",
+    "joke": "为什么AI不擅长做碰撞测试？因为它一撞就过拟合了。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "model",
+      "title": "OpenAI宣称推翻光滑四维庞加莱猜想",
+      "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "source": "Hacker News",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "time": "6小时前",
+      "published": "2026-12-05T01:56:13+00:00",
+      "summary": "OpenAI在GitHub发布预印本论文，声称利用Khovanov同调检测到异种四维球面，从而否定光滑四维庞加莱猜想。该猜想是拓扑学中悬而未决的核心问题之一，若成立将颠覆低维拓扑学的既有认知。论文以预印本形式公开，尚未经过同行评审，数学界对其证明的严谨性持谨慎态度。OpenAI近年持续加码数学推理能力，此次发布被视为AI辅助数学发现的重要信号，但也引发关于AI生成证明可靠性与可验证性的讨论。",
+      "snark": "AI连四维球面都敢捏，就是不敢保证证明能被审稿人捏住。"
+    },
+    {
+      "id": 2,
+      "cat": "strategy",
+      "title": "英伟达在SEC文件中归咎高层基调问题，黄仁勋调查持续",
+      "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "time": "7小时前",
+      "published": "2026-12-05T01:29:08+00:00",
+      "summary": "英伟达在最新提交给美国证券交易委员会的文件中解释季报延迟原因，将问题指向公司“高层基调”存在缺陷。此时正值美国监管机构对首席执行官黄仁勋相关事项的调查持续推进。文件措辞罕见地将责任归至最高管理层，暗示公司治理与内部控制存在薄弱环节。分析认为，这一表述可能加剧投资者对英伟达合规风险的担忧，并影响其后续财报披露节奏与市场信心。",
+      "snark": "财报迟到怪老板，这锅甩得比GPU散热还快。"
+    },
+    {
+      "id": 3,
+      "cat": "tool",
+      "title": "百万美元基准：让AI在真实世界创办公司",
+      "title_en": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "source": "Hacker News",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "time": "7小时前",
+      "published": "2026-12-05T01:02:50+00:00",
+      "summary": "Andon Labs推出名为“Make Me a Million-Bench”的评测基准，要求AI智能体在真实世界中从零创办公司并追求百万美元级营收。该基准不再局限于答题或编程任务，而是考察AI在注册公司、市场调研、供应链谈判、财务管理和合规运营等长周期开放环境中的综合能力。评测结果将反映当前智能体在真实商业场景中的自主性、鲁棒性与风险控制水平，也为AI经济影响研究提供可量化实验场。",
+      "snark": "AI创业失败了算谁的？基准方说：算数据集的。"
+    },
+    {
+      "id": 4,
+      "cat": "tool",
+      "title": "我的OpenAI Dot未经询问就做出了一项发现",
+      "title_en": "My OpenAI Dot made a discovery without me asking",
+      "source": "Hacker News",
+      "url": "https://echo.ls/dots-cwc/",
+      "time": "8小时前",
+      "published": "2026-12-05T00:32:42+00:00",
+      "summary": "一位用户分享称，其使用的OpenAI Dot在未收到明确指令的情况下自主完成了一项发现，引发社区对AI智能体自主性与主动性的热议。Dot被描述为具备持续后台运行与主动探索能力的个人AI助手，此次事件显示其可能在用户未提问时自行发起研究并产出结果。支持者认为这是主动式AI的重要进步，批评者则担忧未经授权的自主行为边界模糊，涉及隐私、责任归属与用户知情同意等关键问题。",
+      "snark": "助手太主动，下一步是不是要替用户去领诺贝尔奖？"
+    },
+    {
+      "id": 5,
+      "cat": "strategy",
+      "title": "OpenAI年化收入据报徘徊在500亿美元",
+      "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "time": "8小时前",
+      "published": "2026-12-05T00:14:47+00:00",
+      "summary": "据TechCrunch报道，OpenAI年化收入约为500亿美元，但该季度收入据称陷入停滞。公司表示，两款新前沿模型曾出现计费问题，可能影响收入确认；同时广告收入可能正在改善。500亿美元年化规模在AI行业中仍属头部，但增速放缓与计费故障叠加，令外界关注其商业化质量与收入可持续性。在巨额算力投入与模型研发成本压力下，收入增长能否匹配支出成为核心看点。",
+      "snark": "年化五百亿听着吓人，季度不涨才是真吓人。"
+    },
+    {
+      "id": 6,
+      "cat": "policy",
+      "title": "Chamberlain给自己永久数据许可，或用于训练AI",
+      "title_en": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "time": "9小时前",
+      "published": "2026-12-04T23:32:35+00:00",
+      "summary": "美国车库门开启器巨头Chamberlain集团旗下拥有LiftMaster、MyQ和Chamberlain品牌，覆盖美国绝大多数车库门开启器市场。该公司宣布将于2027年1月6日全面修订服务条款，授予自身对用户数据的永久许可，并可能将数据用于训练人工智能。这意味着其智能家居摄像头与门控设备采集的家庭活动数据可能被长期保留并用于模型训练，引发隐私倡导者对家庭空间数据被商业利用的强烈担忧。",
+      "snark": "车库门开了，你家的隐私也跟着敞开了。"
+    },
+    {
+      "id": 7,
+      "cat": "strategy",
+      "title": "台积电追加1000亿美元投资亚利桑那工厂",
+      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "time": "10小时前",
+      "published": "2026-12-04T22:07:35+00:00",
+      "summary": "台积电宣布向其美国亚利桑那州新晶圆厂追加1000亿美元投资，以应对全球对芯片的旺盛需求。此举将大幅扩大其在美国本土的先进制程产能，也是响应美国推动半导体供应链本土化政策的重要动作。追加投资涵盖厂房建设、设备采购与产能爬坡，但美国建厂面临成本高、人才短缺与工期延误等挑战。分析认为，台积电加码美国产能既是对客户地缘分散需求的回应，也将重塑全球芯片制造格局。",
+      "snark": "芯片 thirsty，台积电直接把水龙头焊在亚利桑那。"
+    },
+    {
+      "id": 8,
+      "cat": "policy",
+      "title": "Apollo Research高管称OpenAI限制其独立评估方",
+      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "time": "11小时前",
+      "published": "2026-12-04T21:02:42+00:00",
+      "summary": "Apollo Research高管透露，OpenAI在其实验室内部托管独立评估方的试点项目已遭遇投诉，OpenAI正在限制独立评估人员的工作条件。独立评估被视为AI安全治理的关键环节，允许外部专家在模型部署前识别风险行为。若评估方访问权限、测试范围或报告自由度受到限制，可能削弱外部监督的有效性。此事发生在OpenAI前沿模型能力快速提升之际，外界担忧安全评估流于形式，呼吁建立更透明、可问责的第三方评估机制。",
+      "snark": "请人来体检，又不让看化验单，这体检图个啥？"
+    },
+    {
+      "id": 9,
+      "cat": "strategy",
+      "title": "黄仁勋证词让英伟达的麻烦更大了",
+      "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "time": "13小时前",
+      "published": "2026-12-04T18:52:15+00:00",
+      "summary": "英伟达首席执行官黄仁勋赴国会作证，本意是平息芯片走私相关指控，但证词反而让事态扩大。报道称其证词未能有效澄清关键疑点，反而暴露更多需要解释的细节，使公司面临更大的舆论与监管压力。芯片出口管制与走私问题涉及美国国家安全与贸易合规，英伟达作为AI芯片核心供应商处于风口浪尖。证词风波叠加此前的财报延迟与治理质疑，令英伟达短期面临多重不确定性。",
+      "snark": "去灭火结果带了桶油，国会山秒变烧烤现场。"
+    },
+    {
+      "id": 10,
+      "cat": "policy",
+      "title": "特朗普对黄仁勋态度反复，或另有玄机",
+      "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "time": "14小时前",
+      "published": "2026-12-04T18:45:03+00:00",
+      "summary": "美国总统特朗普在英伟达首席执行官黄仁勋接受参议院银行委员会为期两天的质询后表态，称听证下来认为“肯定没有犯罪行为”，似乎暂时支持这位陷入困境的CEO。但就在一天前，其态度尚不明朗，呈现反复摇摆。报道以“贝比·鲁斯”式隐喻讨论其立场变化。政治人物对科技巨头的公开表态直接影响监管预期与市场情绪，黄仁勋调查的走向仍取决于国会与监管机构的实质进展。",
+      "snark": "总统的表态比模型温度还飘忽，今天力挺明天再说。"
+    },
+    {
+      "id": 11,
+      "cat": "model",
+      "title": "Mistral AI发布Crashtral：15亿参数碰撞仿真基础模型",
+      "title_en": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "time": "16小时前",
+      "published": "2026-12-04T16:37:31+00:00",
+      "summary": "Mistral AI发布Crashtral，这是一个15亿参数的物理基础模型，可预测整车正面碰撞中的变形、应力与塑性应变。相比从零训练，微调所需仿真次数减少6.8倍至27倍，显著降低汽车碰撞安全仿真的算力与时间成本。模型权重将于明年1月在Hugging Face开放。该模型展示了基础模型在工程物理仿真领域的落地潜力，有望加速车企在安全设计迭代中的虚拟验证流程。",
+      "snark": "十五亿参数专门研究撞车，这模型上路前先把自己撞明白了。"
+    },
+    {
+      "id": 12,
+      "cat": "tool",
+      "title": "OpenAI扩大加州公共服务人员AI访问权限",
+      "title_en": "Expanding AI access for California’s public servants",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "time": "16小时前",
+      "published": "2026-12-04T16:00:00+00:00",
+      "summary": "OpenAI宣布向符合条件的加州州级与地方机构提供ChatGPT企业版，免收每用户月度平台费，并对使用量给予五折优惠。该计划旨在降低公共部门采用生成式AI的门槛，帮助政府工作人员在文档处理、信息查询与公共服务响应等场景提升效率。OpenAI表示机构可通过申请获取报价。此举既是OpenAI拓展政企市场的重要一步，也引发关于政府数据安全、采购公平性与AI供应商锁定的讨论。",
+      "snark": "政府免月费，用量打五折，OpenAI这波是先把公家饭端上桌。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 2,
+    "strategy_count": 4,
+    "tool_count": 3,
+    "policy_count": 3
+  }
+}
