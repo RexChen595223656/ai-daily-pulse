@@ -1,4 +1,16 @@
 {
+  "2026-12-06": {
+    "date": "2026-12-06",
+    "highlight": "OpenAI与Anthropic联手披露互联网加密弱点，黄仁勋国会作证138次称不记得。",
+    "count": 11,
+    "stats": {
+      "total": 11,
+      "model_count": 2,
+      "strategy_count": 3,
+      "tool_count": 3,
+      "policy_count": 3
+    }
+  },
   "2026-12-05": {
     "date": "2026-12-05",
     "highlight": "阿里开源Qwen4-35B-A3B支持百万上下文，Mistral推出碰撞模拟基础模型，台积电追加千亿美元扩产。",
@@ -704,18 +716,6 @@
       "model_count": 3,
       "strategy_count": 3,
       "tool_count": 4,
-      "policy_count": 2
-    }
-  },
-  "2026-10-03": {
-    "date": "2026-10-03",
-    "highlight": "AI 摘要暂时不可用，请稍后刷新",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 3,
-      "strategy_count": 4,
-      "tool_count": 3,
       "policy_count": 2
     }
   }
