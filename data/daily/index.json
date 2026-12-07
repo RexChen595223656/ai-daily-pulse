@@ -1,4 +1,16 @@
 {
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "highlight": "亚马逊开源时序大模型Chronos-3，苹果谋划AI代理应用商店，AI行业监管与商业化争议不断。",
+    "count": 8,
+    "stats": {
+      "total": 8,
+      "model_count": 1,
+      "strategy_count": 2,
+      "tool_count": 1,
+      "policy_count": 4
+    }
+  },
   "2026-12-06": {
     "date": "2026-12-06",
     "highlight": "OpenAI与Anthropic联手披露互联网加密弱点，黄仁勋国会作证138次称不记得。",
@@ -705,18 +717,6 @@
       "strategy_count": 3,
       "tool_count": 3,
       "policy_count": 0
-    }
-  },
-  "2026-10-04": {
-    "date": "2026-10-04",
-    "highlight": "OpenAI安全负责人离职炮轰公司文化崩坏，AI安全治理再成焦点。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 3,
-      "strategy_count": 3,
-      "tool_count": 4,
-      "policy_count": 2
     }
   }
 }
