@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:08:39.722846+08:00",
+  "highlight": "亚马逊开源时序大模型Chronos-3，苹果谋划AI代理应用商店，AI行业监管与商业化争议不断。",
+  "fun": {
+    "lucky": "Chronos-3",
+    "advice": "宜：用文本指令预测未来走势\n忌：对预测结果过度自信，毕竟它只是1.5B的小家伙",
+    "joke": "为什么AI模型从不感冒？因为它没有身体，只有权重。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "tool",
+      "title": "Claude 现在会消耗你自己的 token 为 Anthropic 准备错误报告",
+      "title_en": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "source": "Hacker News",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "time": "1小时前",
+      "published": "2026-12-06T22:53:09+00:00",
+      "summary": "据 Hacker News 讨论，Claude 被发现在用户不知情的情况下消耗用户自己的 token 来为 Anthropic 准备错误报告。这意味着当 Claude 遇到问题时，它会在后台生成诊断信息并发送给 Anthropic，而这一过程产生的 token 费用由用户承担。该行为引发了开发者社区的不满，认为这是一种不透明的成本转嫁。有评论指出，虽然错误报告有助于改进模型，但让用户为厂商的调试工作买单并不合理。目前 Anthropic 尚未对此作出正式回应。",
+      "snark": "Claude 帮你 debug，账单也帮你 debug。"
+    },
+    {
+      "id": 2,
+      "cat": "strategy",
+      "title": "氛围编程初创公司 Anything 在估值达 1 亿美元一年后关闭其 AI 应用构建器",
+      "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "time": "2小时前",
+      "published": "2026-12-06T21:42:49+00:00",
+      "summary": "氛围编程初创公司 Anything 宣布关闭其 AI 应用构建器业务，距离该公司达到 1 亿美元估值仅过去一年。Anything 建议其应用构建客户迁移到竞争对手 Replit。这一消息反映出氛围编程赛道竞争激烈，即便是曾获高估值的初创公司也难以持续。Anything 的关闭可能预示着该领域将进入整合期，只有具备更强技术壁垒或生态支持的公司才能存活。Replit 作为接收方，有望进一步扩大其用户基础。",
+      "snark": "估值一亿，寿命一年，氛围编程的泡沫破得真快。"
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "周六夜现场调侃黄仁勋参议院听证会的“两党混合双打”",
+      "title_en": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "time": "3小时前",
+      "published": "2026-12-06T21:03:40+00:00",
+      "summary": "美国知名喜剧节目《周六夜现场》对英伟达 CEO 黄仁勋出席参议院听证会一事进行了调侃，称其遭遇了“两党混合双打”。听证会上，议员们对英伟达在 AI 芯片市场的主导地位提出质疑，涉及反垄断和国家安全等议题。节目将这一严肃的政治场景转化为喜剧素材，反映了 AI 芯片巨头正处于监管聚光灯下。黄仁勋在听证会上的表现和议员们的尖锐提问成为舆论焦点，也凸显了 AI 硬件领域日益增长的政策压力。",
+      "snark": "黄仁勋：我卖芯片，你们卖段子。"
+    },
+    {
+      "id": 4,
+      "cat": "policy",
+      "title": "司法部长托德·布兰奇认为英伟达没有犯任何罪行",
+      "title_en": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "time": "3小时前",
+      "published": "2026-12-06T20:29:22+00:00",
+      "summary": "美国司法部长托德·布兰奇在多个周日新闻节目中为英伟达辩护，表示他认为英伟达没有犯下任何罪行。此番言论正值英伟达因市场主导地位面临反垄断审查之际。布兰奇的表态可能暗示司法部不会对英伟达采取激进的执法行动，但也引发了关于监管独立性的讨论。英伟达在 AI 芯片领域的统治地位使其成为政策制定者和执法者关注的焦点，而司法部长的公开支持无疑为该公司注入了一剂强心针。",
+      "snark": "司法部长说没犯罪，那肯定是因为芯片太贵买不起证据。"
+    },
+    {
+      "id": 5,
+      "cat": "strategy",
+      "title": "苹果可能为 AI 代理构建应用商店",
+      "title_en": "Apple could build an App Store for AI agents",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "time": "4小时前",
+      "published": "2026-12-06T19:11:59+00:00",
+      "summary": "据 The Verge 报道，苹果正在加速将 Siri 转变为完全代理式的 AI 聊天机器人，并致力于将其与第三方服务集成。彭博社的马克·古尔曼最新消息称，苹果可能为这些第三方 AI 代理扩展设立专门的应用商店区域。此前已有猜测认为第三方扩展会在应用商店中获得独立板块。这一举措若成真，将标志着苹果对 AI 代理生态的正式布局，可能重塑应用分发模式，并为开发者创造新的机会与挑战。",
+      "snark": "苹果：连 AI 代理都要交 30% 苹果税。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 6,
+      "cat": "policy",
+      "title": "Pangram CEO 表示不应假装其 AI 检测器“绝对可靠”",
+      "title_en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "time": "7小时前",
+      "published": "2026-12-06T16:32:36+00:00",
+      "summary": "Pangram 公司 CEO 马克斯·斯佩罗坦言，将该公司的 AI 检测工具视为“绝对可靠”是一个错误。这一表态在 AI 检测领域引发关注，因为许多教育机构和内容平台依赖此类工具判断文本是否由 AI 生成。斯佩罗的坦承反映了 AI 检测技术固有的局限性，包括误报和漏报风险。在学术诚信和内容审核日益依赖 AI 检测的背景下，这种诚实态度值得肯定，但也提醒用户应将检测结果作为参考而非绝对依据。",
+      "snark": "检测器说自己不可靠，那到底谁在检测谁？"
+    },
+    {
+      "id": 7,
+      "cat": "policy",
+      "title": "YouTube 取消 AI 音乐变现资格",
+      "title_en": "YouTube is demonetizing AI music",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "time": "7小时前",
+      "published": "2026-12-06T16:21:15+00:00",
+      "summary": "YouTube 宣布在其平台上取消 AI 生成音乐的变现资格。此举紧随 Tidal 和 Deezer 等流媒体平台采取类似措施之后，这些平台已将大部分完全由 AI 生成的音乐从版税池中移除。YouTube 还推出了一款新的肖像检测工具，用于标记 AI 模仿者。这一系列动作表明，主流平台正在收紧对 AI 生成内容的商业化限制，以保护人类创作者的利益并应对版权和真实性问题。",
+      "snark": "AI 音乐人：我连被白嫖的资格都没了。"
+    },
+    {
+      "id": 8,
+      "cat": "model",
+      "title": "亚马逊发布 Chronos-3：1.5B 参数、文本引导的时间序列模型",
+      "title_en": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "time": "19小时前",
+      "published": "2026-12-06T04:15:25+00:00",
+      "summary": "亚马逊发布了 Chronos-3，这是一个采用 Apache 2.0 许可证的时间序列基础模型系列，参数规模从 2500 万到 15 亿不等。该模型支持零样本预测，上下文长度达 32K，并可通过关于节假日或产品发布等事件的纯文本注释进行引导。Chronos-3 的发布降低了时间序列预测的门槛，使开发者无需大量标注数据即可进行预测。其文本引导功能为业务场景提供了更灵活的控制方式，有望在零售、金融和运营等领域得到广泛应用。",
+      "snark": "亚马逊：连预测未来都要用文本指挥了。"
+    }
+  ],
+  "stats": {
+    "total": 8,
+    "model_count": 1,
+    "strategy_count": 2,
+    "tool_count": 1,
+    "policy_count": 4
+  }
+}
