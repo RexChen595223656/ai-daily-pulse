@@ -1,4 +1,16 @@
 {
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "highlight": "Cohere开源语音识别模型、OpenAI加强ChatGPT暴力干预、英伟达CEO降薪至1美元，AI行业在技术、安全与商业间寻找平衡。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 2,
+      "strategy_count": 4,
+      "tool_count": 3,
+      "policy_count": 3
+    }
+  },
   "2026-12-09": {
     "date": "2026-12-09",
     "highlight": "微软警告AI已失控并呼吁立法，Anthropic禁止Claude破解加密，AI安全与监管成今日焦点。",
@@ -705,18 +717,6 @@
       "strategy_count": 4,
       "tool_count": 3,
       "policy_count": 3
-    }
-  },
-  "2026-10-08": {
-    "date": "2026-10-08",
-    "highlight": "OpenAI发布GPT-6与智能界面，微软推出英伟达芯片AI电脑，AI巨头竞争全面升温。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 3,
-      "strategy_count": 3,
-      "tool_count": 5,
-      "policy_count": 1
     }
   }
 }
