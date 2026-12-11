@@ -1,4 +1,16 @@
 {
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "highlight": "英伟达承诺保留AI云系统所有权以打击芯片走私，谷歌Gemini连发转录与Chrome技能更新。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 2,
+      "strategy_count": 0,
+      "tool_count": 6,
+      "policy_count": 4
+    }
+  },
   "2026-12-10": {
     "date": "2026-12-10",
     "highlight": "Cohere开源语音识别模型、OpenAI加强ChatGPT暴力干预、英伟达CEO降薪至1美元，AI行业在技术、安全与商业间寻找平衡。",
@@ -704,18 +716,6 @@
       "model_count": 3,
       "strategy_count": 4,
       "tool_count": 2,
-      "policy_count": 3
-    }
-  },
-  "2026-10-09": {
-    "date": "2026-10-09",
-    "highlight": "OpenAI 收入缩水两百亿美元，谷歌把 Gemini 变成会自己发邮件的数字员工，AI 圈今天主打一个又穷又能干。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 2,
-      "strategy_count": 4,
-      "tool_count": 3,
       "policy_count": 3
     }
   }
