@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:04:33.148871+08:00",
+  "highlight": "OpenAI发布GPT-6.3 Astra，编程基准67.3%且价格不变；Claude用户最关心AI安全；谷歌DeepMind推出AlphaFold Kinome。",
+  "fun": {
+    "lucky": "GPT-6.3 Astra",
+    "advice": "宜：连夜升级API调用；忌：在终端基准测试里跟它比手速。",
+    "joke": "为什么大模型从不迷路？因为它总在训练时把路“过拟合”了一遍。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "strategy",
+      "title": "2027年苹果或推出智能眼镜及多款iPhone",
+      "title_en": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "time": "2小时前",
+      "published": "2026-12-13T21:51:05+00:00",
+      "summary": "据科技媒体TechCrunch报道，苹果计划在2027年iPhone问世20周年之际推出一系列新产品，其中包括智能眼镜和大量新款iPhone。这一时间节点被视为苹果产品线的重要更新周期，智能眼镜的加入意味着苹果可能在可穿戴设备领域进一步扩展，与现有Apple Watch和AirPods形成更完整的生态。报道指出，苹果将以“密集发布”的方式纪念这一里程碑，但具体产品细节和功能尚未披露。业界关注苹果能否在智能眼镜市场复制其在智能手机领域的成功，同时面临Meta等竞争对手的先发压力。",
+      "snark": "苹果终于想起眼镜也是可穿戴设备，就是不知道会不会卖得比Vision Pro便宜。"
+    },
+    {
+      "id": 2,
+      "cat": "policy",
+      "title": "Claude用户最大诉求是AI安全",
+      "title_en": "Claude users’ biggest request is AI safety",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "time": "4小时前",
+      "published": "2026-12-13T19:33:17+00:00",
+      "summary": "Anthropic对490,074名Claude和Claude Code用户进行了调查，询问AI对他们生活的影响以及他们对公司的期望。结果显示，用户最强烈的诉求集中在AI安全方面，而非单纯的功能增强或价格优惠。这一调查覆盖了开发者与普通用户群体，反映出随着AI深入日常工作流，用户对模型可靠性、输出可控性和数据隐私的关注度显著上升。Anthropic表示将把调查结果纳入后续产品路线图，但未公布具体安全改进时间表。该数据也暗示，在竞争激烈的AI市场中，安全口碑可能成为用户留存的关键因素。",
+      "snark": "用户一边让Claude写代码，一边求它别乱来，像极了让熊孩子自己写作业。"
+    },
+    {
+      "id": 3,
+      "cat": "model",
+      "title": "Aleph Alpha发布Bienenelfe-Mini：11.9B混合专家模型，激活参数0.65B",
+      "title_en": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+      "time": "7小时前",
+      "published": "2026-12-13T16:54:20+00:00",
+      "summary": "德国AI公司Aleph Alpha发布了Bienenelfe-Mini，这是一个支持英语和德语的混合专家（MoE）模型，总参数量11.9B，但每次推理仅激活0.65B参数。该模型可在单张GPU上运行，采用Apache 2.0许可证开源，并公开了每个训练阶段的检查点。这种设计大幅降低了部署门槛，适合资源有限的开发者和研究团队。Bienenelfe-Mini的英德双语能力也瞄准了欧洲市场对本地语言模型的需求。Aleph Alpha表示，开放全阶段检查点旨在促进可复现研究，但模型在复杂推理任务上的表现尚未与更大规模模型进行对比。",
+      "snark": "11.9B参数只激活0.65B，像公司开会只来了一个干活的。"
+    },
+    {
+      "id": 4,
+      "cat": "policy",
+      "title": "互联网流传的AI维京人低质视频另有隐情",
+      "title_en": "There’s more to the AI viking slop that’s circulating the internet",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "time": "8小时前",
+      "published": "2026-12-13T16:00:00+00:00",
+      "summary": "TechCrunch报道称，近期在网络上流传的AI生成维京人主题视频并非单纯的低质内容，其视觉意象与极右翼政治运动存在关联。这些视频利用AI生成工具批量制作，以维京战士、北欧神话等元素包装，在社交媒体上广泛传播。报道指出，此类内容可能被用于传播极端主义叙事或招募受众，而AI的低成本生成能力加剧了治理难度。平台方目前对这类“AI垃圾内容”的识别和拦截仍不完善，研究者呼吁关注生成内容背后的意识形态动机，而非仅将其视为技术滥用的噪音。",
+      "snark": "AI维京人视频看着像历史频道，点开发现是政治频道。"
+    },
+    {
+      "id": 5,
+      "cat": "tool",
+      "title": "研究发现俄罗斯方块等电子游戏可阻碍AI网络攻击",
+      "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "time": "9小时前",
+      "published": "2026-12-13T15:00:00+00:00",
+      "summary": "研究人员发现，俄罗斯方块等电子游戏可以作为一种非常规工具，用于对抗日益增长的AI驱动网络攻击。其原理可能与游戏对注意力机制或决策节奏的干扰有关，具体机制尚未完全公开。研究团队指出，在特定场景下，让AI攻击系统“分心”于游戏任务，能够降低其攻击成功率或延缓攻击进程。这一发现为AI安全防御提供了新思路，即通过引入可控的干扰任务来削弱攻击者的自动化能力。不过，该方法目前仍处于实验阶段，距离实际部署还有距离，且可能被更强大的攻击模型绕过。",
+      "snark": "以后网络安全工程师的工位上标配一台游戏机，老板还不能说摸鱼。"
+    },
+    {
+      "id": 6,
+      "cat": "model",
+      "title": "大语言模型如何训练：从原始网页文本到推理模型的分步指南",
+      "title_en": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "time": "12小时前",
+      "published": "2026-12-13T11:27:32+00:00",
+      "summary": "MarkTechPost发布了一份关于大语言模型训练流程的详细指南，将训练分为两个主要阶段：预训练和后训练。预训练阶段在数万亿token上预测下一个token，后训练阶段则包括监督微调（SFT）、偏好优化和强化学习。文章引用了Llama 3、Chinchilla、InstructGPT和DeepSeek的具体数据，展示了各阶段的计算规模、数据配比和训练目标。指南强调，预训练决定模型的基础能力，后训练则塑造其指令遵循和推理表现。对于开发者而言，理解这些阶段的资源分配和权衡，有助于设计更高效的训练方案，但文章也指出实际训练还涉及大量工程细节。",
+      "snark": "看完训练指南觉得自己也能训大模型，一看电费单立刻清醒。"
+    },
+    {
+      "id": 7,
+      "cat": "model",
+      "title": "谷歌DeepMind发布AlphaFold Kinome：跨6物种1.54亿激酶预测",
+      "title_en": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "time": "13小时前",
+      "published": "2026-12-13T10:25:40+00:00",
+      "summary": "谷歌DeepMind发布了AlphaFold Kinome，这是一个基于AlphaFold 3的模型，用于预测哪种丝氨酸/苏氨酸激酶会磷酸化特定蛋白质位点。该模型在AlphaFold数据库中提供了跨6个物种的1.547亿条预测结果。激酶信号通路是药物研发的重要靶点，AlphaFold Kinome有望加速相关基础研究和靶点筛选。DeepMind表示，这些预测覆盖了人类及常见模式生物，但模型输出仍需实验验证。该发布延续了AlphaFold在结构生物学领域的扩展策略，从蛋白质结构预测走向功能与相互作用预测。",
+      "snark": "AlphaFold现在连谁给谁“贴标签”都要管，蛋白质社交网络实锤。"
+    },
+    {
+      "id": 8,
+      "cat": "model",
+      "title": "OpenAI发布GPT-6.3 Astra：终端基准4.1得分67.3%，价格不变",
+      "title_en": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "time": "20小时前",
+      "published": "2026-12-13T03:17:46+00:00",
+      "summary": "OpenAI发布了新一代旗舰模型GPT-6.3 Astra，主打编程、设计和专业工作场景。该模型保持每百万输入token 8美元、输出40美元的API定价不变，新增24小时持久推理模式，并在终端基准测试Terminal-Bench 4.1上取得67.3%的成绩。持久推理模式允许模型在更长时间跨度内保持任务上下文，适合复杂多步骤工作流。OpenAI未披露模型参数量或训练数据细节，但强调其在代码生成和工具调用方面的提升。分析认为，在价格不变的前提下提升基准表现，意在巩固开发者生态并应对来自Anthropic和谷歌的竞争。",
+      "snark": "价格不变性能提升，OpenAI这次良心到让人怀疑是不是标错了价。"
+    },
+    {
+      "id": 9,
+      "cat": "tool",
+      "title": "Cloudflare发布Clef 2：Workers AI上的开源权重决策模型",
+      "title_en": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+      "time": "21小时前",
+      "published": "2026-12-13T02:41:28+00:00",
+      "summary": "Cloudflare发布了Clef 2，这是一个基于Qwen4混合专家架构的Apache 2.0决策模型，运行在Workers AI平台上。该模型可读取文本、JSON以及最多32张图像，输出概率而非文本，每百万输入token收费0.24美元。与生成式模型不同，Clef 2定位为决策模型，适合分类、路由和风控等场景。开源权重和低定价降低了开发者构建AI决策管道的门槛，同时Workers AI的边缘部署能力可减少延迟。Cloudflare表示，Clef 2在多模态输入下保持轻量，但概率输出的校准和可解释性仍需开发者自行评估。",
+      "snark": "输出概率不输出文本，这模型像极了我那只会说“可能吧”的同事。"
+    }
+  ],
+  "stats": {
+    "total": 9,
+    "model_count": 4,
+    "strategy_count": 1,
+    "tool_count": 2,
+    "policy_count": 2
+  }
+}

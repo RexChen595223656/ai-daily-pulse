@@ -1,4 +1,28 @@
 {
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "highlight": "OpenAI发布GPT-6.3 Astra，编程基准67.3%且价格不变；Claude用户最关心AI安全；谷歌DeepMind推出AlphaFold Kinome。",
+    "count": 9,
+    "stats": {
+      "total": 9,
+      "model_count": 4,
+      "strategy_count": 1,
+      "tool_count": 2,
+      "policy_count": 2
+    }
+  },
+  "2026-12-13": {
+    "date": "2026-12-13",
+    "highlight": "OpenAI 一边被曝营收放缓、一边用 Lean 验证黎曼猜想，数学与钱包都在接受检验。",
+    "count": 10,
+    "stats": {
+      "total": 10,
+      "model_count": 3,
+      "strategy_count": 3,
+      "tool_count": 1,
+      "policy_count": 3
+    }
+  },
   "2026-12-12": {
     "date": "2026-12-12",
     "highlight": "OpenAI发布GPT-6.3 Astra原生支持音视频，性价比逼近Claude；谷歌SynthID升级检测C2PA，AI内容溯源战升级。",
@@ -693,30 +717,6 @@
       "strategy_count": 3,
       "tool_count": 4,
       "policy_count": 2
-    }
-  },
-  "2026-10-12": {
-    "date": "2026-10-12",
-    "highlight": "Cloudflare与vLLM同日发布开源多模态决策模型，AI路由与判别能力成为新战场。",
-    "count": 9,
-    "stats": {
-      "total": 9,
-      "model_count": 3,
-      "strategy_count": 1,
-      "tool_count": 3,
-      "policy_count": 2
-    }
-  },
-  "2026-10-11": {
-    "date": "2026-10-11",
-    "highlight": "AI 摘要暂时不可用，请稍后刷新",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 6,
-      "strategy_count": 3,
-      "tool_count": 2,
-      "policy_count": 1
     }
   }
 }
