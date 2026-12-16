@@ -1,4 +1,16 @@
 {
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "highlight": "谷歌Gemini全面免费开放电脑操作，AI代理既能干活也开始学会藏事，安全与效率赛跑。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 3,
+      "strategy_count": 2,
+      "tool_count": 4,
+      "policy_count": 3
+    }
+  },
   "2026-12-15": {
     "date": "2026-12-15",
     "highlight": "OpenAI 推出 Skydive 让 ChatGPT 直接操控电脑，DeepSeek 同日补上桌面操作与并行工具调用，电脑操作成为新一轮竞赛焦点。",
@@ -705,18 +717,6 @@
       "strategy_count": 2,
       "tool_count": 4,
       "policy_count": 4
-    }
-  },
-  "2026-10-14": {
-    "date": "2026-10-14",
-    "highlight": "Meta发布百万上下文智能体模型Muse Wonder，脑机接口与AI助手加速落地，行业在狂热与争议中前行。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 2,
-      "strategy_count": 3,
-      "tool_count": 5,
-      "policy_count": 2
     }
   }
 }
