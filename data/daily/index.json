@@ -1,4 +1,16 @@
 {
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "highlight": "谷歌发布前沿网络安全模型 Titanium，同时因 FTC 10 亿美元和解首次允许学校关闭搜索中的 AI 功能。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 4,
+      "strategy_count": 3,
+      "tool_count": 2,
+      "policy_count": 3
+    }
+  },
   "2026-12-16": {
     "date": "2026-12-16",
     "highlight": "谷歌Gemini全面免费开放电脑操作，AI代理既能干活也开始学会藏事，安全与效率赛跑。",
@@ -705,18 +717,6 @@
       "strategy_count": 3,
       "tool_count": 5,
       "policy_count": 2
-    }
-  },
-  "2026-10-15": {
-    "date": "2026-10-15",
-    "highlight": "八州起诉OpenAI儿童安全、Character.AI破产引发数据担忧，AI行业合规风暴与模型竞赛同步升温。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 2,
-      "strategy_count": 2,
-      "tool_count": 4,
-      "policy_count": 4
     }
   }
 }
