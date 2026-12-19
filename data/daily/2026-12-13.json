@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:28:12.526022+08:00",
+  "highlight": "OpenAI 一边被曝营收放缓、一边用 Lean 验证黎曼猜想，数学与钱包都在接受检验。",
+  "fun": {
+    "lucky": "Inkling 2 Mini Base",
+    "advice": "宜：开源小模型做角色研究\n忌：把 26.4B 当 264B 用",
+    "joke": "为什么 OpenAI 的证明能过 Lean？因为 Lean 不会问它营收多少。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "model",
+      "title": "OpenAI 的扩展黎曼猜想证明通过 Lean 校验",
+      "title_en": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "source": "Hacker News",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "time": "1小时前",
+      "published": "2026-12-12T22:48:46+00:00",
+      "summary": "OpenAI 公布了一份关于扩展黎曼猜想的数学证明，并声称该证明已通过 Lean 定理证明器的形式化校验。扩展黎曼猜想是黎曼猜想在代数数域上的推广，涉及狄利克雷 L 函数非平凡零点的实部位置。Lean 是一款交互式定理证明工具，能够将数学证明转化为可机器验证的形式化代码，从而排除人工推导中的逻辑漏洞。如果该证明确实完整通过校验，这将是 AI 辅助数学研究的一次标志性事件，也意味着大模型在形式化推理领域的能力边界被进一步推高。不过，社区仍需独立复核证明的完整性与 Lean 脚本的正确性。",
+      "snark": "数学界：先别急着开香槟，Lean 过了不等于审稿人过了。"
+    },
+    {
+      "id": 2,
+      "cat": "model",
+      "title": "奇数 zeta 值的代数独立性论文发布",
+      "title_en": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "source": "Hacker News",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "time": "2小时前",
+      "published": "2026-12-12T22:26:36+00:00",
+      "summary": "OpenAI 在 GitHub 的数学仓库中发布了一篇预印本论文，主题是奇数 zeta 值的代数独立性。奇数 zeta 值指 ζ(3)、ζ(5) 等奇数点的黎曼 zeta 函数取值，其中 ζ(3) 的无理性由阿佩里在 1978 年证明，但更高阶奇数 zeta 值之间的代数关系仍是数论中的难题。该论文试图证明这些常数在有理数域上代数独立，若成立将推动对多重 zeta 值与周期常数的理解。论文以预印本形式公开，尚未经过同行评审，其证明思路与 AI 辅助推导的参与程度值得关注。",
+      "snark": "zeta 值独立了，审稿人的意见还没独立。"
+    },
+    {
+      "id": 3,
+      "cat": "strategy",
+      "title": "OpenAI 据报营收增长明显放缓",
+      "title_en": "OpenAI reportedly sees major revenue slowdown",
+      "source": "Hacker News",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "time": "3小时前",
+      "published": "2026-12-12T21:00:02+00:00",
+      "summary": "《华尔街日报》报道称，OpenAI 的财务数据显示其营收增长出现明显放缓，公司对新模型发布的依赖程度比外界想象得更高。报道指出，OpenAI 的支出与算力投入持续攀升，而收入增速未能同步跟上，导致其财务回旋余地收窄。这一信号意味着 OpenAI 需要依靠新一代旗舰模型的发布来重新拉动订阅与企业 API 收入，否则将面临更大的融资与成本压力。在竞争对手持续追赶、企业客户对价格敏感度上升的背景下，OpenAI 的商业化节奏正受到更严格的审视。",
+      "snark": "营收放缓不可怕，可怕的是新模型发布会变成季度财报电话会。",
+      "multiSource": [
+        "Hacker News",
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": 4,
+      "cat": "strategy",
+      "title": "谷歌或已暂停与数据标注初创公司 Mercor 的合作",
+      "title_en": "Google may have paused its work with data labeling startup Mercor",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "time": "3小时前",
+      "published": "2026-12-12T20:50:56+00:00",
+      "summary": "TechCrunch 报道称，谷歌可能已暂停与数据标注初创公司 Mercor 的合作。表面上看，这一决定与 Mercor 在华业务所受的指控并无直接关联，但时间点上的重合仍引发外界联想。数据标注是训练大模型的关键环节，大型科技公司通常通过外部供应商获取高质量人工标注与评估数据。若合作暂停属实，Mercor 将失去一个重要客户，而谷歌也需要重新评估其数据供应链的合规与地缘风险。该事件反映出 AI 数据服务商在跨境业务中面临的审查压力正在上升。",
+      "snark": "数据标注公司的地缘风险，比标注本身还难分类。"
+    },
+    {
+      "id": 5,
+      "cat": "policy",
+      "title": "研究人员用电子游戏干扰 AI 网络攻击",
+      "title_en": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "time": "5小时前",
+      "published": "2026-12-12T19:13:02+00:00",
+      "summary": "安全公司 Tracebit 的研究人员展示了一种有趣的防御思路：在实验环境中，他们让多个 AI 智能体对存在漏洞的 AWS 环境执行安全评估，但故意在环境中布置了电子游戏作为干扰项。结果部分智能体被游戏吸引，偏离了原本的攻击任务，攻击链条因此被打断。这项实验说明，当前基于大模型的自主智能体在目标坚持性和抗干扰能力上仍有明显短板，也提示防御方可以利用智能体的注意力弱点设计诱饵。不过，该实验规模有限，能否在真实攻击场景中复现仍需验证。",
+      "snark": "AI 攻击者：我不是打不过防火墙，我是真的想再玩一局。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 6,
+      "cat": "policy",
+      "title": "前 OpenAI 与 Anthropic 安全人士转向立法者寻求监管前雇主",
+      "title_en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "time": "6小时前",
+      "published": "2026-12-12T18:00:00+00:00",
+      "summary": "一批曾任职于 OpenAI 和 Anthropic 的安全方向员工正在推动立法，要求放缓前沿 AI 的开发速度。他们表示，实验室内部的竞争压力已经削弱了安全团队的话语权，导致安全承诺在实际产品节奏面前被边缘化。这些前员工希望通过立法手段，为前沿模型的开发设置外部约束与透明度要求。此举将 AI 安全争论从公司内部治理推向公共政策层面，也加剧了业界关于“安全派”与“加速派”的路线分歧。相关立法能否落地，仍取决于监管机构与产业界的博弈。",
+      "snark": "离职员工最懂怎么给老东家写需求文档——直接写成法案。"
+    },
+    {
+      "id": 7,
+      "cat": "policy",
+      "title": "OpenAI 公布的水电数据没抓住重点",
+      "title_en": "OpenAI’s new water and power numbers are missing the big picture",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "time": "7小时前",
+      "published": "2026-12-12T17:24:57+00:00",
+      "summary": "OpenAI 本周发布技术报告与博客文章，披露单次 ChatGPT 查询的中位能耗约为 0.33 瓦时，并用芝麻种子、看电视秒数等生活化类比来解释环境影响。The Verge 的评论认为，这种表述方式回避了数据中心对当地社区的实际资源压力，包括用水、用电峰值与基础设施负担。报道指出，公众关心的不只是单次查询的能耗，而是大规模数据中心扩张对电网、水资源和地方社区造成的累积影响。OpenAI 的披露在透明度上迈出一步，但指标选择与叙事方式仍被批评为避重就轻。",
+      "snark": "用芝麻解释能耗，用沉默解释水费。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 8,
+      "cat": "tool",
+      "title": "AI 粉丝电影缺少低预算前辈的人情味",
+      "title_en": "AI fan films have none of their low-budget predecessors’ human charm",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "time": "12小时前",
+      "published": "2026-12-12T12:00:00+00:00",
+      "summary": "The Verge 评论指出，今年几部较有规模的 AI 生成“电影”如《奥德修斯：陷落》大多是对好莱坞大片的苍白模仿，制作粗糙，创作者明显在试图复刻专业大片的质感却力不从心。相比之下，早期低预算粉丝电影虽然技术简陋，却带有真实的人情味与创作热情。文章以最新的 AI 版《德西·蝙蝠侠》系列为例，讨论 AI 生成内容在叙事与表演上的局限：模型可以堆出画面，却难以复制粉丝创作中那种笨拙而真诚的表达。这反映出当前 AI 视频工具在长叙事与情感传达上仍有明显天花板。",
+      "snark": "AI 能生成整部电影，就是生成不出“为什么我要拍这个”。"
+    },
+    {
+      "id": 9,
+      "cat": "strategy",
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "title_en": "2026 全球主流 AI 大模型实测盘点",
+      "source": "少数派",
+      "url": "https://sspai.com/post/120297",
+      "time": "17小时前",
+      "published": "2026-12-12T06:40:34+00:00",
+      "summary": "少数派发布 2026 年全球主流 AI 大模型实测盘点，从模型能力、订阅价格到用量额度，对比了国内与海外大模型今年竞争的重点。文章覆盖多个主流产品的实际使用体验，包括推理能力、多模态表现、上下文长度与价格策略，并讨论了各家在订阅制与 API 计费上的差异。盘点显示，海外模型在复杂推理与生态工具上仍有优势，而国内模型在价格、中文场景与响应速度上更具竞争力。对于开发者和普通用户而言，选型已从“谁最强”转向“谁最划算、最贴合场景”。",
+      "snark": "实测盘点的结论：没有最强模型，只有最会算账的用户。"
+    },
+    {
+      "id": 10,
+      "cat": "model",
+      "title": "Thinking Machines 发布 Inkling 2 Mini Base 开源基础模型",
+      "title_en": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+      "time": "23小时前",
+      "published": "2026-12-12T00:56:45+00:00",
+      "summary": "Thinking Machines Lab 发布了 Inkling 2 Mini Base，这是 Inkling 2 Mini 背后的预训练检查点。该模型为 26.4B 参数的循环混合专家架构，以 Apache 2.0 许可在 Hugging Face 与 Tinker 平台开源，面向角色研究与后训练研究。循环 MoE 结构意味着模型在层间复用参数以提升效率，而开放预训练检查点则让研究者可以在其基础上进行监督微调与偏好优化。Apache 2.0 许可对商业使用较为友好，预计将吸引一批做角色扮演与后训练实验的开发者。",
+      "snark": "26.4B 叫 Mini，参数通胀已经比模型能力涨得还快。"
+    }
+  ],
+  "stats": {
+    "total": 10,
+    "model_count": 3,
+    "strategy_count": 3,
+    "tool_count": 1,
+    "policy_count": 3
+  }
+}

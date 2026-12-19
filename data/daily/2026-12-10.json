@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T08:07:21.549210+08:00",
+  "highlight": "Cohere开源语音识别模型、OpenAI加强ChatGPT暴力干预、英伟达CEO降薪至1美元，AI行业在技术、安全与商业间寻找平衡。",
+  "fun": {
+    "lucky": "Cohere Transcribe 2.0",
+    "advice": "宜：开源共享，忌：闭门造车。",
+    "joke": "为什么AI不用睡觉？因为它已经学会了‘深度睡眠’算法。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "model",
+      "title": "Cohere发布Transcribe 2.0及4.5亿参数纳米语音识别模型",
+      "title_en": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "time": "24分钟前",
+      "published": "2026-12-09T23:43:06+00:00",
+      "summary": "Cohere推出Transcribe 2.0，这是一个20亿参数的开源语音识别模型，支持词级时间戳、14种语言，采用Apache 2.0许可证。同时发布的还有4.5亿参数的纳米版本，面向消费级设备，在单块H100 GPU上可实现8120倍实时处理速度。该模型旨在提供高精度、低延迟的语音转文本能力，适用于多种场景。",
+      "snark": "开源语音模型卷到纳米级，下次是不是要出个夸克版？"
+    },
+    {
+      "id": 2,
+      "cat": "policy",
+      "title": "OpenAI称ChatGPT新增干预措施应对涉及暴力风险的对话",
+      "title_en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "time": "48分钟前",
+      "published": "2026-12-09T23:19:04+00:00",
+      "summary": "OpenAI详细介绍了ChatGPT的新保护措施，用于干预那些“表现出持续且令人担忧的暴力兴趣”的对话。措施包括自动聊天警告、终止对话以及暂停用户账户访问权限。OpenAI声称在测试中，启用这些保护的账户发送了43%更少的此类内容。这些干预旨在防止潜在伤害，并促进负责任地使用AI。",
+      "snark": "AI劝你善良，但劝不住的话就封号，这很OpenAI。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 3,
+      "cat": "tool",
+      "title": "谷歌AI Ultra计划纳入符合条件的编码代理",
+      "title_en": "Google AI Ultra plan in eligible coding agents",
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "time": "1小时前",
+      "published": "2026-12-09T22:38:06+00:00",
+      "summary": "谷歌宣布其AI Ultra订阅计划现在涵盖符合条件的编码代理。这意味着开发者可以在AI Ultra计划中使用特定的编码代理工具，可能包括代码生成、调试和自动化编程等功能。此举旨在提升开发者的生产力，并进一步整合AI到软件开发流程中。具体符合条件的代理和功能细节尚未完全披露。",
+      "snark": "谷歌的编码代理：写代码快，但改bug时会不会装死？",
+      "multiSource": [
+        "Google AI Blog",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": 4,
+      "cat": "tool",
+      "title": "X前产品主管推出信任基础设施初创公司Foil",
+      "title_en": "Former product chief at X launches trust infrastructure startup called Foil",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "time": "1小时前",
+      "published": "2026-12-09T22:26:39+00:00",
+      "summary": "X前产品主管推出了一家名为Foil的初创公司，专注于信任基础设施。该公司旨在帮助企业区分“好机器人”和“坏机器人”，随着AI代理日益融入数字生活，这一需求愈发迫切。Foil可能提供验证、认证或风险管理工具，以确保自动化交互的安全性和可靠性。具体产品细节和商业模式尚未公布。",
+      "snark": "好机器人坏机器人，最后还不是人类说了算？"
+    },
+    {
+      "id": 5,
+      "cat": "strategy",
+      "title": "AI药物发现初创公司Valkai获红杉、Index、a16z投资，估值达15亿美元",
+      "title_en": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "time": "1小时前",
+      "published": "2026-12-09T22:19:32+00:00",
+      "summary": "AI药物发现初创公司Valkai宣布完成B轮融资，估值达到15亿美元。该公司由29岁的Vignesh Rajendran运营，成立不到两年。本轮融资由红杉资本、Index Ventures和a16z等知名投资机构参与。Valkai利用AI技术加速药物发现过程，可能涉及分子筛选、靶点识别等领域。此次融资将用于扩展团队和推进研发管线。",
+      "snark": "29岁估值15亿，我29岁还在为房租发愁，AI造富神话继续。"
+    },
+    {
+      "id": 6,
+      "cat": "strategy",
+      "title": "英伟达将CEO黄仁勋薪水降至1美元",
+      "title_en": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "time": "2小时前",
+      "published": "2026-12-09T21:48:56+00:00",
+      "summary": "英伟达在周三收盘后提交的8-K文件中宣布，将CEO黄仁勋的薪水降至1美元，直至本财年结束。这一举措通常被视为高管与公司利益绑定的象征性做法，黄仁勋的主要报酬可能来自股权激励。此举可能旨在回应外界对高管薪酬的批评，或展示领导层对公司长期价值的信心。",
+      "snark": "1美元年薪，股权才是大头，这波操作很硅谷。"
+    },
+    {
+      "id": 7,
+      "cat": "model",
+      "title": "World Mechanics融资3000万美元，探究驱动机器人的AI内部机制",
+      "title_en": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "time": "2小时前",
+      "published": "2026-12-09T21:17:22+00:00",
+      "summary": "新实验室World Mechanics成立并融资3000万美元，旨在深入神经网络内部，理解生成式AI如何理解物理世界。该公司将研究AI模型对物理环境的表征和推理能力，以提升机器人等具身智能系统的性能。这笔资金将用于组建研究团队和开展基础性研究，可能推动AI在机器人领域的应用。",
+      "snark": "AI理解物理世界？先让它学会不把杯子摔了再说。"
+    },
+    {
+      "id": 8,
+      "cat": "policy",
+      "title": "AI究竟消耗多少水和电？",
+      "title_en": "How much water and electricity does AI use?",
+      "source": "Hacker News",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "time": "3小时前",
+      "published": "2026-12-09T21:02:22+00:00",
+      "summary": "OpenAI发布文章探讨AI的水电消耗问题。文章可能详细分析了训练和运行大型AI模型所需的能源和水资源，包括数据中心冷却和电力消耗。随着AI规模扩大，其环境足迹引发关注。OpenAI可能分享了其能效改进措施和可持续发展目标，并呼吁行业透明化。具体数据和建议需查阅原文。",
+      "snark": "AI喝水和电，比人类喝咖啡还凶，环保人士要坐不住了。",
+      "multiSource": [
+        "Hacker News",
+        "OpenAI Blog"
+      ]
+    },
+    {
+      "id": 9,
+      "cat": "policy",
+      "title": "参议员霍利提出数据中心暂停法案，系共和党首例",
+      "title_en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "time": "3小时前",
+      "published": "2026-12-09T20:53:13+00:00",
+      "summary": "共和党参议员乔什·霍利提出一项数据中心暂停法案，这是共和党首次此类提案。中期选举后，数据中心在选民中的不受欢迎程度凸显，议员们面临更大压力。该法案可能要求暂停新建数据中心，以评估其对环境、能源和社区的影响。此举反映了AI基础设施扩张引发的政治和监管反弹。",
+      "snark": "数据中心暂停？AI发展可不会暂停，政客们醒醒。"
+    },
+    {
+      "id": 10,
+      "cat": "strategy",
+      "title": "AI的杰文斯悖论可能正在失去动力",
+      "title_en": "AI’s Jevons paradox may be losing steam",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "time": "4小时前",
+      "published": "2026-12-09T20:04:30+00:00",
+      "summary": "Citadel Securities和公司支出平台Ramp的新研究表明，AI的杰文斯悖论——即效率提升导致总消耗增加，从而为AI基础设施支出热潮提供理由——开始显现裂痕。研究可能发现，AI效率提升并未如预期般带来需求激增，或企业支出增长放缓。这可能影响对AI基础设施持续投资的预期。",
+      "snark": "杰文斯悖论失灵？那AI泡沫是不是也该挤挤了？"
+    },
+    {
+      "id": 11,
+      "cat": "tool",
+      "title": "Claude新探索页面可查找同事创建的工件",
+      "title_en": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "time": "5小时前",
+      "published": "2026-12-09T19:00:00+00:00",
+      "summary": "Anthropic为Claude推出新的探索页面，允许用户查找同事创建的工件（artifacts）。同时，Anthropic还发布了一个精选的公共工件页面。工件是Claude生成的可共享内容，如代码、文档或图表。新功能旨在促进团队协作和知识共享，让用户更容易发现和复用同事的AI生成内容。",
+      "snark": "找同事的工件？不如先找找同事的bug。"
+    },
+    {
+      "id": 12,
+      "cat": "strategy",
+      "title": "马修·普林斯的安全警告让X陷入加密货币与Cloudflare之争",
+      "title_en": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "time": "5小时前",
+      "published": "2026-12-09T18:20:18+00:00",
+      "summary": "Cloudflare CEO马修·普林斯在X上暗示比特币存在安全漏洞，引发加密货币社区的强烈反弹。普林斯引用用户Sami Ferahi的帖子，后者批评比特币持有者天真且未能应对威胁。这场争论将X变成了加密货币支持者与Cloudflare的对立战场，可能涉及网络安全、去中心化信任等议题。",
+      "snark": "币圈和Cloudflare吵架，最后还不是靠代码说话？"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 2,
+    "strategy_count": 4,
+    "tool_count": 3,
+    "policy_count": 3
+  }
+}

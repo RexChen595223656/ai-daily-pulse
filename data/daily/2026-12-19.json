@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:56:49.480541+08:00",
+  "highlight": "Anthropic一边收紧研究限制一边撒钱验证生物学猜想，华尔街却押注其万亿营收，安全与加速的拉扯成为今日主线。",
+  "fun": {
+    "lucky": "Claude",
+    "advice": "宜：向人类科学家虚心请教\n忌：一边踩刹车一边收油门",
+    "joke": "为什么模型从不焦虑？因为它每次回答前都先做了归一化。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "strategy",
+      "title": "问：普通人如何帮助改进开源模型？",
+      "title_en": "Ask HN: How can one help improve open models?",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "time": "2小时前",
+      "published": "2026-12-19T03:07:18+00:00",
+      "summary": "在Anthropic收紧预训练研究限制的背景下，Hacker News社区发起讨论：普通人究竟能如何为开源模型做贡献？高赞回答指出，改进开源模型并不只有训练大模型一条路，贡献高质量数据集、编写评测基准、提交漏洞报告、优化推理与量化工具、整理多语言语料、参与模型对齐与红队测试，都是门槛较低但价值极高的方式。也有评论提醒，开源社区需要警惕少数巨头通过许可协议和算力壁垒变相垄断，呼吁建立更透明的模型卡与数据溯源机制，让社区协作真正惠及所有人。",
+      "snark": "开源社区的热情，永远比显卡库存更充足。"
+    },
+    {
+      "id": 2,
+      "cat": "policy",
+      "title": "Anthropic扩大对人工智能研究的防护措施",
+      "title_en": "Expanding our safeguards on AI research",
+      "source": "Hacker News",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "time": "4小时前",
+      "published": "2026-12-19T01:45:19+00:00",
+      "summary": "Anthropic发布公告，宣布扩大对人工智能研究的防护措施，主要针对前沿模型的预训练研究与能力评估环节。公司表示，随着模型能力快速提升，部分研究可能被用于规避安全对齐或加速危险能力扩散，因此将对相关API访问、模型权重分发和研究合作施加更严格的审查与使用条款约束。此举在Hacker News引发激烈争论，支持者认为这是负责任的行业自律，批评者则担忧这会抬高学术研究门槛、加剧算力与数据垄断，并可能把安全研究推向闭门状态，反而削弱外部监督。",
+      "snark": "安全护栏越修越高，学术界的梯子却没人发。"
+    },
+    {
+      "id": 3,
+      "cat": "model",
+      "title": "Meta发布Muse实时语音：每分钟0.02美元的语音到语音模型",
+      "title_en": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "time": "4小时前",
+      "published": "2026-12-19T01:33:27+00:00",
+      "summary": "Meta在Meta模型API上发布Muse实时语音模型，这是一款端到端的语音到语音模型，能够在用户与模型或自建智能体对话的同时，在后台并行处理任务。该模型定价为每分钟0.02美元，在AA指数上取得87分，主打低延迟与低成本，适用于客服、语音助手和实时交互场景。Meta表示该模型支持打断与连续对话，并可与自家Muse系列模型或第三方智能体编排框架配合使用，进一步压低实时语音应用的部署门槛。",
+      "snark": "每分钟两分钱，听完这段吐槽大概只要一毛。"
+    },
+    {
+      "id": 4,
+      "cat": "strategy",
+      "title": "a16z明星投资人马丁·卡萨多：我们不必恐惧人工智能安全末日",
+      "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "time": "6小时前",
+      "published": "2026-12-18T23:43:27+00:00",
+      "summary": "安德森·霍洛维茨基金的明星人工智能投资人马丁·卡萨多在接受采访时表示，尽管他对人工智能有不少担忧，但网络安全并不是他最害怕的领域。他认为，当前关于人工智能将引发安全末日的叙事被过度放大，实际风险更多集中在滥用、数据泄露和错误决策等可控问题上，而这些可以通过工程手段、审计和监管逐步缓解。卡萨多还谈到投资逻辑，认为基础设施、智能体工具和企业级应用仍是未来几年最具确定性的方向，安全赛道则需要更清晰的商业模式支撑。",
+      "snark": "投资人说不怕末日，因为末日来了也得先融资。"
+    },
+    {
+      "id": 5,
+      "cat": "tool",
+      "title": "ChatGPT的Skydive语音控制功能登陆Windows",
+      "title_en": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "time": "6小时前",
+      "published": "2026-12-18T23:04:08+00:00",
+      "summary": "OpenAI本周早些时候在macOS上推出面向电脑的Skydive语音控制模式，如今该功能已登陆Windows版ChatGPT桌面应用。Skydive允许用户通过语音指令操作电脑上的应用与界面，实现免手操作的工作流。OpenAI同时宣布，将临时向价格更低的ChatGPT订阅档位开放Skydive访问权限，以扩大测试范围并收集反馈。该功能此前仅面向高阶订阅用户，此次下放被视为OpenAI推动语音交互成为桌面端默认入口的重要一步。",
+      "snark": "语音控制上了Windows，终于可以边打游戏边喊它干活。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 6,
+      "cat": "policy",
+      "title": "美国联邦贸易委员会与司法部：反向收购式人才收购需接受反垄断审查",
+      "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "time": "7小时前",
+      "published": "2026-12-18T22:37:33+00:00",
+      "summary": "美国联邦贸易委员会与司法部发布政策声明，明确所谓“反向收购式人才收购”交易需要接受反垄断审查。这类交易通常指大公司收购初创企业的人才与技术授权，却不直接买下公司主体，近年来在人工智能领域尤为常见，被科技巨头用来规避传统并购审查。监管机构表示，将依据交易实质而非形式判断是否构成合并，若交易实质上转移了核心人才、技术或竞争能力，就必须申报并接受审查，否则可能面临执法行动。",
+      "snark": "换个马甲买团队，监管说：马甲也得脱。"
+    },
+    {
+      "id": 7,
+      "cat": "policy",
+      "title": "电子前哨基金会呼吁谷歌允许所有人关闭搜索中的人工智能，并推出移除人工智能的扩展",
+      "title_en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "time": "7小时前",
+      "published": "2026-12-18T22:19:44+00:00",
+      "summary": "数字权利组织电子前哨基金会呼吁谷歌允许所有用户关闭搜索结果中的人工智能功能，并推出一款免费浏览器扩展，用于移除谷歌和必应搜索中的AI生成摘要。该组织认为，AI摘要正在取代用户点击原始链接，既影响内容创作者的流量与收入，也让用户难以核验信息来源。扩展通过屏蔽相关模块，让搜索结果回归传统链接列表。电子前哨基金会还敦促搜索引擎提供正式的全局开关，而不是把关闭选项藏在实验性设置或付费档位里。",
+      "snark": "AI摘要抢了点击，扩展又把摘要删了，搜索引擎两头挨打。"
+    },
+    {
+      "id": 8,
+      "cat": "strategy",
+      "title": "Anthropic想给人工智能发展踩刹车，华尔街却在押注加速",
+      "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "time": "9小时前",
+      "published": "2026-12-18T20:48:26+00:00",
+      "summary": "TechCrunch报道指出，Anthropic一边与安全研究者和立法者共同呼吁限制越来越强大的人工智能模型的开发节奏，另一边华尔街却为其描绘出万亿美元级别的营收前景。这种反差凸显出行业的核心矛盾：安全叙事与商业扩张并行不悖，资本更关心算力投入能否转化为企业级订阅和API收入。分析人士认为，Anthropic的谨慎表态有助于塑造可信形象并争取监管空间，但投资者押注的仍是加速迭代带来的市场份额，二者之间的张力将在未来融资与估值中持续显现。",
+      "snark": "嘴上踩刹车，财报油门踩到底，这叫安全驾驶。"
+    },
+    {
+      "id": 9,
+      "cat": "tool",
+      "title": "OpenAI为ChatGPT加入实时视频聊天功能",
+      "title_en": "OpenAI adds live video chat to ChatGPT",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "time": "13小时前",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "OpenAI为ChatGPT加入实时视频聊天功能，用户可以通过手机摄像头向模型展示周围环境，并基于所见画面获得回答。该功能将视觉理解与实时语音对话结合，适用于识别物品、解读文档、辅助操作设备等场景。OpenAI表示，视频流会在处理完成后按策略处理，用户可随时结束会话。此举被视为ChatGPT从文本助手向多模态实时助手演进的关键一步，也意味着与谷歌Gemini的实时视频能力正面竞争，同时引发关于摄像头权限与隐私边界的讨论。",
+      "snark": "以后问它这是什么，它先看清你桌上那杯隔夜咖啡。"
+    },
+    {
+      "id": 10,
+      "cat": "model",
+      "title": "谷歌2026年度回顾：智能体时代的研究突破",
+      "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "time": "13小时前",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "谷歌发布2026年度研究回顾，主题聚焦智能体时代的技术突破。文章以拼贴形式展示了厨房机器人、蜂鸟等研究视觉素材，并重点提及Gemini Neon与Gemma 4等模型进展。回顾覆盖多模态理解、机器人操作、长程任务规划与高效推理等方向，强调模型正从回答问题转向自主执行多步任务。谷歌同时介绍了开放模型家族在端侧部署上的优化，以及研究团队在评测基准与安全对齐上的投入，试图勾勒出从基础研究到产品落地的完整路径。",
+      "snark": "年度回顾里机器人会做饭，就是没提它会不会洗碗。"
+    },
+    {
+      "id": 11,
+      "cat": "model",
+      "title": "谷歌DeepMind发布面向生物医学的EmbeddingGemma嵌入模型",
+      "title_en": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "time": "15小时前",
+      "published": "2026-12-18T14:43:28+00:00",
+      "summary": "谷歌DeepMind发布面向生物医学的EmbeddingGemma嵌入模型，这是一个开放权重的7.4亿参数模型，其中约4.4亿参数为激活参数。该模型可将医学影像、临床文本和单细胞数据映射到同一向量空间，从而支持跨模态检索与对齐。官方称其在27项任务中的26项上优于MedSigLIP。模型采用轻量架构，便于在本地或边缘设备部署，适用于病历检索、影像报告匹配和单细胞注释等场景，为生物医学研究提供了可复现的开放嵌入基线。",
+      "snark": "把病历、影像和细胞塞进一个向量空间，医生终于不用翻三个系统。"
+    },
+    {
+      "id": 12,
+      "cat": "strategy",
+      "title": "Anthropic请科学家验证Claude的数千项生物学“发现”",
+      "title_en": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "time": "16小时前",
+      "published": "2026-12-18T13:00:03+00:00",
+      "summary": "Anthropic表示，其Claude智能体在生物学领域生成了数以万计的潜在发现，如今需要人类科学家在真实世界中帮助验证这些“猜想”，并为此提供最高1亿美元的资助。公司在博客中称，这些猜想覆盖基因功能、蛋白质相互作用和疾病机制等方向，但模型输出仍需实验检验，不能直接当作结论。Anthropic希望借助外部科研力量建立验证流程，同时探索智能体辅助科学发现的边界，并强调资助将用于实验设计、数据复核与结果公开。",
+      "snark": "模型负责天马行空，科学家负责收拾实验台。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 3,
+    "strategy_count": 4,
+    "tool_count": 2,
+    "policy_count": 3
+  }
+}
