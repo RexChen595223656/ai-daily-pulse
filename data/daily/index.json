@@ -1,4 +1,16 @@
 {
+  "2026-12-20": {
+    "date": "2026-12-20",
+    "highlight": "Anthropic 限制研究引发安全与竞争争议，FAA 空管 AI 上线被曝仓促，语音模型价格战白热化。",
+    "count": 10,
+    "stats": {
+      "total": 10,
+      "model_count": 2,
+      "strategy_count": 3,
+      "tool_count": 3,
+      "policy_count": 2
+    }
+  },
   "2026-12-19": {
     "date": "2026-12-19",
     "highlight": "Anthropic一边呼吁给AI研发踩刹车，一边让华尔街押注加速，安全与商业的赛跑进入白热化。",
@@ -705,18 +717,6 @@
       "strategy_count": 2,
       "tool_count": 5,
       "policy_count": 3
-    }
-  },
-  "2026-10-18": {
-    "date": "2026-10-18",
-    "highlight": "AI 摘要暂时不可用，请稍后刷新",
-    "count": 11,
-    "stats": {
-      "total": 11,
-      "model_count": 5,
-      "strategy_count": 2,
-      "tool_count": 4,
-      "policy_count": 0
     }
   }
 }
