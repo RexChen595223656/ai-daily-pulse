@@ -1,4 +1,16 @@
 {
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "highlight": "OpenAI 宣称攻克又一千禧年数学难题，Anthropic 扩大 Claude 安全限制，AI 安全与能力竞赛同步升级。",
+    "count": 9,
+    "stats": {
+      "total": 9,
+      "model_count": 1,
+      "strategy_count": 2,
+      "tool_count": 2,
+      "policy_count": 4
+    }
+  },
   "2026-12-20": {
     "date": "2026-12-20",
     "highlight": "Anthropic 限制研究引发安全与竞争争议，FAA 空管 AI 上线被曝仓促，语音模型价格战白热化。",
@@ -705,18 +717,6 @@
       "strategy_count": 5,
       "tool_count": 4,
       "policy_count": 0
-    }
-  },
-  "2026-10-19": {
-    "date": "2026-10-19",
-    "highlight": "Anthropic捐股设公益基金、Google开源递归智能体框架，AI治理与工具生态同步推进。",
-    "count": 11,
-    "stats": {
-      "total": 11,
-      "model_count": 1,
-      "strategy_count": 2,
-      "tool_count": 5,
-      "policy_count": 3
     }
   }
 }
