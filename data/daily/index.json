@@ -1,4 +1,16 @@
 {
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "highlight": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 却限制模型协助 AI 研究，同时国会因英伟达安全丑闻通过三项芯片出口管制法案。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 4,
+      "strategy_count": 4,
+      "tool_count": 3,
+      "policy_count": 1
+    }
+  },
   "2026-12-21": {
     "date": "2026-12-21",
     "highlight": "OpenAI 宣称攻克又一千禧年数学难题，Anthropic 扩大 Claude 安全限制，AI 安全与能力竞赛同步升级。",
@@ -705,18 +717,6 @@
       "strategy_count": 5,
       "tool_count": 4,
       "policy_count": 1
-    }
-  },
-  "2026-10-20": {
-    "date": "2026-10-20",
-    "highlight": "AI 摘要暂时不可用，请稍后刷新",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 3,
-      "strategy_count": 5,
-      "tool_count": 4,
-      "policy_count": 0
     }
   }
 }
