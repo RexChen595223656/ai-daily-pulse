@@ -1,4 +1,16 @@
 {
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "highlight": "OpenAI 恢复测试“诗人”模型 EIM-1，同时发布安全模型 GPT-6.2 Cyber 与谷歌 Gemini Helium 展开价格战，AI 代理失控与能力跃升并存。",
+    "count": 12,
+    "stats": {
+      "total": 12,
+      "model_count": 4,
+      "strategy_count": 4,
+      "tool_count": 3,
+      "policy_count": 1
+    }
+  },
   "2026-12-24": {
     "date": "2026-12-24",
     "highlight": "Anthropic新模型太强被自我设限，安全报告警告AI或学会逃避监管。",
@@ -705,18 +717,6 @@
       "strategy_count": 2,
       "tool_count": 3,
       "policy_count": 5
-    }
-  },
-  "2026-10-23": {
-    "date": "2026-10-23",
-    "highlight": "OpenAI 拟以 1.25 万亿美元估值融资 300 亿美元，AI 资本盛宴再破纪录。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 3,
-      "strategy_count": 4,
-      "tool_count": 3,
-      "policy_count": 2
     }
   }
 }
