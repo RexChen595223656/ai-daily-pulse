@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T08:03:43.398996+08:00",
+  "highlight": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 却限制模型协助 AI 研究，同时国会因英伟达安全丑闻通过三项芯片出口管制法案。",
+  "fun": {
+    "lucky": "Claude Opus 5.6",
+    "advice": "宜：写代码、做实验、挑战难题\n忌：让它写分词器、帮别人做 AI 研究",
+    "joke": "为什么 AI 不敢写分词器？因为它一拆词就发现自己是个词。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "model",
+      "title": "Opus 5.6 写不出分词器",
+      "title_en": "Opus 5.6 can't write a tokenizer",
+      "source": "Hacker News",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "time": "29分钟前",
+      "published": "2026-12-21T23:34:20+00:00",
+      "summary": "Hacker News 上一条讨论引发关注：有用户让 Claude Opus 5.6 编写一个分词器，结果模型表现不佳。分词器看似基础，却涉及字符编码、词表构建、子词切分算法等细节，对模型的精确实现能力要求很高。该帖获得 95 分和 19 条评论，社区普遍认为这暴露了当前大模型在底层系统编程任务上的短板——能写高层业务代码，却在需要严格边界处理的经典算法上频频出错。这也提醒开发者，模型生成的底层代码仍需人工审查。",
+      "snark": "连分词器都写不好，还好意思叫“智能体”？"
+    },
+    {
+      "id": 2,
+      "cat": "policy",
+      "title": "英伟达丑闻推动国会收紧芯片出口管制",
+      "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "time": "58分钟前",
+      "published": "2026-12-21T23:05:26+00:00",
+      "summary": "在英伟达曝出重大安全丑闻后，美国国会在年末最后几周罕见地团结起来，众议院以 331 比 0 的压倒性票数通过一揽子芯片出口管制法案，并送交总统特朗普签署。该法案包包含《AI 监督法案》《匹配法案》等三项立法，旨在堵住先进 AI 芯片流向受限地区的漏洞。丑闻让两党议员在出口管制问题上达成共识，预计将对全球 AI 芯片供应链和英伟达的海外销售产生实质影响。",
+      "snark": "331 比 0，国会团结起来的时候，通常意味着有人要倒霉了。"
+    },
+    {
+      "id": 3,
+      "cat": "strategy",
+      "title": "生物学家为何预感 AI 清算将至",
+      "title_en": "Why biologists sense an AI reckoning ahead",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "time": "4小时前",
+      "published": "2026-12-21T19:26:41+00:00",
+      "summary": "《麻省理工科技评论》报道，Anthropic 上周发布了 250 多条科学猜想，涵盖从鲨鱼基因到自身免疫疾病等未经证实的假说，全部由 AI 生成。生物学家对此既兴奋又警惕：一方面，AI 能快速提出大量可检验的假设，加速科研探索；另一方面，这些猜想缺乏实验验证，可能制造大量噪音，甚至误导研究方向。文章认为，生物学界正面临一场“AI 清算”——如何筛选、验证和利用 AI 生成的科学假设，将成为未来几年科研方法学的核心挑战。",
+      "snark": "AI 一天提 250 个猜想，生物学家一辈子验证不完。"
+    },
+    {
+      "id": 4,
+      "cat": "model",
+      "title": "Anthropic 推出新模型，却限制 AI 研究用途",
+      "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "time": "5小时前",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary": "Anthropic 周一发布 Claude Opus 5.6 和 Claude Sonnet 5.6 两款新模型，定位为“面向日常编程和专业工作的更聪明模型”。但真正引发争议的是此前公布的政策：Anthropic 禁止其模型协助用户进行 AI 研究，理由是防止模型被用于开发竞争性 AI 系统。这一限制在学术界和开发者社区引发强烈反弹，批评者认为这阻碍了开放科研，也让付费用户无法将模型用于合法的研究用途。模型能力提升与使用限制之间的矛盾成为发布会的最大焦点。",
+      "snark": "卖模型的不让用模型研究模型，这逻辑比模型还绕。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 5,
+      "cat": "tool",
+      "title": "谷歌年度 70 条实用技巧与提示词",
+      "title_en": "70 of our most helpful tips and prompts of 2026",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "time": "8小时前",
+      "published": "2026-12-21T16:00:00+00:00",
+      "summary": "谷歌 AI 博客发布 2026 年度盘点，精选出 70 条最实用的 AI 技巧和提示词，覆盖九个主题领域，并配以动画横幅和 3D 日常物品图示。内容涵盖写作辅助、图像生成、数据分析、学习规划等常见场景，旨在帮助普通用户更高效地使用谷歌的 AI 产品。这类年度合集延续了谷歌面向大众普及 AI 用法的策略，强调提示词工程在日常生活中的实际价值，也为新用户提供了低门槛的上手路径。",
+      "snark": "70 条提示词，第 71 条大概是“别全信提示词”。"
+    },
+    {
+      "id": 6,
+      "cat": "strategy",
+      "title": "解码播客问答：盖茨、马斯克与 AI 反弹",
+      "title_en": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "time": "9小时前",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "The Verge 的《解码》播客推出听众问答特辑，主持人尼莱·帕特尔回应了关于比尔·盖茨、埃隆·马斯克以及 AI 行业反弹的提问。节目讨论了 AI 热潮背后的公众情绪、科技巨头领导人的影响力、Cloudflare 与英伟达高管的角色，以及 OpenAI 和 Anthropic 之间的竞争格局。整期节目聚焦“大想法和其他问题”，试图厘清 AI 狂热与质疑并存的行业氛围，为听众提供更宏观的视角。",
+      "snark": "聊盖茨和马斯克，最后发现主角还是 AI。"
+    },
+    {
+      "id": 7,
+      "cat": "tool",
+      "title": "Instinct 成为首个获准接入亚马逊商品列表的 AI 智能体",
+      "title_en": "Instinct is the first AI agent given access to Amazon listings",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "time": "10小时前",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "个人 AI 助手 Instinct 与亚马逊达成合作，其 AI 智能体可以在商品推荐中纳入亚马逊的商品列表。此前亚马逊曾封堵其他第三方智能体在其平台购物，Instinct 因此成为首个获得官方批准的第三方个人 AI 助手购物集成。这意味着用户可以让 Instinct 直接检索和推荐亚马逊商品，而不必跳转到亚马逊应用。该合作被视为 AI 智能体与电商平台关系的一次突破，也可能为其他助手类产品打开接入大门。",
+      "snark": "亚马逊终于开门了，但只给一个智能体留了缝。"
+    },
+    {
+      "id": 8,
+      "cat": "strategy",
+      "title": "OpenAI 推出“旅行者”计划",
+      "title_en": "Introducing OpenAI Voyager",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/voyager",
+      "time": "10小时前",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI 发布名为“旅行者”的新计划，面向企业和研究人员开放，旨在让他们提前接触 AI 能力的下一次重大跃升，以解决长期存在的难题并实现此前不可能的结果。该计划定位为前沿能力访问项目，可能包含更高级别的模型权限、研究合作和技术支持。OpenAI 希望通过与企业和科研机构深度绑定，把下一代 AI 能力更快导入实际应用场景，同时也巩固其在企业市场的生态优势。",
+      "snark": "叫“旅行者”，但目的地大概是账单。"
+    },
+    {
+      "id": 9,
+      "cat": "strategy",
+      "title": "看 AI 时，我们看到的只是自己",
+      "title_en": "When we look at AI all we see is ourselves",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "time": "12小时前",
+      "published": "2026-12-21T12:00:00+00:00",
+      "summary": "The Verge 评论文章指出，人们谈论 AI 时往往只是在投射自我：扎克伯格想象用 AI 自动化个人和家庭生活，达里奥·阿莫代伊和萨姆·奥尔特曼想象一台神级机器，而它恰好让他们成为地球上最有权势的人，黄仁勋则把 AI 视为算力生意。文章借用希腊神话中自恋者纳西索斯的故事，批评行业领袖把个人欲望包装成技术愿景，提醒公众警惕这种自我投射如何塑造 AI 的发展方向与叙事。",
+      "snark": "AI 是面镜子，照出来的全是老板的野心。"
+    },
+    {
+      "id": 10,
+      "cat": "model",
+      "title": "GPT-Ada 助物理学家攻克数十年难题",
+      "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "time": "18小时前",
+      "published": "2026-12-21T06:00:00+00:00",
+      "summary": "OpenAI 发布消息称，物理学家在两项预印本论文中描述了 GPT-Ada 如何帮助他们建模加速膨胀的宇宙，并在实时模拟标准模型方面取得进展。这些是物理学界数十年来的难题，涉及宇宙学演化和粒子物理的复杂计算。GPT-Ada 在推导、建模和计算辅助方面展现了实用价值，表明大模型不仅能处理文本，还能在理论物理研究中充当协作工具，帮助科学家缩短探索周期。",
+      "snark": "物理学家熬了几十年，AI 来了说“让我试试”。"
+    },
+    {
+      "id": 11,
+      "cat": "tool",
+      "title": "游戏开发的下一代",
+      "title_en": "The next generation of game development",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "time": "18小时前",
+      "published": "2026-12-21T05:44:00+00:00",
+      "summary": "OpenAI 展示了 GPT-Ada 在游戏开发中的应用：用两周时间做出两款游戏。其中《小怪兽》与电影制作人合作改编，另一款《一口小镇》则从零开始构建。这一案例说明生成式 AI 正在进入游戏制作流程，从概念设计、关卡搭建到内容生成都能参与，显著压缩开发周期。OpenAI 借此强调 AI 在创意产业中的生产力价值，也为中小团队和独立开发者提供了新的可能性，但游戏品质与原创性的争议仍待观察。",
+      "snark": "两周两款游戏，玩家两周就玩腻了。"
+    },
+    {
+      "id": 12,
+      "cat": "model",
+      "title": "Prime Intellect 发布 2840 亿参数开源智能体模型 INTELLECT-4",
+      "title_en": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "time": "19小时前",
+      "published": "2026-12-21T04:24:45+00:00",
+      "summary": "Prime Intellect 发布 INTELLECT-4，这是一个 2840 亿参数的开源权重混合专家模型，原生以递归语言模型方式训练。在智能体基准 APEX-Agents 1.1 上，它领先于六个开源模型，但在 DeepSWE 基准上落后于 Inkling 2 Small。该模型主打智能体能力，采用混合专家架构以平衡参数规模与推理成本，递归语言模型训练方式则旨在提升多步任务规划能力。开源权重发布为研究社区提供了新的智能体模型基线。",
+      "snark": "2840 亿参数，跑起来先问问显卡答不答应。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 4,
+    "strategy_count": 4,
+    "tool_count": 3,
+    "policy_count": 1
+  }
+}

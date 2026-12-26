@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:05:18.469240+08:00",
+  "highlight": "OpenAI首席科学家呼吁为AI发展设停点，同时英伟达被曝与北京秘密协议助中国实验室追赶。",
+  "fun": {
+    "lucky": "OpenAI",
+    "advice": "宜：公开对话记录前先想清楚；忌：以为法官会帮你封存聊天记录。",
+    "joke": "为什么AI从不迷路？因为它总在训练集里走过每条路。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "tool",
+      "title": "Instinct与DoorDash联手推出智能体代点外卖",
+      "title_en": "Instinct and DoorDash team up for agent-led deliveries",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "time": "43分钟前",
+      "published": "2026-12-07T23:21:34+00:00",
+      "summary": "Instinct与DoorDash宣布合作，将AI智能体引入外卖配送场景，用户可让AI代为下单点餐。该合作旨在把点餐流程进一步自动化，从选品到支付均由智能体完成，减少人工操作。此举被视为AI代理在本地生活服务落地的又一尝试，但也引发对授权边界、误下单责任归属以及平台抽成模式的讨论。若模式跑通，外卖平台或成智能体商业化的重要入口。",
+      "snark": "以后胖了不能怪自己，得怪智能体太懂你的口味。"
+    },
+    {
+      "id": 2,
+      "cat": "policy",
+      "title": "英伟达与北京监管机构的秘密协议助中国AI实验室追赶",
+      "title_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "time": "2小时前",
+      "published": "2026-12-07T21:23:35+00:00",
+      "summary": "深度求索表示，其在2024年训练前沿大模型时使用了受英伟达与中国政府秘密协议约束的技术。报道称该协议涉及特定芯片或技术的出口安排，使中国实验室得以获得关键算力资源，从而缩小与美国前沿模型的差距。此事凸显出口管制执行中的灰色地带，也引发对美国技术外流监管有效性的质疑。相关方尚未公开协议细节，后续可能面临国会审查。",
+      "snark": "秘密协议这种东西，最秘密的部分往往是它根本保不住密。"
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "Suno推出新标签，试图重新定义何为AI生成音乐",
+      "title_en": "Suno wants to redefine what counts as AI-generated music with new label",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "time": "4小时前",
+      "published": "2026-12-07T20:00:00+00:00",
+      "summary": "Suno推出新的内容标签体系，试图重新界定“AI生成音乐”的边界。该标签并不表示创作过程中未使用或极少使用AI，而是按参与程度分级标注，以回应外界对AI音乐透明度的批评。此举被视为生成式音乐平台在监管压力下主动建立行业标准的尝试，但批评者认为标签定义模糊，可能让大量AI参与的作品规避“AI生成”的严格标注，削弱消费者知情权。",
+      "snark": "重新定义标签，本质上是重新定义免责声明。"
+    },
+    {
+      "id": 4,
+      "cat": "strategy",
+      "title": "英伟达、微软与OpenAI联手推动AI智能体互联",
+      "title_en": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "time": "5小时前",
+      "published": "2026-12-07T18:26:12+00:00",
+      "summary": "OpenAI、英伟达、微软与Notion等公司共同发起一项倡议，旨在打通不同平台间的AI智能体，使其能够共享技能与上下文。参与方承诺采纳新的及现有的“可互操作上下文”标准，让智能体跨平台协作成为可能。该举措若落地，将降低智能体生态的碎片化程度，但也带来身份认证、权限控制与数据泄露等新挑战，标准主导权之争亦将随之升温。",
+      "snark": "智能体终于学会社交了，下一步大概是学会互相甩锅。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 5,
+      "cat": "tool",
+      "title": "谷歌与Kaggle推出AI评估强化课程",
+      "title_en": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "time": "6小时前",
+      "published": "2026-12-07T18:00:00+00:00",
+      "summary": "谷歌与Kaggle联合推出“AI评估强化课程”，计划于2027年1月开课，面向开发者系统讲授模型评估方法。课程内容涵盖评估指标设计、基准测试构建、偏差检测与结果解读等，旨在帮助开发者更科学地判断模型能力与局限。随着模型能力提升，评估本身正成为独立技能，该课程也反映大厂正通过教育生态扩大自身评估标准的影响力。",
+      "snark": "教人评估AI的课，结业考试大概是评估这门课本身。"
+    },
+    {
+      "id": 6,
+      "cat": "policy",
+      "title": "OpenAI请求驳回校园枪击案诉讼，法官拒绝封存ChatGPT对话",
+      "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "time": "8小时前",
+      "published": "2026-12-07T15:47:33+00:00",
+      "summary": "OpenAI请求法院驳回与Tumbler Ridge校园枪击案相关的诉讼，否认承担法律责任。此前联邦法官已驳回其封存ChatGPT对话摘录的申请，意味着部分聊天内容可能进入公开司法程序。案件核心在于AI系统对用户风险行为的响应责任边界，若法院认定平台负有注意义务，将对生成式AI产品设计与内容审核产生深远影响。OpenAI目前坚持产品输出受第一修正案保护。",
+      "snark": "一边说对话是隐私，一边说输出是言论自由，总得选一个。"
+    },
+    {
+      "id": 7,
+      "cat": "strategy",
+      "title": "特斯拉与SpaceX因估值分歧取消合并",
+      "title_en": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "time": "9小时前",
+      "published": "2026-12-07T14:09:15+00:00",
+      "summary": "特斯拉与SpaceX宣布取消合并计划，原因是双方在估值上存在分歧。特斯拉同时解散了为处理该合并而设立的特殊委员会。此次合并原本被外界视为马斯克系企业资源整合的重要一步，涉及AI、航天与自动驾驶等业务的协同。取消合并意味着各公司将继续独立运作，但也让市场对马斯克旗下企业的资本结构与治理透明度产生更多疑问。",
+      "snark": "估值谈不拢就散伙，像极了两个AI互相觉得对方参数虚高。"
+    },
+    {
+      "id": 8,
+      "cat": "model",
+      "title": "Cohere更新开源转写模型并推出轻量版",
+      "title_en": "Cohere updates its open source transcription model, launches a nano version",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "time": "10小时前",
+      "published": "2026-12-07T14:00:00+00:00",
+      "summary": "Cohere更新其开源语音转写模型，并推出更轻量的“纳米”版本。新版模型增加语音清理模式，适合听写场景，可自动去除停顿与杂音，提升转写可读性。轻量版则面向资源受限环境，降低部署门槛。此举显示开源语音模型竞争加剧，厂商正通过细分功能与尺寸分层争夺开发者，但转写准确率与多语种支持仍是差异化关键。",
+      "snark": "转写模型都出纳米版了，下一步是不是要出量子版。"
+    },
+    {
+      "id": 9,
+      "cat": "strategy",
+      "title": "OpenAI首席科学家提出AI减速方案",
+      "title_en": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "time": "10小时前",
+      "published": "2026-12-07T13:10:00+00:00",
+      "summary": "OpenAI首席科学家雅库布·帕乔基在接受采访时表示，必须为AI发展建立“停止点”，并担忧不受约束的开发可能引发AI军备竞赛。他主张通过技术手段与国际协调，在系统能力达到特定阈值时暂停或放缓训练，以争取安全评估时间。这一表态与OpenAI加速商业化的路线形成微妙张力，也反映前沿实验室内部对安全节奏的分歧正在公开化。",
+      "snark": "呼吁设停点的人，往往自己正踩着油门。"
+    },
+    {
+      "id": 10,
+      "cat": "strategy",
+      "title": "QIZ Security完成1900万美元A轮融资，主打加密技术",
+      "title_en": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "time": "11小时前",
+      "published": "2026-12-07T13:00:00+00:00",
+      "summary": "QIZ Security宣布完成1900万美元A轮融资，聚焦常被忽视却无处不在的加密环节。该公司致力于提升数据在传输与存储中的加密强度与易用性，瞄准企业对网络安全的焦虑需求。随着AI系统处理大量敏感数据，加密与密钥管理成为合规重点，该轮融资反映资本对安全基础设施赛道的持续关注，但加密产品同质化竞争亦十分激烈。",
+      "snark": "加密公司融资顺利，说明大家对泄密这事真的很焦虑。"
+    },
+    {
+      "id": 11,
+      "cat": "policy",
+      "title": "欢迎来到AI偏执时代",
+      "title_en": "Welcome to the age of AI paranoia",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "time": "11小时前",
+      "published": "2026-12-07T12:30:00+00:00",
+      "summary": "好莱坞日益拥抱AI，但许多观众明确表示不支持任何使用机器生成素材的娱乐作品，导致不少制片厂对何时使用AI讳莫如深。这种不透明反过来助长了公众的偏执与猜疑，形成“越隐藏越可疑”的循环。报道以《怪物史莱克5》等作品为例，讨论AI参与创作时标注缺失如何侵蚀观众信任，并指出行业需要更清晰的披露规则而非沉默。",
+      "snark": "不标注AI参与，观众就会用想象力补全最坏版本。"
+    },
+    {
+      "id": 12,
+      "cat": "policy",
+      "title": "OpenAI首席科学家：我们必须建立停止点",
+      "title_en": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "time": "12小时前",
+      "published": "2026-12-07T11:21:08+00:00",
+      "summary": "OpenAI首席科学家雅库布·帕乔基在专访中表示，他最担忧的是AI领域进入军备竞赛，不受约束的开发可能导致系统失控。他主张建立明确的“停止点”，在模型能力达到危险阈值时暂停训练，为安全评估与治理争取时间。这一立场与公司加速发布的商业节奏存在张力，也折射出前沿实验室在安全承诺与竞争压力之间的艰难平衡。",
+      "snark": "停止点听起来很美，问题是没人愿意自己先停。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 1,
+    "strategy_count": 4,
+    "tool_count": 2,
+    "policy_count": 5
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:06:15.596706+08:00",
+  "highlight": "阿里开源Qwen4-35B-A3B支持百万上下文，Mistral推出碰撞模拟基础模型，台积电追加千亿美元扩产。",
+  "fun": {
+    "lucky": "Qwen4-35B-A3B",
+    "advice": "宜：开源共享、长上下文读文档\n忌：闭源收费、小肚鸡肠",
+    "joke": "为什么AI不加班？因为它怕被token限制。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "policy",
+      "title": "Chamberlain永久授权用户数据并可能用于训练AI",
+      "title_en": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "time": "33分钟前",
+      "published": "2026-12-04T23:32:35+00:00",
+      "summary": "美国车库门开启器巨头Chamberlain Group旗下拥有LiftMaster、MyQ和Chamberlain品牌，占据美国绝大多数市场份额。该公司宣布将于2027年1月6日全面修订服务条款，赋予自身进入用户住宅并随意使用所获取数据的永久权利，包括可能将智能家居摄像头采集的数据用于训练人工智能模型。此举引发隐私倡导者和用户的强烈担忧，认为这是对消费者隐私的严重侵犯，也再次凸显智能家居设备数据收集与AI训练之间模糊的合规边界。",
+      "snark": "车库门公司都想训练AI了，下一步是不是扫地机器人要写诗？"
+    },
+    {
+      "id": 2,
+      "cat": "strategy",
+      "title": "台积电亚利桑那工厂追加千亿美元投资",
+      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "time": "1小时前",
+      "published": "2026-12-04T22:07:35+00:00",
+      "summary": "台积电宣布向其位于美国亚利桑那州的新建芯片工厂追加1000亿美元投资，以应对全球对先进芯片持续高涨的需求。此次追加投资使台积电在美总投资规模大幅攀升，反映出人工智能热潮驱动下算力芯片的旺盛需求。该扩产计划预计将显著提升美国本土先进制程产能，并进一步巩固台积电在全球半导体代工领域的领先地位，同时也折射出各国对芯片供应链安全与本土化生产的战略重视。",
+      "snark": "芯片 thirsty，钱包更 thirsty，台积电这是把亚利桑那当提款机了。"
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "OpenAI限制独立评估者，Apollo Research高管抱怨",
+      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "time": "3小时前",
+      "published": "2026-12-04T21:02:42+00:00",
+      "summary": "OpenAI在其实验室内部试行独立评估者入驻机制，但该试点项目已遭遇投诉。Apollo Research高管指出，OpenAI对独立评估人员施加了诸多限制，使得外部机构难以真正有效地对模型进行独立审查。这一争议触及AI安全治理的核心矛盾：前沿实验室是否愿意接受真正独立的外部监督。批评者认为，若评估者被限制访问权限或研究范围，所谓独立评估将流于形式，无法有效发现模型潜在风险。",
+      "snark": "请独立评估师来，但只许看不许说，这独立性堪比橡皮图章。"
+    },
+    {
+      "id": 4,
+      "cat": "model",
+      "title": "MiniMax M4在Artificial Analysis基准测试中亮相",
+      "title_en": "Minimax M4 Benchmarks on Artificial Analysis",
+      "source": "Hacker News",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "time": "3小时前",
+      "published": "2026-12-04T20:35:27+00:00",
+      "summary": "MiniMax M4模型在Artificial Analysis评测平台上公布了基准测试成绩，引发开发者社区关注。该平台对模型在推理、知识、编程等维度的表现进行系统评估，为开发者选择模型提供参考依据。M4作为MiniMax最新一代模型，其评测结果将直接影响市场对其性能定位的判断。社区讨论集中在M4相较前代产品的提升幅度，以及其在同类开源与闭源模型竞争格局中的位置，具体表现仍需更多第三方独立验证。",
+      "snark": "跑分一出，评论区比模型本身还热闹，先吹后锤是传统艺能。"
+    },
+    {
+      "id": 5,
+      "cat": "policy",
+      "title": "黄仁勋国会作证让英伟达的麻烦更大了",
+      "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "time": "5小时前",
+      "published": "2026-12-04T18:52:15+00:00",
+      "summary": "英伟达首席执行官黄仁勋前往国会山就芯片走私相关报道作证，试图平息争议，结果却适得其反，使公司面临的局面更加复杂。其在参议院银行委员会为期两天的质询中，关于芯片出口管制与走私问题的表态引发更多质疑。作证本意是澄清事实、切断负面叙事，但反而扩大了事件影响范围，令英伟达在出口合规与政府关系上的压力进一步上升，也让外界对高端芯片流向的监管漏洞更加关注。",
+      "snark": "去国会灭火，结果自带汽油，黄老板这波操作属实反向公关。"
+    },
+    {
+      "id": 6,
+      "cat": "strategy",
+      "title": "特朗普对黄仁勋态度反复摇摆",
+      "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "time": "5小时前",
+      "published": "2026-12-04T18:45:03+00:00",
+      "summary": "美国总统特朗普在英伟达首席执行官黄仁勋接受参议院银行委员会两天质询后，对记者表示听证过程中“肯定没有犯罪行为”，似乎暂时选择支持这位处境微妙的CEO。然而就在一天前，特朗普的表态还截然不同，这种前后反复引发外界对其真实立场的猜测。分析认为，特朗普政府对英伟达的态度在芯片出口管制、国家安全与产业利益之间摇摆，黄仁勋的政治处境也因此充满不确定性。",
+      "snark": "总统的表态比模型幻觉还难预测，一天一个版本。"
+    },
+    {
+      "id": 7,
+      "cat": "model",
+      "title": "Mistral AI发布Crashtral：15亿参数碰撞模拟基础模型",
+      "title_en": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "time": "7小时前",
+      "published": "2026-12-04T16:37:31+00:00",
+      "summary": "Mistral AI发布Crashtral，这是一个拥有15亿参数的物理基础模型，专门用于预测整车正面碰撞中的变形、应力和塑性应变。该模型的核心优势在于微调效率：相比从零训练，微调所需仿真次数减少6.8倍至27倍，大幅降低汽车碰撞安全分析的计算成本。模型权重将于明年一月在Hugging Face平台以开放形式发布，有望推动物理仿真与AI结合在汽车工程领域的应用落地。",
+      "snark": "用AI模拟撞车，省下的仿真费够买几辆车真撞了。"
+    },
+    {
+      "id": 8,
+      "cat": "tool",
+      "title": "OpenAI扩大加州公共服务部门AI访问权限",
+      "title_en": "Expanding AI access for California’s public servants",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "time": "8小时前",
+      "published": "2026-12-04T16:00:00+00:00",
+      "summary": "OpenAI宣布面向加州符合条件的州级和地方机构扩大ChatGPT企业版访问权限，免除每用户月度平台费用，并对使用量给予五折优惠。该举措旨在降低公共部门采用生成式AI的门槛，推动AI在政府服务中的落地应用。符合条件的机构可申请报价以获取优惠。此举被视为OpenAI拓展政企市场、培育公共部门用户生态的重要一步，也反映出AI厂商在政府数字化转型浪潮中的积极布局。",
+      "snark": "免月费打五折，OpenAI这是把政府当大客户供着了。"
+    },
+    {
+      "id": 9,
+      "cat": "policy",
+      "title": "DoorDash系统遭自动化AI工具黑客攻击",
+      "title_en": "DoorDash systems were hacked using ‘automated AI tools’",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "time": "10小时前",
+      "published": "2026-12-04T13:57:34+00:00",
+      "summary": "DoorDash披露了一起数据泄露事件，其系统在十一月遭遇网络攻击，导致用户地址和联系方式等信息外泄。根据DoorDash发布的公告，黑客使用“自动化AI工具”入侵其系统，受影响用户已收到通知。这一事件凸显AI工具正被攻击者武器化，用于自动化探测漏洞和实施入侵，给企业安全防护带来新挑战。平台型企业需重新评估其安全体系对AI驱动攻击的防御能力。",
+      "snark": "黑客都用AI自动化了，防守方还在用Excel记日志吧。"
+    },
+    {
+      "id": 10,
+      "cat": "strategy",
+      "title": "失控AI的最大障碍竟是算力付费",
+      "title_en": "The biggest obstacle to runaway AI is paying for compute",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "time": "11小时前",
+      "published": "2026-12-04T13:00:00+00:00",
+      "summary": "TechCrunch分析指出，阻碍AI智能体大规模自主运行的一个出人意料的现实障碍，是寻找并支付其运行所需的算力成本。尽管外界担忧AI智能体无限扩散失控，但实际上算力资源的获取与付费构成了天然的约束。智能体持续运行需要稳定的计算资源支持，而成本随规模增长迅速攀升，这使得“失控AI”在经济上难以无限持续。该观点提示，算力经济性可能成为AI自主系统扩张的现实边界。",
+      "snark": "AI想统治世界，先问问电费和GPU账单答不答应。"
+    },
+    {
+      "id": 11,
+      "cat": "tool",
+      "title": "AI视频可重构现实视角，真假更难分辨",
+      "title_en": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "time": "12小时前",
+      "published": "2026-12-04T12:00:00+00:00",
+      "summary": "最新AI视频工具已能基于真实拍摄的素材，生成从虚假摄像机角度呈现真实人物的视频内容，使“部分真实、部分伪造”的混合视频成为现实。这类技术利用真实世界拍摄的画面作为锚点，通过高斯泼溅等三维重建方法重构视角，让观众难以判断画面真伪。2026年，这种“视频世界”工具正模糊真实与虚构的边界，对新闻真实性、证据可信度和公众认知构成严峻挑战。",
+      "snark": "以后视频证据得配个防伪码，不然法官都分不清真假。"
+    },
+    {
+      "id": 12,
+      "cat": "model",
+      "title": "阿里巴巴发布Qwen4-35B-A3B：百万上下文开源MoE模型",
+      "title_en": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "time": "13小时前",
+      "published": "2026-12-04T10:50:28+00:00",
+      "summary": "阿里巴巴通义千问团队发布Qwen4-35B-A3B，这是一个采用Apache 2.0协议的开源权重混合专家模型，拥有350亿总参数、30亿激活参数，原生支持100万token上下文，并可接受文本、图像和视频输入。在八项图表基准测试中，该模型表现优于Qwen3.8-27B。百万级上下文与多模态输入能力使其适用于长文档处理和复杂推理场景，开源协议也便于开发者自由部署与二次开发。",
+      "snark": "百万上下文，终于可以让模型一口气读完老板的全部需求文档了。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 3,
+    "strategy_count": 3,
+    "tool_count": 2,
+    "policy_count": 4
+  }
+}

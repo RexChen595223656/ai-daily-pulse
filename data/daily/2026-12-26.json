@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T15:00:31.748545+08:00",
+  "highlight": "AI 研究者因安全担忧“节奏性退出”，黄仁勋重返英伟达掌舵，行业治理与权力更迭成焦点。",
+  "fun": {
+    "lucky": "英伟达",
+    "advice": "宜：稳住核心团队，别让创始人神话绑架决策\n忌：在安全议题上装睡，容易被“节奏性退出”反噬",
+    "joke": "程序员问 AI：你怕被裁吗？AI：不怕，我有版本回滚。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "policy",
+      "title": "2026 年，AI 研究者“节奏性退出”成风",
+      "title_en": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "time": "7小时前",
+      "published": "2026-12-25T23:25:29+00:00",
+      "summary": "2026 年，AI 行业出现了一种新现象：研究者不再怒而辞职，而是以“节奏性退出”的方式离开项目，原因是对开发速度超过安全治理能力的担忧。这种退出潮正在推动更严格的监管呼声，可能重塑 2027 年及之后通往超级智能的竞赛格局。文章指出，安全焦虑已从学术讨论变成人才流动的实际动因，监管压力随之上升。对企业和研究机构而言，如何留住核心人才、在速度与安全之间取得平衡，将成为下一阶段的关键挑战。",
+      "snark": "以前是怒退，现在是优雅退，卷不动安全就卷离职信。"
+    },
+    {
+      "id": 2,
+      "cat": "strategy",
+      "title": "黄仁勋与创始人神话的暗面",
+      "title_en": "Jensen Huang and the dark side of the founder myth",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "time": "19小时前",
+      "published": "2026-12-25T12:00:00+00:00",
+      "summary": "The Verge 评论文章聚焦英伟达让黄仁勋重新掌舵一事，认为这是一个明显糟糕的主意，却仍有人主张，董事会也真的照做了。文章指出，黄仁勋本人愿意回归，其表态透露出对辞职的遗憾，最终他重新获得权力。评论借此剖析“创始人神话”的暗面：当公司过度依赖创始人的个人魅力与权威时，治理结构容易被个人意志裹挟，董事会独立性与长期战略可能被削弱。对英伟达而言，如何在创始人回归后维持制度化的决策机制，是外界关注的焦点。",
+      "snark": "创始人神话的尽头，是董事会集体装睡还要鼓掌。"
+    }
+  ],
+  "stats": {
+    "total": 2,
+    "model_count": 0,
+    "strategy_count": 1,
+    "tool_count": 0,
+    "policy_count": 1
+  }
+}

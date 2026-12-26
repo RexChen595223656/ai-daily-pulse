@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T09:59:27.194303+08:00",
+  "highlight": "英伟达承诺保留AI云系统所有权以打击芯片走私，谷歌Gemini连发转录与Chrome技能更新。",
+  "fun": {
+    "lucky": "Gemini",
+    "advice": "宜：给语音转写加自定义词表；忌：在Chrome里存太多技能忘了删。",
+    "joke": "程序员问AI：为什么芯片走私抓不完？AI答：因为GPU跑得太快，海关追不上。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "tool",
+      "title": "《奥德赛》4K蓝光碟就该是那个样子",
+      "title_en": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "time": "3小时前",
+      "published": "2026-12-10T22:01:48+00:00",
+      "summary": "针对克里斯托弗·诺兰电影《奥德赛》4K蓝光碟画质引发的争议，相关方面回应称这种视觉效果是刻意为之。诺兰在影碟发行选择上向来不乏争议，此前《信条》的混音对话过低就曾遭到批评，观众抱怨听不清汤姆·哈迪在面具后的台词。此次《奥德赛》蓝光版同样被部分观众质疑画面表现，但发行方强调这是导演创作意图的一部分，并非制作失误。该事件再次引发关于导演艺术表达与家庭观影体验之间如何平衡的讨论。",
+      "snark": "诺兰的碟片画质和台词一样，都是故意让你听不清看不清。"
+    },
+    {
+      "id": 2,
+      "cat": "tool",
+      "title": "HomeView首次大更新：可跟ChatGPT和Claude等AI助手聊天",
+      "title_en": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "time": "3小时前",
+      "published": "2026-12-10T21:59:56+00:00",
+      "summary": "苹果为HomeView智能显示屏推送了HomeView软件27.3版本，这是该产品发布后的首次重大更新。更新后，用户可以通过该设备与ChatGPT、Gemini和Claude等第三方AI聊天机器人对话。据9to5Mac报道，此次更新加入了“支持的第三方”相关功能，使智能显示屏不再局限于苹果自家助手。此举被视为苹果在智能家居设备上开放AI生态的重要一步，也让HomeView成为多AI助手共存的入口设备。",
+      "snark": "苹果终于承认Siri不够用，把竞争对手请进家门。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "黄仁勋称英伟达将“保留所有权”以打击芯片走私",
+      "title_en": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "time": "4小时前",
+      "published": "2026-12-10T21:28:16+00:00",
+      "summary": "英伟达首席执行官黄仁勋表示，公司将采取新的合规政策应对芯片走私问题。在为美国众议院情报委员会闭门听证会准备的发言中，黄仁勋称英伟达将对其供应给地区客户的计算机系统“保留所有权”，以此加强对芯片流向的管控。这一表态背景是外界持续关注高端AI芯片可能经由第三方渠道流入受限地区。英伟达试图通过所有权保留机制，在不妨碍正常商业交付的前提下，强化对硬件最终使用位置的追踪与约束。",
+      "snark": "芯片卖出去还留着所有权，黄仁勋改行做租赁了。"
+    },
+    {
+      "id": 4,
+      "cat": "policy",
+      "title": "黄仁勋阻止英伟达芯片流向转移的计划",
+      "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "time": "4小时前",
+      "published": "2026-12-10T21:20:03+00:00",
+      "summary": "英伟达首席执行官黄仁勋本月第三次在美国国会作证，重点阐述其防止芯片转移的计划。面对外界对高端AI芯片可能被转运至受限地区的担忧，黄仁勋提出了一套合规方案，核心是英伟达对其供应的计算系统保留所有权，从而掌握硬件部署位置和使用情况。该计划旨在回应立法者对出口管制执行不力的质疑，同时避免更严厉的监管措施落地。英伟达正试图在商业利益与国家安全审查之间寻找平衡点。",
+      "snark": "一个月去国会三次，黄仁勋的听证会出勤率比议员还高。"
+    },
+    {
+      "id": 5,
+      "cat": "policy",
+      "title": "谷歌工程师因“AI发展鲁莽节奏”辞职",
+      "title_en": "Google engineer resigns over ‘reckless pace of AI development’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "time": "4小时前",
+      "published": "2026-12-10T21:14:59+00:00",
+      "summary": "在谷歌工作14年的工程师杰夫·克林纳公开辞职，理由是公司背离了其在AI武器化问题上的立场，以及“AI发展的鲁莽节奏”。克林纳的离职引发关注，因为它折射出大型科技公司内部员工对AI军事应用和开发速度的伦理担忧。谷歌此前在AI军事合同上的态度转变，已多次引发员工抗议。此次资深工程师的公开辞职，再次将AI伦理治理与公司商业决策之间的张力推到台前，也让外界重新审视科技公司在AI安全承诺上的可信度。",
+      "snark": "干了14年才辞职，这反射弧比AI训练收敛还慢。"
+    },
+    {
+      "id": 6,
+      "cat": "model",
+      "title": "谷歌新Gemini转录模型直接内置在应用中",
+      "title_en": "Google’s new Gemini transcription models are built right into the app",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "time": "6小时前",
+      "published": "2026-12-10T19:29:32+00:00",
+      "summary": "谷歌推出两款音频转录AI模型：Gemini Transcribe Live 1和Gemini Transcribe 1，并直接集成到Gemini应用内供用户使用。据谷歌介绍，这两款模型具备更高的转录准确率，并支持用户添加最多1000个自定义术语，便于处理专业词汇、人名和行业黑话等场景。实时转录与标准转录的分工，覆盖了会议记录、采访整理等不同需求。此举意味着谷歌将转录能力从独立API推向消费级应用，进一步强化Gemini作为多模态助手的定位。",
+      "snark": "1000个自定义词，终于能把老板的口头禅准确转出来了。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 7,
+      "cat": "tool",
+      "title": "Chrome中的Gemini现在可自动应用已保存的AI技能",
+      "title_en": "Gemini in Chrome can now automatically apply saved AI skills",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "time": "7小时前",
+      "published": "2026-12-10T18:49:39+00:00",
+      "summary": "Chrome浏览器中的Gemini功能获得更新，用户现在可以让浏览器自动应用已保存的AI技能。具体而言，用户可以与Gemini对话来创建技能，并在指令旁附加参考文件，之后Chrome会在合适场景自动调用这些技能。这意味着用户不必每次重复输入相同提示词，常用任务如总结网页、提取信息、格式化文本等可以沉淀为可复用的技能。该更新把浏览器从被动工具变为带有记忆和自动化能力的AI工作台，也加剧了浏览器端AI助手的竞争。",
+      "snark": "技能越存越多，最后Chrome比你还懂你自己。"
+    },
+    {
+      "id": 8,
+      "cat": "policy",
+      "title": "给普通人看的密码学入门",
+      "title_en": "Cryptography for normies",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "time": "8小时前",
+      "published": "2026-12-10T17:37:01+00:00",
+      "summary": "针对联邦政府称AI公司发现部分互联网加密技术存在弱点的说法，相关报道梳理了密码学的基本概念以帮助普通读者理解。文章解释了椭圆曲线加密、后量子密码等术语，并指出当前政府公告、新闻稿和社交媒体传言交织，细节零散且难以核实。报道试图厘清AI与密码学之间的关系：AI既可能加速漏洞发现，也可能推动新型防御手段。在信息混乱的背景下，理解基础密码学概念有助于公众判断哪些说法有依据、哪些只是猜测。",
+      "snark": "AI能破解加密，但破解不了政府公告里的官话。"
+    },
+    {
+      "id": 9,
+      "cat": "model",
+      "title": "面向真实场景音频的准确、稳健转录",
+      "title_en": "Accurate, robust transcription for real-world audio",
+      "source": "DeepMind Blog",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "time": "8小时前",
+      "published": "2026-12-10T17:06:40+00:00",
+      "summary": "谷歌DeepMind发布博客介绍其在真实场景音频转录方面的进展，强调准确性与稳健性。真实环境中的音频往往伴随背景噪声、多人说话、口音差异和远场拾音等问题，传统转录模型在这些条件下错误率明显上升。DeepMind的这项工作聚焦于提升模型在复杂声学条件下的表现，使转录系统在会议、课堂、户外等非理想环境中依然可靠。该能力与谷歌同日推出的Gemini转录模型形成呼应，显示谷歌正把稳健转录作为多模态AI的重要基础能力推进。",
+      "snark": "终于有模型能听清地铁里打电话的人在说什么了。"
+    },
+    {
+      "id": 10,
+      "cat": "tool",
+      "title": "SynthID检测器迎来新更新",
+      "title_en": "New updates to SynthID Detector",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "time": "8小时前",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "谷歌更新了SynthID检测器，新增对C2PA内容凭证的检查能力，并推出Verify AI API。SynthID是谷歌用于标记AI生成内容的水印技术，此次更新使其检测范围从自家水印扩展到更广泛的内容来源认证体系。C2PA内容凭证是一种记录内容来源和编辑历史的开放标准，结合后可以帮助用户判断图像、音频等内容是否由AI生成或经过修改。Verify AI API则面向开发者，便于将内容真实性验证能力集成到第三方应用中，推动AI内容溯源的基础设施建设。",
+      "snark": "AI生成的内容终于有身份证了，虽然造假的人也会办假证。"
+    },
+    {
+      "id": 11,
+      "cat": "tool",
+      "title": "Playground扩展至全球更多国家和语言",
+      "title_en": "Playground is expanding to more countries and languages around the world.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "time": "8小时前",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "谷歌宣布Playground扩展至30多个新国家和40多种新语言。Playground允许用户无需编写代码即可构建并分享浏览器游戏，定位为面向大众的AI辅助创作工具。此次扩展意味着更多非英语用户可以用母语描述想法，由AI生成可玩的网页游戏。该产品降低了游戏创作门槛，把编程能力封装在自然语言交互之后，适合教育、娱乐和快速原型场景。谷歌借此扩大AI创作工具的全球覆盖面，与同类无代码平台争夺创作者用户。",
+      "snark": "不用写代码就能做游戏，程序员最后一点优越感也没了。"
+    },
+    {
+      "id": 12,
+      "cat": "tool",
+      "title": "Search Live为语音对话新增可视化回复",
+      "title_en": "Search Live adds new visual responses for your voice conversations.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "time": "8小时前",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "谷歌Search Live新增可视化回复功能，用于支持语音对话场景。用户在通过语音与搜索互动时，系统不再只返回文字或语音答案，而是结合图像等视觉元素进行回应，使信息呈现更直观。该功能依托Gemini 4 Live能力，面向需要边看边问的使用场景，例如识别物体、理解操作步骤或获取视觉参考。可视化回复让语音搜索从“听答案”升级为“看答案”，也显示谷歌正把多模态生成能力嵌入搜索这一核心入口。",
+      "snark": "语音搜索终于配图了，不然光听描述谁搞得清长啥样。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 2,
+    "strategy_count": 0,
+    "tool_count": 6,
+    "policy_count": 4
+  }
+}

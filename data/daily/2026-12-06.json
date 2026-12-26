@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:07:20.087311+08:00",
+  "highlight": "OpenAI与Anthropic联手披露互联网加密弱点，黄仁勋国会作证138次称不记得。",
+  "fun": {
+    "lucky": "HilbNets",
+    "advice": "宜：给每个数据点配一个函数，几何深度学习一路收敛；忌：把GCN当特例炫耀，毕竟人家早就是主流了。",
+    "joke": "为什么黄仁勋不记得？因为显存不够，记忆被换出到硬盘了。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "policy",
+      "title": "布鲁克林艺术空间因承办Palantir假日派对遭抵制",
+      "title_en": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "time": "1小时前",
+      "published": "2026-12-05T22:46:47+00:00",
+      "summary": "布鲁克林红钩区的非营利艺术场馆Pioneer Works因承办数据公司Palantir的假日派对而面临强烈抵制，被迫公开道歉。包括驻场艺术家DJ Haram在内的数十位艺术家发声抗议，该场馆还被迫取消了Press Play系列活动。争议核心在于Palantir因与移民执法、监控项目合作而备受争议，艺术界认为场馆此举违背了社区价值观。事件凸显AI与数据公司在社会伦理层面的声誉风险正外溢至文化合作领域。",
+      "snark": "艺术空间想赚点场地费，结果把自己办成了数据监控的团建现场。"
+    },
+    {
+      "id": 2,
+      "cat": "model",
+      "title": "D20 Bench：用代码评分衡量大模型当第五版龙与地下城地下城主的能力",
+      "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "source": "Hacker News",
+      "url": "https://d20bench.com",
+      "time": "2小时前",
+      "published": "2026-12-05T21:38:56+00:00",
+      "summary": "开发者推出D20 Bench，一个专为大语言模型担任第五版龙与地下城地下城主而设计的基准测试。与主观打分不同，该基准通过代码自动判定模型输出的规则合法性、数值计算与叙事连贯性，从而量化模型在复杂桌面角色扮演规则下的表现。项目在Hacker News上发布，旨在为游戏主持场景提供一个可复现、可比较的评测标准，也侧面检验模型的长程推理与规则遵循能力。",
+      "snark": "终于有人给大模型发骰子了，可惜它们还是会偷偷改规则。"
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "OpenAI与Anthropic称新发现的密码学漏洞并非迫在眉睫的威胁",
+      "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "time": "3小时前",
+      "published": "2026-12-05T20:22:40+00:00",
+      "summary": "OpenAI与Anthropic发布联合声明，回应近期一项据称惊动联邦安全机构的研究。两家公司表示，各自独立发现了当前互联网加密体系所依赖数学基础中的弱点，并已第一时间向相关机构披露。但他们强调这些漏洞并非迫在眉睫的威胁，现有系统短期内仍可安全使用。声明意在安抚市场与监管层，同时承认AI在密码分析领域的进展正对传统安全假设构成长期挑战。",
+      "snark": "两家死对头难得口径一致：漏洞是真的，但先别慌，慌也没用。"
+    },
+    {
+      "id": 4,
+      "cat": "policy",
+      "title": "OpenAI与Anthropic发现互联网加密体系存在弱点",
+      "title_en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "time": "4小时前",
+      "published": "2026-12-05T19:49:32+00:00",
+      "summary": "OpenAI与Anthropic发布联合声明，称双方分别识别出支撑互联网安全的密码学基础存在弱点，这些缺陷深植于现行加密系统的数学结构之中。两家公司表示已立即向有关方面披露相关发现。该消息一度引发联邦安全机构警觉，但两家公司随后澄清并非即时威胁。事件反映出前沿AI实验室正越来越多地涉足密码分析与安全研究，其发现可能同时影响学术、产业与国家安全议程。",
+      "snark": "AI先学会拆锁，再谈怎么当守门人，顺序很程序员。",
+      "multiSource": [
+        "OpenAI Blog",
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 5,
+      "cat": "tool",
+      "title": "YouTube称将把“完全由AI生成”的曲目排除在订阅分成之外",
+      "title_en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "time": "5小时前",
+      "published": "2026-12-05T18:51:03+00:00",
+      "summary": "YouTube宣布调整订阅收入分成政策，将“完全由AI生成”的音乐曲目排除在分成体系之外，但并未下架或完全取消这类内容的变现资格。此举意在区分人类创作与纯AI生成内容，保护平台订阅收入流向真实创作者。政策细节仍待明确，例如如何界定“完全AI生成”、混合作曲如何计算分成。这标志着流媒体平台开始用经济手段而非仅靠标注来治理AI音乐泛滥问题。",
+      "snark": "AI写的歌可以留在平台上，但别想分钱，平台算盘打得比节拍器还准。"
+    },
+    {
+      "id": 6,
+      "cat": "strategy",
+      "title": "黄仁勋国会闭门作证：138次“不记得”，122次“不知道”",
+      "title_en": "Jensen Huang does not recall",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "time": "7小时前",
+      "published": "2026-12-05T16:45:11+00:00",
+      "summary": "英伟达首席执行官黄仁勋在国会闭门听证中频繁以“我不记得”和“我不知道”回应质询，据统计分别出现138次和122次。这一作证风格引发外界对其记忆与合规态度的质疑，也与其公司近期在SEC文件中承认“高层基调”存在问题相呼应。事件将英伟达置于监管聚光灯下，涉及税务、出口管制与公司治理等多重议题，可能影响投资者对这家AI芯片龙头的治理信心。",
+      "snark": "显存不够可以加卡，记忆不够只能加律师。"
+    },
+    {
+      "id": 7,
+      "cat": "tool",
+      "title": "Hallmark的PlayStation挂饰是20美元的优秀主机复刻品",
+      "title_en": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "time": "8小时前",
+      "published": "2026-12-05T15:58:00+00:00",
+      "summary": "Hallmark推出新款Keepsake圣诞挂饰，复刻索尼初代PlayStation主机，售价约20美元，远低于28.99美元的建议零售价。作为90年代成长起来的一代，作者对这款挂饰颇有情怀。产品细节还原了经典灰色主机造型，适合作为节日装饰或游戏玩家的桌面摆件。虽然与AI行业无直接关联，但反映出复古游戏硬件在消费市场持续升温，也说明IP联名小物件仍是节日季的流量密码。",
+      "snark": "AI天天喊颠覆，结果最畅销的还是三十年前那台灰色塑料盒。"
+    },
+    {
+      "id": 8,
+      "cat": "model",
+      "title": "Sakana AI推出HilbNets：统一几何深度学习框架",
+      "title_en": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "time": "8小时前",
+      "published": "2026-12-05T15:18:20+00:00",
+      "summary": "Sakana AI与四所大学联合提出HilbNets，一种几何深度学习框架，其核心思想是让每个点携带一个完整函数，而非仅一个特征向量。在该框架下，图卷积网络、层论网络与规范网络均成为其特例，并配有收敛性与可迁移性证明。这一统一视角有望简化几何深度学习的设计空间，为分子建模、物理仿真与流形学习等任务提供更通用的理论工具，也延续了Sakana AI在基础模型架构上的探索路线。",
+      "snark": "把GCN、sheaf、gauge全收编成特例，数学家的收纳癖又犯了。"
+    },
+    {
+      "id": 9,
+      "cat": "tool",
+      "title": "如何训练你的机器人：对话Odyssey CEO奥利弗·卡梅伦",
+      "title_en": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "time": "9小时前",
+      "published": "2026-12-05T15:00:00+00:00",
+      "summary": "在AWS re:Invent现场录制的Decoder节目中，Odyssey公司CEO奥利弗·卡梅伦介绍了其团队正在构建的世界模型。这类模型旨在控制真实世界中的机器人及其他机械装置。卡梅伦曾长期从事自动驾驶研究，他分享了从自动驾驶转向通用机器人所面临的数据、仿真与安全挑战，以及世界模型如何让机器在物理环境中进行预测与规划。节目还讨论了机器人训练的成本结构与落地节奏。",
+      "snark": "世界模型听着宏大，先让机器人别把咖啡洒在键盘上再说。"
+    },
+    {
+      "id": 10,
+      "cat": "strategy",
+      "title": "英伟达在最新SEC文件中将季报延迟归咎于自家高管",
+      "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "time": "22小时前",
+      "published": "2026-12-05T01:29:08+00:00",
+      "summary": "英伟达在提交给美国证券交易委员会的文件中解释季报延迟原因，指向公司“高层基调”存在问题。此时正值黄仁勋相关调查持续进行。文件措辞罕见地将治理责任上推至管理层，而非归因于外部因素。分析认为，这可能影响投资者对英伟达内部控制与信息披露质量的判断，也为这家AI芯片巨头的监管风险再添一层不确定性。",
+      "snark": "财报迟到怪老板，这锅甩得比GPU散热还快。"
+    },
+    {
+      "id": 11,
+      "cat": "strategy",
+      "title": "OpenAI年化收入据报徘徊在500亿美元",
+      "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "time": "23小时前",
+      "published": "2026-12-05T00:14:47+00:00",
+      "summary": "据TechCrunch报道，OpenAI年化收入约为500亿美元，但该季度收入据称陷入停滞。公司表示，两款新前沿模型曾出现计费问题，可能影响收入确认，同时广告收入或有改善迹象。500亿美元的年化规模在AI行业中仍属顶尖，但增速放缓与计费故障叠加，令外界关注其商业化可持续性。在算力投入高企的背景下，收入曲线能否重新上扬成为关键看点。",
+      "snark": "年化五百亿听着吓人，结果一个账单bug就让增长停了。"
+    }
+  ],
+  "stats": {
+    "total": 11,
+    "model_count": 2,
+    "strategy_count": 3,
+    "tool_count": 3,
+    "policy_count": 3
+  }
+}
