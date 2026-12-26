@@ -1,4 +1,16 @@
 {
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "highlight": "AI 研究员因安全焦虑「佛系离职」，监管呼声高涨；黄仁勋重返英伟达掌舵，混元与智谱同日上新模型。",
+    "count": 3,
+    "stats": {
+      "total": 3,
+      "model_count": 1,
+      "strategy_count": 1,
+      "tool_count": 0,
+      "policy_count": 1
+    }
+  },
   "2026-12-25": {
     "date": "2026-12-25",
     "highlight": "OpenAI 恢复测试“诗人”模型 EIM-1，同时发布安全模型 GPT-6.2 Cyber 与谷歌 Gemini Helium 展开价格战，AI 代理失控与能力跃升并存。",
@@ -705,18 +717,6 @@
       "strategy_count": 1,
       "tool_count": 4,
       "policy_count": 1
-    }
-  },
-  "2026-10-24": {
-    "date": "2026-10-24",
-    "highlight": "OpenAI 宣布前沿模型训练全面断网，Kimi K3.1 Pro 开源万亿参数模型，AI 安全与开放权重同日对垒。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 2,
-      "strategy_count": 2,
-      "tool_count": 3,
-      "policy_count": 5
     }
   }
 }
