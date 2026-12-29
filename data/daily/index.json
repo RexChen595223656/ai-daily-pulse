@@ -1,4 +1,40 @@
 {
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "highlight": "特朗普拒签却放行AI芯片出口管制新法，OpenAI 式扩张挤压创业公司路线图，安全漏洞或成2027年最大“AI礼物”。",
+    "count": 9,
+    "stats": {
+      "total": 9,
+      "model_count": 1,
+      "strategy_count": 3,
+      "tool_count": 3,
+      "policy_count": 2
+    }
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "highlight": "特朗普警告芯片出口法案可能引发台海冲突，亚太地区因AI辅助攻击拉响网络安全警报。",
+    "count": 8,
+    "stats": {
+      "total": 8,
+      "model_count": 1,
+      "strategy_count": 0,
+      "tool_count": 3,
+      "policy_count": 4
+    }
+  },
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "highlight": "朝鲜黑客用AI加社工攻破交易所，医疗聊天机器人遇质疑就改口，AI安全短板集中暴露。",
+    "count": 3,
+    "stats": {
+      "total": 3,
+      "model_count": 0,
+      "strategy_count": 1,
+      "tool_count": 0,
+      "policy_count": 2
+    }
+  },
   "2026-12-26": {
     "date": "2026-12-26",
     "highlight": "AI 研究员因安全焦虑「佛系离职」，监管呼声高涨；黄仁勋重返英伟达掌舵，混元与智谱同日上新模型。",
@@ -681,42 +717,6 @@
       "strategy_count": 4,
       "tool_count": 2,
       "policy_count": 2
-    }
-  },
-  "2026-10-28": {
-    "date": "2026-10-28",
-    "highlight": "Anthropic启动IPO并自曝AI风险，同时政府合作与科研突破并行，AI治理与商业化矛盾凸显。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 1,
-      "strategy_count": 4,
-      "tool_count": 3,
-      "policy_count": 4
-    }
-  },
-  "2026-10-26": {
-    "date": "2026-10-26",
-    "highlight": "谷歌AI搜索重塑出版业，同时开源社区掀起反AI浪潮，行业冰火两重天。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 3,
-      "strategy_count": 2,
-      "tool_count": 6,
-      "policy_count": 1
-    }
-  },
-  "2026-10-25": {
-    "date": "2026-10-25",
-    "highlight": "宾州立法要求AI广告贴标签，Anthropic开源智能体沙箱，英伟达发布4GB本地小模型。",
-    "count": 9,
-    "stats": {
-      "total": 9,
-      "model_count": 3,
-      "strategy_count": 1,
-      "tool_count": 4,
-      "policy_count": 1
     }
   }
 }

@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T08:06:03.355122+08:00",
+  "highlight": "特朗普警告芯片出口法案可能引发台海冲突，亚太地区因AI辅助攻击拉响网络安全警报。",
+  "fun": {
+    "lucky": "Gemini",
+    "advice": "宜：给密码学加护栏\n忌：帮黑客写漏洞利用代码",
+    "joke": "为什么AI不敢写密码学代码？因为它怕被自己的护栏拦住。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "policy",
+      "title": "特朗普警告共和党：芯片出口法案将使攻击台湾“不可避免”",
+      "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "time": "1小时前",
+      "published": "2026-12-27T22:15:00+00:00",
+      "summary": "据TechCrunch报道，特朗普总统向国会共和党人发出警告，称新的芯片出口管制法案“可能最终直接导致第三次世界大战”。这一表态凸显了美国内部在芯片出口政策上的分歧：一方面，立法者试图通过限制先进芯片出口来遏制竞争对手的AI与军事能力；另一方面，特朗普认为过度收紧可能激化台海局势，使冲突“不可避免”。该消息反映出AI芯片已成为地缘政治博弈的核心筹码，出口管制与台海安全风险之间的关联正被摆上台面，未来相关立法走向将直接影响全球半导体供应链与AI算力格局。",
+      "snark": "芯片法案还没通过，第三次世界大战的剧本先写好了。"
+    },
+    {
+      "id": 2,
+      "cat": "tool",
+      "title": "从全双工模型到语音计算机操作：2026年十二大语音AI技术",
+      "title_en": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+      "time": "2小时前",
+      "published": "2026-12-27T21:30:22+00:00",
+      "summary": "MarkTechPost发布2026年语音AI技术年度盘点，梳理了十二项定义该领域的关键技术，涵盖全双工模型、语音计算机操作、深度伪造检测等方向。文章对每项技术都说明了工作原理、代表性工具以及失效边界，例如全双工模型如何实现边听边说、语音计算机操作如何让模型直接操控设备界面、深度伪造检测如何在声纹层面识别合成语音。这份指南既适合开发者选型参考，也揭示了语音AI从“能听会说”走向“能操作、能防伪”的演进路径，同时也提醒各类技术在嘈杂环境、多说话人场景下的现实局限。",
+      "snark": "十二项技术盘点完，发现最成熟的还是“请再说一遍”。"
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "谷歌称正为Gemini添加护栏，防止其削弱密码学安全",
+      "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "time": "4小时前",
+      "published": "2026-12-27T19:32:22+00:00",
+      "summary": "TechCrunch报道，谷歌宣布为Gemini模型增加专门的安全护栏，防止其在密码学领域被滥用。报道指出，科技公司以安全之名限制AI模型能力往往是一个棘手决定：模型在数学与代码上的推理能力越强，越可能被用于分析加密算法、寻找协议弱点甚至辅助破解。谷歌的做法是在模型层面设置针对密码学任务的防护机制，在保留通用推理能力的同时降低被用于削弱加密体系的风险。这一举措延续了前沿实验室对“双重用途”能力的管控思路，也引发关于安全限制与能力开放之间如何平衡的讨论。",
+      "snark": "AI越聪明越要防它当黑客，这护栏装得比我家阳台还高。"
+    },
+    {
+      "id": 4,
+      "cat": "policy",
+      "title": "亚太地区以高度网络安全警戒结束2026年",
+      "title_en": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "time": "7小时前",
+      "published": "2026-12-27T17:00:00+00:00",
+      "summary": "TechCrunch报道，亚太地区在2026年末进入高度网络安全警戒状态。一起疑似由AI辅助的攻击事件冲击了中国支付行业，同时该地区接连发生多起数据泄露事件，导致数百万人的个人信息面临风险。报道将AI辅助攻击与数据泄露并列，凸显出攻击者正借助AI提升攻击的自动化程度与隐蔽性，而支付等关键基础设施成为重点目标。这一态势意味着区域内的企业需要同时应对传统漏洞与AI加持的新型攻击手法，监管机构与安全团队在年末面临的压力显著上升。",
+      "snark": "AI帮黑客加班，安全团队的年终奖怕是保不住了。"
+    },
+    {
+      "id": 5,
+      "cat": "policy",
+      "title": "Gemini的专用密码分析防护措施",
+      "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "DeepMind Blog",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "time": "9小时前",
+      "published": "2026-12-27T14:50:31+00:00",
+      "summary": "DeepMind博客发布文章，介绍为Gemini模型部署的专用密码分析防护措施。文章聚焦于如何在不牺牲模型通用能力的前提下，针对密码学相关任务设置专门的安全机制，防止模型被用于辅助分析加密算法或寻找协议弱点。这类防护属于前沿实验室对“双重用途”能力的精细化管理：既承认模型具备强大的数学与代码推理能力，又通过专用护栏降低其被滥用于削弱加密体系的风险。该文与谷歌同日宣布的Gemini安全护栏消息相呼应，体现了模型安全从通用拒答走向领域专用防护的趋势。",
+      "snark": "给模型单独开一门“别碰密码学”的课，学费还挺贵。"
+    },
+    {
+      "id": 6,
+      "cat": "model",
+      "title": "认识Superintelligence 1：一个72.9M参数的推理模型",
+      "title_en": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "time": "13小时前",
+      "published": "2026-12-27T10:47:20+00:00",
+      "summary": "MarkTechPost报道，CyberTofue发布Superintelligence 1，这是一个参数量为72.9M的推理模型，在200亿token上完成预训练。版本1.1.0报告在GSM8K数学推理基准上达到18.95%，在SciQ科学问答基准上达到79.40%。文章核查了这些数字、训练代码，并将其与同类小模型进行对比。尽管名字起得相当宏大，但72.9M的体量与个位数的数学成绩说明它仍属于轻量级选手，更适合作为小模型推理能力的观察样本，而非真正意义上的“超级智能”。",
+      "snark": "名字叫超级智能，成绩单却像刚上小学。"
+    },
+    {
+      "id": 7,
+      "cat": "tool",
+      "title": "2026年最佳AI代码审查工具：Cubic、Copilot、CodeRabbit、Qodo等",
+      "title_en": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+      "time": "17小时前",
+      "published": "2026-12-27T06:28:19+00:00",
+      "summary": "MarkTechPost对2026年九款主流AI代码审查工具进行了横向评测，统一使用两套独立测试进行排名。结果显示Cubic位居第一，GitHub Copilot与CodeRabbit紧随其后，Qodo等工具也在榜单之中。文章为每款工具列出了价格、优势与局限，帮助开发团队根据预算和审查需求选型。评测覆盖的是代码审查这一具体场景，关注工具能否准确发现缺陷、减少误报并融入现有开发流程，而不是泛泛比较模型能力，对正在搭建AI辅助研发管线的团队具有直接参考价值。",
+      "snark": "AI审代码比人还严格，就是偶尔把注释当bug报。"
+    },
+    {
+      "id": 8,
+      "cat": "tool",
+      "title": "认识Orion：一款新的超人级优化软件",
+      "title_en": "Meet Orion: A New Superhuman Optimization Software",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+      "time": "18小时前",
+      "published": "2026-12-27T05:43:54+00:00",
+      "summary": "MarkTechPost报道，SLAI与AutoKernel联合推出数学优化求解器Orion，其特点是不依赖大语言模型，而是走专用求解器路线。官方自报的图表显示，Orion在性能上领先两款未具名的商业求解器，且在线性问题上早期优势最为明显。由于对比对象未公开名称，相关结论仍需第三方验证。这一产品代表了与“用大模型解决一切”不同的技术路径：在数学优化这类结构化问题上，专用算法可能比通用模型更高效，也为优化软件市场提供了新的竞争选项。",
+      "snark": "不用大模型也能叫超人，看来数学题还是得靠硬算。"
+    }
+  ],
+  "stats": {
+    "total": 8,
+    "model_count": 1,
+    "strategy_count": 0,
+    "tool_count": 3,
+    "policy_count": 4
+  }
+}
