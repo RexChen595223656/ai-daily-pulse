@@ -1,4 +1,16 @@
 {
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "highlight": "Meta AI 负责人称人类“愚蠢”并预言后 AI 社会人类不再工作，同时 Anthropic 因“间谍软件”风波移除 Claude 扫描模块，AI 伦理与隐私争议集中爆发。",
+    "count": 10,
+    "stats": {
+      "total": 10,
+      "model_count": 2,
+      "strategy_count": 2,
+      "tool_count": 2,
+      "policy_count": 4
+    }
+  },
   "2026-12-29": {
     "date": "2026-12-29",
     "highlight": "特朗普拒签却放行AI芯片出口管制新法，OpenAI 式扩张挤压创业公司路线图，安全漏洞或成2027年最大“AI礼物”。",
@@ -705,18 +717,6 @@
       "strategy_count": 4,
       "tool_count": 4,
       "policy_count": 1
-    }
-  },
-  "2026-10-29": {
-    "date": "2026-10-29",
-    "highlight": "谷歌发布Gemini 4 Carbon前沿模型，微软Azure单季营收332亿美元紧追AWS。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 4,
-      "strategy_count": 4,
-      "tool_count": 2,
-      "policy_count": 2
     }
   }
 }
