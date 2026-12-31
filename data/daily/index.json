@@ -1,4 +1,16 @@
 {
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "highlight": "谷歌开源代码图谱工具 SpannerCG 并遭 FBI 调查 Gemini 代码泄露，英伟达投资的新云厂商面临 2027 年动荡，阿里千问发布支持百轮编辑的图像模型。",
+    "count": 9,
+    "stats": {
+      "total": 9,
+      "model_count": 1,
+      "strategy_count": 2,
+      "tool_count": 4,
+      "policy_count": 2
+    }
+  },
   "2026-12-30": {
     "date": "2026-12-30",
     "highlight": "Meta AI 负责人称人类“愚蠢”并预言后 AI 社会人类不再工作，同时 Anthropic 因“间谍软件”风波移除 Claude 扫描模块，AI 伦理与隐私争议集中爆发。",
@@ -705,18 +717,6 @@
       "strategy_count": 4,
       "tool_count": 4,
       "policy_count": 2
-    }
-  },
-  "2026-10-30": {
-    "date": "2026-10-30",
-    "highlight": "Mistral开源万亿参数安全模型，AWS千亿资本支出押注AI云，Reddit搜索流量被谷歌AI模式截流。",
-    "count": 12,
-    "stats": {
-      "total": 12,
-      "model_count": 3,
-      "strategy_count": 4,
-      "tool_count": 4,
-      "policy_count": 1
     }
   }
 }
