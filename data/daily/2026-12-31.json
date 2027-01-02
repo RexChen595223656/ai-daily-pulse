@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:03:48.919037+08:00",
+  "highlight": "谷歌开源代码图谱工具 SpannerCG 并遭 FBI 调查 Gemini 代码泄露，英伟达投资的新云厂商面临 2027 年动荡，阿里千问发布支持百轮编辑的图像模型。",
+  "fun": {
+    "lucky": "Qwen-Image-3.5",
+    "advice": "宜：多轮迭代改图，忌：指望开放权重。",
+    "joke": "程序员问 AI：为什么你总把分号写成全角？AI：因为我在学中文注释。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "tool",
+      "title": "15 款智能体框架对比：同一模型，账单差四倍",
+      "title_en": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+      "time": "1小时前",
+      "published": "2026-12-30T22:40:23+00:00",
+      "summary": "MarkTechPost 对 15 款智能体框架（agent harness）进行了横向评测，评估维度包括每完成一个任务的成本、权限控制、可选模型、开源许可证以及提示词长度。结果显示，在底层模型完全相同的情况下，不同框架的单任务成本差距可达四倍，其中 Codex CLI 排名第一。该评测提醒开发者，智能体框架的调度循环、工具调用和上下文管理方式会显著影响实际开销，选型时不能只看模型本身，还要关注框架的权限设计与提示词效率。",
+      "snark": "同一个模型，换个壳子账单翻四倍，这框架卖的是调度还是智商税？"
+    },
+    {
+      "id": 2,
+      "cat": "tool",
+      "title": "谷歌云开源 SpannerCG：面向编程智能体的代码图谱",
+      "title_en": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+      "time": "5小时前",
+      "published": "2026-12-30T18:15:29+00:00",
+      "summary": "谷歌云开源了名为 SpannerCG 的代码图谱工具，供 AI 编程智能体通过 MCP 协议查询代码结构，而不是逐个搜索文件。谷歌声称该工具可将 token 消耗降低最多 50%，但外部测试结果褒贬不一。SpannerCG 的核心思路是把代码库构建成图结构，让智能体按符号和依赖关系检索，从而减少无关上下文。对于大型代码库，这种索引方式有望提升准确率并压缩提示词体积，但实际收益高度依赖项目规模和查询模式。",
+      "snark": "谷歌说省一半 token，外部测试说看情况，经典的“实验室数据”。"
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "谷歌 Gemini 代码泄露事件遭 FBI 调查",
+      "title_en": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "time": "9小时前",
+      "published": "2026-12-30T14:28:47+00:00",
+      "summary": "据《金融时报》援引知情人士报道，FBI 正在调查针对谷歌的一起网络攻击事件，黑客借此窃取了两款近期发布的 Gemini AI 模型的代码。谷歌正与 FBI 合作处理该事件，但泄露范围与影响程度尚不明确。这起事件涉及前沿模型的知识产权与安全边界，凸显大模型研发企业在代码托管、访问权限和供应链安全上的风险。若核心模型代码外流，可能影响谷歌的竞争优势，并引发关于 AI 基础设施安全监管的讨论。",
+      "snark": "模型还没发布完，代码先被偷了，安全团队的年终奖怕是没了。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 4,
+      "cat": "strategy",
+      "title": "英伟达扶植的新云厂商，2027 年或遭断供式危机",
+      "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "time": "11小时前",
+      "published": "2026-12-30T13:00:00+00:00",
+      "summary": "英伟达此前大力投资了一批“新云”厂商，如 CoreWeave、Crusoe、Lambda、Nebius 等，这些公司购买英伟达芯片并向 AI 模型开发与推理企业出租算力。报道指出，这批新云厂商在 2027 年可能面临动荡，因为其商业模式高度依赖英伟达的资金与芯片供应支持。一旦英伟达调整投资节奏或优先保障自有云与战略客户，这些公司的融资、扩张和客户续约都将承压，整个算力租赁生态的估值逻辑也可能被重估。",
+      "snark": "英伟达撒钱养大的孩子，长大后发现爹不打算续费了。"
+    },
+    {
+      "id": 5,
+      "cat": "policy",
+      "title": "2026 年：AI 被黑得体无完肤的一年",
+      "title_en": "The year AI hacked it all",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "time": "12小时前",
+      "published": "2026-12-30T12:00:00+00:00",
+      "summary": "The Verge 回顾称，2026 年是 AI 安全灾难频发的一年。从 4 月开始，AI 网络安全事件密集爆发，涉及 Hugging Face、OpenAI、Anthropic 等公司，几乎每隔几天就有新的泄露、越权或攻击事件登上头条。与此同时，也有一批安全研究者在努力堵漏。文章认为，随着 AI 系统接入更多工具、权限和真实业务，攻击面持续扩大，提示词注入、模型窃取和供应链攻击成为主要威胁，行业需要更系统的安全治理而非事后补救。",
+      "snark": "AI 安全新闻比模型发布还勤快，这行业是拿漏洞当 KPI 吗？"
+    },
+    {
+      "id": 6,
+      "cat": "tool",
+      "title": "谷歌又砍掉一个 Pixel 的 AI 功能：拍照教练",
+      "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "time": "13小时前",
+      "published": "2026-12-30T11:00:48+00:00",
+      "summary": "谷歌宣布将移除此前在 Pixel 10 上大力宣传的“拍照教练”功能。该功能旨在帮助用户拍出更好的照片，但谷歌已向 Pixel 用户发送邮件，确认该功能将于 1 月 3 日从 Pixel 10 和 Pixel 11 设备的相机应用中自动删除。这已是谷歌近期又一次撤下发布时高调宣传的 Pixel AI 功能，反映出端侧 AI 功能在用户留存、实际使用率和维护成本上的现实压力，也引发外界对谷歌 AI 产品策略反复的质疑。",
+      "snark": "发布时吹上天，下线时发封邮件，Pixel 的 AI 功能比试用期还短。"
+    },
+    {
+      "id": 7,
+      "cat": "tool",
+      "title": "什么是智能体框架：原理、成本与失效场景",
+      "title_en": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+      "time": "13小时前",
+      "published": "2026-12-30T10:56:04+00:00",
+      "summary": "MarkTechPost 发布科普指南，解释智能体框架（agent harness）的本质：它是包裹在 AI 模型外层的软件，负责运行循环、为模型提供工具、校验每一步动作并决定何时停止。文章拆解了框架的工作机制、成本构成以及常见失效场景，例如工具调用错误、循环失控和上下文膨胀。该指南帮助开发者理解，智能体能力不仅取决于模型，还取决于框架如何编排工具、管理状态与控制预算，是选型和调优的基础参考。",
+      "snark": "框架就是给模型套的缰绳，缰绳松了模型乱跑，紧了模型装死。"
+    },
+    {
+      "id": 8,
+      "cat": "model",
+      "title": "阿里千问发布 Qwen-Image-3.5，支持百轮以上图像编辑",
+      "title_en": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "time": "13小时前",
+      "published": "2026-12-30T10:43:15+00:00",
+      "summary": "阿里千问团队发布托管式图像生成与编辑模型 Qwen-Image-3.5，主打 100 轮以上的多轮图像编辑能力。该模型在 Arena 单图编辑榜单上得分 1481，最多可接受 10 张参考图，定价为每 1000 个输出 token 0.012 美元，但不提供模型权重。多轮编辑能力意味着用户可连续迭代修改图像而保持一致性，适合电商、设计等场景，不过闭源托管模式也限制了本地部署与二次开发。",
+      "snark": "百轮编辑听着很猛，但权重不给，开发者只能隔着 API 干瞪眼。"
+    },
+    {
+      "id": 9,
+      "cat": "strategy",
+      "title": "未来职业：神经植入物训练师",
+      "title_en": "Job titles of the future: Neural implant trainer",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "time": "14小时前",
+      "published": "2026-12-30T10:00:00+00:00",
+      "summary": "MIT 科技评论介绍了“神经植入物训练师”这一新兴职业。2023 年夏天，训练师尼古拉斯·卡德开始为肌萎缩侧索硬化症（ALS）患者凯西·哈雷尔进行共 84 次训练。此前外科医生已在哈雷尔的语言运动皮层植入四个微电极阵列，训练师的工作是帮助患者通过神经信号控制设备、逐步校准解码模型。随着脑机接口走向临床，这类兼具神经科学与 AI 调优能力的人才需求将上升，构成 AI 与医疗交叉的新岗位。",
+      "snark": "以后简历上写“会哄大脑说话”，可能比会写 Python 还吃香。"
+    }
+  ],
+  "stats": {
+    "total": 9,
+    "model_count": 1,
+    "strategy_count": 2,
+    "tool_count": 4,
+    "policy_count": 2
+  }
+}

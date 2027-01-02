@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:09:57.113959+08:00",
+  "highlight": "Anthropic 限制研究引发安全与竞争争议，FAA 空管 AI 上线被曝仓促，语音模型价格战白热化。",
+  "fun": {
+    "lucky": "Claude",
+    "advice": "宜：审视安全政策\n忌：拒绝生物代码",
+    "joke": "为什么 AI 不怕加班？因为它从不 sleep，只会 sleep(0)。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "policy",
+      "title": "美国联邦航空管理局举报人称 AI 部署让空管员“困惑又沮丧”",
+      "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "time": "3小时前",
+      "published": "2026-12-19T20:43:28+00:00",
+      "summary": "美国联邦航空管理局一名空管员以举报人身份表示，名为“SMART”的 AI 工具被“仓促整合”进空管流程，导致同事“困惑又沮丧”。该工具意在辅助航班调度与流量管理，但一线人员反映培训不足、界面与既有工作流脱节，反而增加认知负担。此事凸显航空等高风险领域引入 AI 时，人机协作设计与渐进式验证的重要性，也引发对监管机构是否在安全关键系统上追求速度而牺牲可靠性的质疑。",
+      "snark": "空管员都困惑了，飞机倒是没迷路，真行。"
+    },
+    {
+      "id": 2,
+      "cat": "strategy",
+      "title": "Anthropic 限制 AI 研究是为安全，还是为了“打断对手的腿”？",
+      "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "time": "4小时前",
+      "published": "2026-12-19T20:05:57+00:00",
+      "summary": "Anthropic 表示将限制部分 AI 研究用途，并坦言“我们预计这种做法不会受欢迎”。外界质疑其真实动机：是出于安全与滥用防范，还是借合规之名限制竞争对手获取模型能力。争议焦点在于研究访问权限、模型蒸馏与评测复现等边界。若限制过严，可能阻碍学术透明与第三方安全审计；若过松，则可能放大滥用风险。此事折射出头部实验室在安全承诺与商业竞争之间的张力。",
+      "snark": "安全牌打得好，对手的腿也顺便打折了。"
+    },
+    {
+      "id": 3,
+      "cat": "model",
+      "title": "混合专家模型解析：为何 1.1 万亿参数模型每 token 只用 550 亿",
+      "title_en": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "time": "4小时前",
+      "published": "2026-12-19T19:11:05+00:00",
+      "summary": "文章系统讲解混合专家（MoE）架构：路由器为每个 token 选择少量专家，配合共享专家与负载均衡策略，使亚马逊 Ergo 这类 1.1 万亿参数模型每 token 仅激活约 550 亿参数，从而在推理算力上接近小模型。但显存占用仍随全量参数增长，部署时需考虑专家并行与通信开销。文章还讨论了路由崩溃、专家利用率不均等工程难点，以及 MoE 在训练效率与推理成本之间的权衡。",
+      "snark": "参数一万亿，干活五百亿，摸鱼专家实锤。"
+    },
+    {
+      "id": 4,
+      "cat": "tool",
+      "title": "Inworld AI 发布 Realtime STT-1.5：58 毫秒语音转文字，每小时 0.10 美元",
+      "title_en": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "time": "5小时前",
+      "published": "2026-12-19T18:34:00+00:00",
+      "summary": "Inworld AI 推出面向语音智能体的流式语音转文字模型 Realtime STT-1.5。官方称其将对话英语错误率降低 34%，端到端延迟约 58 毫秒，并新增 SAVA 轮次检测以判断说话人何时结束发言，减少抢话与误触发。价格方面，所有套餐均为每音频小时 0.10 美元，主打低成本实时语音交互场景，如客服机器人与语音助手。该发布延续了语音链路模型低价化、低延迟化的竞争趋势。",
+      "snark": "58 毫秒就转完，比我回消息快多了。"
+    },
+    {
+      "id": 5,
+      "cat": "policy",
+      "title": "Hacker News：Opus 5.5 拒绝处理任何“与生物学沾边”的代码",
+      "title_en": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "time": "5小时前",
+      "published": "2026-12-19T18:29:30+00:00",
+      "summary": "一位生物医学博士后称，其团队研究人类血细胞的計算分析并常规训练深度学习模型，近期使用 Claude For Science 后，Opus 5.5 拒绝处理任何“与生物学沾边”的代码。帖子引发对安全过滤过度触发的讨论：科研场景中的正常数据处理、模型训练脚本被误判为高风险生物滥用，导致研究效率下降。争议在于安全策略应如何区分基础科研与潜在滥用，以及是否提供申诉与白名单机制。",
+      "snark": "生物学家写个循环都被拒，安全过滤比审稿人还严。"
+    },
+    {
+      "id": 6,
+      "cat": "strategy",
+      "title": "AI 变强的一年，反弹也更凶的一年",
+      "title_en": "The year AI got better, and the backlash got worse",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "time": "9小时前",
+      "published": "2026-12-19T15:00:00+00:00",
+      "summary": "The Verge 年度回顾指出，今年 AI 从聊天机器人走向智能体，模型能力显著提升，但公众反弹同步加剧。讨论涵盖 Anthropic、OpenAI、英伟达与黄仁勋等关键词，聚焦智能体可靠性、版权与就业冲击、以及媒体如何报道 AI。节目回应听众提问，梳理能力跃迁与信任赤字并存的行业态势，认为下一阶段的竞争不仅是模型分数，还包括透明度、责任归属与社会许可。",
+      "snark": "能力涨了，口碑跌了，这波是负相关。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 7,
+      "cat": "strategy",
+      "title": "AI 当然做不出《侠盗猎车手 6》",
+      "title_en": "Of course AI can’t make GTA VI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "time": "10小时前",
+      "published": "2026-12-19T14:00:00+00:00",
+      "summary": "The Verge 评论认为，《侠盗猎车手 6》在美国创下游戏史上最大规模发售，其技术成就与精心打磨的细节恰恰说明它由人完成。文章反驳“AI 可替代大型游戏开发”的论调：开放世界设计、叙事节奏、手感调校与美术一致性依赖大量人类判断与协作，生成式工具难以承担整体创意与质量把关。结论是 AI 可辅助生产管线，但无法替代文化产品的作者性与工艺积累。",
+      "snark": "AI 能生成贴图，生成不了 Rockstar 的拖延症。"
+    },
+    {
+      "id": 8,
+      "cat": "tool",
+      "title": "我们最爱的 2026 年 Installer 好物",
+      "title_en": "Our favorite Installer things of 2026",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "time": "11小时前",
+      "published": "2026-12-19T13:00:00+00:00",
+      "summary": "The Verge 的 Installer 第 156 期盘点年度好物，本期提到 Mira Murati 与 AI 计算机、专业石材加工等话题，延续其推荐科技产品与生活方式的栏目风格。内容偏向消费级硬件、应用与阅读材料，而非模型技术本身，反映 AI 产品正加速进入日常工具与个人工作流。对开发者而言，这类盘点可作为观察 AI 硬件形态与用户接受度的窗口，但具体评测仍需结合长期使用体验。",
+      "snark": "年度好物清单里，AI 硬件终于混进了生活区。"
+    },
+    {
+      "id": 9,
+      "cat": "model",
+      "title": "Liquid AI 的 ParaTTT：训练比 TTT-MLP 快 7.3 倍，召回更强",
+      "title_en": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+      "time": "14小时前",
+      "published": "2026-12-19T09:26:59+00:00",
+      "summary": "Liquid AI 发布 ParaTTT，将测试时训练层与深度多层感知机记忆并行化。其 340M 模型训练速度比 TTT-MLP 快 7.3 倍，并在 SWDE 与 FDA 文档抽取任务上优于 Gated DeltaNet 和 Mamba-2。测试时训练通过在推理阶段更新记忆参数来适应新数据，ParaTTT 的并行设计降低了串行更新瓶颈，提升了长上下文召回与文档信息抽取表现，为低成本自适应模型提供新路径。",
+      "snark": "训练快 7 倍，论文审稿人追得更快。"
+    },
+    {
+      "id": 10,
+      "cat": "tool",
+      "title": "Meta 发布 Muse Realtime Voice：语音到语音模型，每分钟 0.02 美元",
+      "title_en": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "time": "22小时前",
+      "published": "2026-12-19T01:33:27+00:00",
+      "summary": "Meta 在 Meta Model API 上发布 Muse Realtime Voice，一款语音到语音模型。它可在 Muse 模型或用户自有智能体于后台工作期间持续对话，定价每分钟 0.02 美元，在 AA 指数上得分 87。该产品主打低延迟实时语音交互与后台任务并行，适用于语音助手、客服与多任务智能体场景。与同类语音模型相比，其价格与评分构成直接竞争，延续了语音链路成本快速下探的趋势。",
+      "snark": "每分钟两分钱，聊到天亮也不心疼钱包。"
+    }
+  ],
+  "stats": {
+    "total": 10,
+    "model_count": 2,
+    "strategy_count": 3,
+    "tool_count": 3,
+    "policy_count": 2
+  }
+}

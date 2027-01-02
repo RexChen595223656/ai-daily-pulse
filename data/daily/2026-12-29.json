@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T08:09:31.456302+08:00",
+  "highlight": "特朗普拒签却放行AI芯片出口管制新法，OpenAI 式扩张挤压创业公司路线图，安全漏洞或成2027年最大“AI礼物”。",
+  "fun": {
+    "lucky": "Perplexity",
+    "advice": "宜：用猜词游戏给模型测速，忌：把评测分数当护身符。",
+    "joke": "程序员问AI：为什么我的代码有bug？AI答：因为你先写了注释，注释里写着“应该没问题”。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "strategy",
+      "title": "AI给2027年打工人送的礼物：更多要补的安全漏洞",
+      "title_en": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "time": "1小时前",
+      "published": "2026-12-28T22:30:28+00:00",
+      "summary": "TechCrunch 指出，AI 尚未引发就业末日，但正在挤压初级程序员的生存空间，同时催生大量“施工队式”的补丁工作，并可能推高网络安全防护人才的需求。文章认为，到2027年，企业会因AI生成代码和自动化系统而面临更多安全漏洞，修补这些漏洞将成为新的劳动密集型任务。对打工人而言，AI带来的不一定是岗位消失，而是工作内容从写代码转向查漏洞、补漏洞和防御攻击。与此同时，初级岗位被压缩，经验型安全工程师和运维人员反而更抢手，形成“一边裁员、一边招人”的结构性错配。",
+      "snark": "AI写代码，人类补漏洞，完美闭环，就是工资单不太闭环。"
+    },
+    {
+      "id": 2,
+      "cat": "tool",
+      "title": "什么是“Token工厂”？它如何运作、成本与局限",
+      "title_en": "What Is a Token Factory? How It Works, Costs and Limits",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+      "time": "2小时前",
+      "published": "2026-12-28T21:47:17+00:00",
+      "summary": "MarkTechPost 科普了“Token工厂”这一概念：它指把电力和提示词大规模转化为AI Token的计算基础设施，涵盖数据中心、托管API以及面向GPU运营商的软件系统。文章解释了Token工厂的运作方式、生产与购买Token的成本，以及如何测试服务商。所谓Token工厂，本质上是把算力、模型推理和调度封装成可计量的产出，让开发者按量购买。其局限在于成本受电力、GPU利用率和网络延迟影响，不同供应商的Token质量与稳定性差异很大，测试时需关注吞吐、延迟、价格和可靠性，而不能只看单价。",
+      "snark": "Token工厂听着像炼油厂，进去的是电，出来的是账单。"
+    },
+    {
+      "id": 3,
+      "cat": "model",
+      "title": "猜词游戏能管住AI吗？",
+      "title_en": "Can a word-guessing game keep AI under control?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "time": "2小时前",
+      "published": "2026-12-28T21:27:00+00:00",
+      "summary": "TechCrunch 报道，Perplexity 提出一种通过猜词游戏来准确衡量前沿AI模型能力的方法，但实际操作远比听起来复杂。该思路试图用可量化的游戏任务给模型能力“测速”，从而为AI研究设定某种速度上限或安全边界。不过，研究者指出这类评测存在盲区：模型可能针对游戏任务过拟合，或在不同任务间表现不一致，单一分数难以反映真实能力。文章认为，用游戏化评测来监管AI是一个有趣方向，但需要更严谨的设计和更透明的报告，否则容易变成“分数好看、风险照旧”的安慰剂。",
+      "snark": "用猜词游戏管AI，像用跳绳考试管核电站，勇气可嘉。"
+    },
+    {
+      "id": 4,
+      "cat": "strategy",
+      "title": "当OpenAI替你写路线图：2027年AI创业者的五堂课",
+      "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "time": "3小时前",
+      "published": "2026-12-28T20:33:01+00:00",
+      "summary": "TechCrunch 报道，随着OpenAI和Anthropic不断扩张到新市场，一位风险投资人和两位科技高管分享了五条给AI创业者的建议，帮助他们在2027年保持竞争力。核心意思是：大厂一旦把某个方向写进产品路线图，创业公司再去做同质化功能就很危险，必须找到大厂不愿做或做不好的细分场景。文章强调差异化、现金流纪律、客户黏性和快速迭代的重要性，并提醒创始人不要被“大厂会收购我们”的幻想麻痹。对创业者来说，真正的护城河可能来自垂直数据、工作流深度和交付能力，而不是模型本身。",
+      "snark": "大厂发布路线图，创业公司发布讣告，五堂课值一个亿。"
+    },
+    {
+      "id": 5,
+      "cat": "tool",
+      "title": "用搜索坚持2027年新年决心的六种方法",
+      "title_en": "6 ways to stick to your 2027 resolutions with Search",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "time": "8小时前",
+      "published": "2026-12-28T16:00:00+00:00",
+      "summary": "Google AI Blog 发布文章，介绍如何用搜索产品帮助用户坚持2027年新年决心，配图以“2027”为主题，数字0的位置轮换展示不同产品，并叠加搜索栏。文章给出六种方法，核心是把目标拆成可查询、可提醒、可追踪的小步骤，借助搜索和AI功能获取计划、设置提醒、查找本地资源并记录进度。整体看，这是谷歌把搜索入口与个人目标管理结合的产品化尝试，强调低门槛和日常使用习惯，而非复杂的独立应用。对用户而言，价值在于把“立flag”变成可执行的查询和提醒流程。",
+      "snark": "新年决心靠搜索坚持，搜索记录里全是“如何坚持新年决心”。"
+    },
+    {
+      "id": 6,
+      "cat": "policy",
+      "title": "特朗普拒签更严AI出口管制法案，但将让其自动成法",
+      "title_en": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "time": "8小时前",
+      "published": "2026-12-28T15:13:10+00:00",
+      "summary": "The Verge AI 报道，美国总统特朗普表示不会签署限制中国获取先进AI芯片的出口管制法案，但会允许其自动成为法律。特朗普在社交平台发文称，这项新立法“方向错误”，会对美国关系造成“严重损害”。根据美国立法程序，总统不签署也不否决时，法案可在期限后自动生效。这意味着更严格的AI芯片出口管制仍将落地，但白宫在政治上与其保持距离。文章认为，这反映出美国内部在AI出口管制上的分歧：一方面要限制先进算力外流，另一方面又担心损害产业和外交关系，政策执行细节仍待观察。",
+      "snark": "不签字但让法案生效，像极了不想背锅却照常打卡。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 7,
+      "cat": "tool",
+      "title": "我准备把收件箱彻底交给AI了",
+      "title_en": "I’m ready to hand my inbox over to AI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "time": "11小时前",
+      "published": "2026-12-28T13:00:00+00:00",
+      "summary": "The Verge AI 的一篇评论文章表达了作者对收件箱的彻底疲惫：删掉的邮件第二天又回来，退订的列表总能神奇地重新订阅，管理邮箱成了不值得投入的苦差事。作者表示，自己再也不想直接面对收件箱，并认为把邮箱交给AI代理处理的时机已经接近。文章提到Gmail的AI功能、Meta的Muse聊天、ChatGPT以及Dots代理等产品方向，核心是让AI自动分类、摘要、回复和清理邮件。作者的态度是务实的：与其继续和收件箱搏斗，不如让代理接管，但这也引出隐私、误删和失控的担忧。",
+      "snark": "把收件箱交给AI，下一步就是把密码也交给它，祝你好运。"
+    },
+    {
+      "id": 8,
+      "cat": "policy",
+      "title": "这一年，AI动摇了我们对文字世界的信任",
+      "title_en": "The year AI broke our faith in the written world",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "time": "11小时前",
+      "published": "2026-12-28T12:30:00+00:00",
+      "summary": "The Verge AI 回顾2026年，指出AI写作已经无处不在：同人网站、大报评论版、小众文学期刊和知名杂志都能看到AI痕迹。出版商开始下架被可信指控使用AI的作者书籍，文学奖也可能颁给了疑似AI生成的故事。文章的核心担忧不是AI会不会写作，而是当文字来源难以辨别时，读者对作者、媒体和奖项的信任会被系统性侵蚀。检测工具如Pangram被提及，但误判和规避问题依然存在。文章认为，出版业需要更透明的披露规则和更严格的编辑审核，否则“这是谁写的”将变成越来越难回答的问题。",
+      "snark": "以后读书先问一句：这是人写的吗？作者答：我是人机协作。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 9,
+      "cat": "strategy",
+      "title": "AI竞赛，到底要赛到哪里去？",
+      "title_en": "The AI race to where?",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "time": "12小时前",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": "The Verge AI 的评论文章质疑所谓“AI竞赛”的叙事：我们似乎总觉得自己不够快，于是“竞赛”成了万能借口，用来解释巨额算力支出、泛滥的低质内容以及放松安全标准。文章追问，AI竞赛的目标究竟是什么，是能力突破、商业垄断，还是地缘政治优势？如果目标不清，竞赛就会变成惯性冲刺，谁都不敢先停。作者认为，OpenAI、Anthropic等公司的扩张加剧了这种焦虑，但行业需要更诚实地讨论代价与方向，而不是用“不能落后”掩盖所有问题。",
+      "snark": "AI竞赛没有终点线，只有下一轮融资的起跑线。"
+    }
+  ],
+  "stats": {
+    "total": 9,
+    "model_count": 1,
+    "strategy_count": 3,
+    "tool_count": 3,
+    "policy_count": 2
+  }
+}

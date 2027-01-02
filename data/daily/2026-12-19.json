@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T08:11:29.924207+08:00",
+  "highlight": "Anthropic一边呼吁给AI研发踩刹车，一边让华尔街押注加速，安全与商业的赛跑进入白热化。",
+  "fun": {
+    "lucky": "Claude",
+    "advice": "宜：向科学家发放研究资助，广结善缘\n忌：一边喊减速一边收加速的钱",
+    "joke": "程序员问AI：“为什么你总说‘这取决于’？”AI答：“因为我的训练数据里全是产品经理。”"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "strategy",
+      "title": "a16z明星投资人马丁·卡萨多：我们不该恐惧AI安全末日",
+      "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "time": "28分钟前",
+      "published": "2026-12-18T23:43:27+00:00",
+      "summary": "安德森·霍洛维茨基金（a16z）的明星AI投资人马丁·卡萨多表示，尽管他对AI有诸多担忧，但网络安全并不在他害怕的清单上。他认为，外界对AI引发安全灾难的恐慌被过度放大，真正值得关注的是AI系统在现实部署中的可控性与治理问题。卡萨多长期关注企业级AI与安全基础设施投资，此番表态与当前监管层和部分安全研究者的谨慎立场形成鲜明对比，也反映出硅谷投资圈对AI安全叙事的分歧正在加大。",
+      "snark": "投资人说不怕，通常是因为仓位还没建完。"
+    },
+    {
+      "id": 2,
+      "cat": "tool",
+      "title": "ChatGPT的Skydive语音控制登陆Windows",
+      "title_en": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "time": "1小时前",
+      "published": "2026-12-18T23:04:08+00:00",
+      "summary": "OpenAI宣布，ChatGPT的Skydive语音控制模式在登陆macOS后，现已支持Windows版ChatGPT桌面应用。该功能允许用户通过语音指令操作电脑界面，实现免手动交互。OpenAI同时表示，将临时向更便宜的ChatGPT订阅档位开放Skydive权限，以扩大测试范围。此举被视为OpenAI在桌面端智能助手竞争中的关键落子，语音交互正从聊天框走向系统级操作，与微软、谷歌的桌面AI助手形成正面竞争。",
+      "snark": "语音控制上线Windows，终于可以对着电脑喊“别弹窗了”。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 3,
+      "cat": "policy",
+      "title": "美国联邦贸易委员会与司法部：反向收购式人才收购须经反垄断审查",
+      "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "time": "1小时前",
+      "published": "2026-12-18T22:37:33+00:00",
+      "summary": "美国联邦贸易委员会（FTC）与司法部（DOJ）发布政策声明，明确“反向收购式人才收购”交易需接受反垄断审查。这类交易指一家公司同时收购另一家公司的核心人才与技术，近年来在AI热潮中被科技巨头频繁用于吞并初创企业。监管机构担心此类交易绕开传统并购审查，削弱市场竞争。声明意味着未来大厂以“招人+授权技术”方式吸纳AI初创公司的路径将面临更严格的法律审视。",
+      "snark": "以前买公司，现在买人，监管终于发现漏洞了。"
+    },
+    {
+      "id": 4,
+      "cat": "policy",
+      "title": "电子前哨基金会呼吁谷歌允许关闭搜索中的AI功能，并推出移除AI扩展",
+      "title_en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "time": "1小时前",
+      "published": "2026-12-18T22:19:44+00:00",
+      "summary": "数字权利组织电子前哨基金会（EFF）呼吁谷歌允许所有用户关闭搜索中的AI生成内容，并推出一款免费浏览器扩展，可从谷歌和必应搜索结果中移除AI生成的摘要。EFF认为，AI摘要改变了用户获取信息的方式，削弱了内容创作者的流量与署名权，且用户缺乏选择权。该扩展的发布将隐私与内容生态争议推向台前，也反映出用户对搜索体验被AI重塑的抵触情绪正在上升。",
+      "snark": "搜索框里塞AI摘要，用户只想找链接，不想听总结。"
+    },
+    {
+      "id": 5,
+      "cat": "strategy",
+      "title": "Anthropic想给AI研发踩刹车，华尔街却在押注加速",
+      "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "time": "3小时前",
+      "published": "2026-12-18T20:48:26+00:00",
+      "summary": "华尔街预测Anthropic未来营收可达万亿美元级别，但该公司本身、安全研究者与部分立法者却在推动限制更强大AI模型的研发速度。这种矛盾凸显了AI行业的核心张力：商业资本要求加速扩张与变现，安全阵营则主张放慢节奏以建立防护与评估体系。Anthropic近期在安全承诺与融资扩张之间反复权衡，其立场能否在资本压力下维持，将成为观察AI治理走向的重要风向标。",
+      "snark": "嘴上说慢点，估值表上写着“再快点”。"
+    },
+    {
+      "id": 6,
+      "cat": "model",
+      "title": "谷歌2026年度回顾：面向智能体时代的研究突破",
+      "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "time": "8小时前",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "谷歌发布2026年度AI研究回顾，主题聚焦“智能体时代”的技术突破。回顾内容涵盖厨房场景中的机器人、蜂鸟图像识别，以及Gemini Neon与Gemma 4等模型进展。谷歌强调其在多模态理解、具身智能与开放模型生态上的布局，试图将研究能力转化为面向智能体应用的基础设施。这份年度总结既是技术成绩单，也是谷歌在智能体赛道与OpenAI、Anthropic争夺话语权的战略宣示。",
+      "snark": "年度回顾写得像招生简章，机器人做饭都算突破了。"
+    },
+    {
+      "id": 7,
+      "cat": "tool",
+      "title": "OpenAI为ChatGPT加入实时视频聊天",
+      "title_en": "OpenAI adds live video chat to ChatGPT",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "time": "8小时前",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "OpenAI为ChatGPT新增实时视频聊天功能，用户可通过手机摄像头向ChatGPT展示周围环境，并基于所见内容获得回答。该功能把多模态交互从上传图片推进到连续视频流，适用于现场问答、物体识别与操作指导等场景。实时视频对延迟、隐私与算力提出更高要求，也意味着ChatGPT正从文本助手转向随身视觉助手，与谷歌Gemini的实时视觉能力正面交锋。",
+      "snark": "以后问AI“这是什么”，它先看你家装修。"
+    },
+    {
+      "id": 8,
+      "cat": "model",
+      "title": "谷歌DeepMind发布生物医学嵌入模型EmbeddingGemma",
+      "title_en": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "time": "9小时前",
+      "published": "2026-12-18T14:43:28+00:00",
+      "summary": "谷歌DeepMind发布面向生物医学的开放嵌入模型EmbeddingGemma，参数规模7.4亿、激活参数4.4亿，可将医学影像、临床文本与单细胞数据映射到同一向量空间。该模型在27项任务中的26项上优于MedSigLIP，展现出跨模态医学数据的统一表征能力。开放权重设计便于科研机构在本地部署与微调，有望推动医学检索、诊断辅助与多组学分析等应用落地。",
+      "snark": "医学数据终于能放进同一个向量空间，医生却还在不同系统里找报告。"
+    },
+    {
+      "id": 9,
+      "cat": "strategy",
+      "title": "Anthropic请科学家验证Claude的数千项生物学“发现”",
+      "title_en": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "time": "11小时前",
+      "published": "2026-12-18T13:00:03+00:00",
+      "summary": "Anthropic表示，其Claude智能体已在生物学领域生成“数万项”潜在发现，现需人类科学家在真实世界中验证这些“猜想”，并为此提供最高1亿美元的资助。该计划试图把AI生成假设与实验验证环节衔接起来，探索AI辅助科研的可信路径。但这也引发疑问：AI提出的猜想数量庞大，验证成本与筛选标准如何界定，将成为衡量该模式价值的关键。",
+      "snark": "AI一天提一万个猜想，科学家一辈子验不完。"
+    },
+    {
+      "id": 10,
+      "cat": "tool",
+      "title": "离开Kilo Code？开发者正在转向的5款AI编程智能体",
+      "title_en": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+      "time": "12小时前",
+      "published": "2026-12-18T11:58:44+00:00",
+      "summary": "Kilo Code的v7重写版本导致部分用户回退到v5，MarkTechPost梳理了5款仍在维护的替代AI编程智能体，并核对了各自的许可证、价格与取舍。文章聚焦开发者对工具稳定性、开源许可与成本的现实关切，反映出AI编程助手赛道竞争激烈，版本迭代稍有不慎就会流失用户。对团队而言，选择工具不仅要看能力，更要看维护活跃度与迁移成本。",
+      "snark": "v7重写把用户重写回v5，这波是反向升级。"
+    },
+    {
+      "id": 11,
+      "cat": "policy",
+      "title": "保持人在回路：衡量人类对智能体介导AI研究的监督",
+      "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "time": "12小时前",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI发布研究，衡量人类对智能体介导AI研究的监督程度，追踪Codex在设计实验时做出的决策，以及研究者能识别这些决策的频率。该研究关注当AI智能体承担越来越多科研环节时，人类是否仍能有效把关。结果显示，人类监督存在盲区，研究者未必能准确识别智能体的关键决策。这为AI科研的透明度、责任归属与审计机制提供了实证依据。",
+      "snark": "人在回路，但人经常不在状态。"
+    },
+    {
+      "id": 12,
+      "cat": "strategy",
+      "title": "数据中心热潮背后惊人的甲烷账",
+      "title_en": "The shocking methane math of the data center boom",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "time": "14小时前",
+      "published": "2026-12-18T10:00:00+00:00",
+      "summary": "在争夺AI算力的竞赛中，一些大型科技公司依赖一种燃气发动机为数据中心供电，而这种设备可能大幅增加甲烷排放。甲烷是强效温室气体，其短期增温效应远高于二氧化碳。报道指出，计划或曾为Anthropic、谷歌等提供算力资源的大型数据中心开发商，正把环境成本转嫁给气候。AI算力扩张与减排目标之间的冲突，正成为行业无法回避的可持续性议题。",
+      "snark": "算力要上天，甲烷也顺便上了。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 2,
+    "strategy_count": 4,
+    "tool_count": 3,
+    "policy_count": 3
+  }
+}

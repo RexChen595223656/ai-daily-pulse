@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T08:08:46.832281+08:00",
+  "highlight": "谷歌发布前沿网络安全模型 Titanium，同时因 FTC 10 亿美元和解首次允许学校关闭搜索中的 AI 功能。",
+  "fun": {
+    "lucky": "Gemini Live Duplex 1",
+    "advice": "宜：多轮对话、跨设备续聊\n忌：在语音里说“帮我订个惊喜”",
+    "joke": "为什么 AI 不爱写递归？因为它怕栈溢出，更怕自己调用自己。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "model",
+      "title": "谷歌推出 Titanium，首款专用前沿网络安全模型",
+      "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "time": "2小时前",
+      "published": "2026-12-16T22:01:11+00:00",
+      "summary": "谷歌发布其首款专为网络安全打造的前沿模型 Titanium。据公司介绍，该模型具备强大的漏洞挖掘与安全分析能力，已被用于协助研究人员在关键系统中发现零日漏洞。Titanium 的定位不同于通用大模型，它针对攻击面识别、代码审计与威胁推理等安全任务进行了专门优化，能够在复杂系统中定位潜在风险点。谷歌强调，该模型在内部与外部安全研究中均发挥了作用，标志着前沿模型正从通用对话能力向垂直安全领域延伸。",
+      "snark": "安全模型自己找漏洞，程序员终于可以安心下班了。"
+    },
+    {
+      "id": 2,
+      "cat": "policy",
+      "title": "美国四州总检察长称无需新法即可约束前沿 AI",
+      "title_en": "State AGs say they don’t need new laws to rein in frontier AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "time": "3小时前",
+      "published": "2026-12-16T20:48:54+00:00",
+      "summary": "美国四个州的总检察长表示，他们不必等待立法者通过新的 AI 安全法案，就可以依据长期存在的过失责任、公共妨害等法律手段，对可能带来危险的前沿 AI 开发活动加以制止。这些官员认为，现有法律框架已经足以应对 AI 企业的不当行为，包括在模型开发与部署中忽视可预见风险的情形。此举反映出监管思路的转变：从等待专门立法转向主动运用既有法律工具，对前沿 AI 研发施加约束。",
+      "snark": "新法还没影，旧法已经磨刀霍霍了。"
+    },
+    {
+      "id": 3,
+      "cat": "strategy",
+      "title": "英伟达黄仁勋风波时间线更新",
+      "title_en": "The unfolding Jensen Huang scandal: a timeline",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "time": "3小时前",
+      "published": "2026-12-16T20:40:00+00:00",
+      "summary": "TechCrunch 更新了英伟达联合创始人兼首席执行官黄仁勋相关风波的时间线。事件始于黄仁勋的辞职，随后他又被恢复职务，期间涉及他与一名被指为中国间谍的人员之间的往来。时间线梳理了从事件曝光、公司内部反应到辞职与复职的各个关键节点，反映出这家 GPU 巨头在治理与声誉层面面临的冲击。该事件也引发外界对英伟达管理层稳定性及其在 AI 芯片供应链中角色的关注。",
+      "snark": "GPU 再快，也快不过八卦的传播速度。"
+    },
+    {
+      "id": 4,
+      "cat": "tool",
+      "title": "Muse 登陆美国 Meta AI 眼镜",
+      "title_en": "Muse arrives on Meta AI glasses in the US",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "time": "3小时前",
+      "published": "2026-12-16T20:38:07+00:00",
+      "summary": "Meta 开始在美国市场以测试版形式将 Muse 推送到其 AI 智能眼镜上。此次升级让佩戴者可以访问 Muse 连接的各类应用与服务，支持跨设备延续对话，并可使用自定义唤醒词来激活助手。用户只需说出 Muse 的名字即可唤醒眼镜，适用于设置购物提醒、询问眼前所见信息等场景。Meta 表示该功能可在兼容的眼镜型号上使用，标志着其可穿戴 AI 助手从概念演示走向实际落地。",
+      "snark": "以后戴眼镜的人自言自语，可能是在跟 AI 聊天。"
+    },
+    {
+      "id": 5,
+      "cat": "model",
+      "title": "评估 AI 智能体在开放式计算机架构设计中的表现",
+      "title_en": "Evaluating AI agents on open-ended computer architecture design",
+      "source": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "time": "3小时前",
+      "published": "2026-12-16T20:19:19+00:00",
+      "summary": "一篇论文探讨如何评估 AI 智能体在开放式计算机架构设计任务中的能力。与有标准答案的编程题不同，计算机架构设计属于开放性问题，方案优劣往往需要综合性能、功耗、面积等多维度权衡，难以用单一指标衡量。研究提出了一套面向此类任务的评测方法，考察智能体在需求理解、方案生成与设计权衡上的表现。该工作试图填补当前智能体评测多集中于封闭任务、缺乏对开放式工程设计的系统评估这一空白。",
+      "snark": "让 AI 设计芯片，先问问它会不会算功耗。"
+    },
+    {
+      "id": 6,
+      "cat": "model",
+      "title": "Gemini Live 1 与 Gemini Live Duplex 1 发布",
+      "title_en": "Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "time": "4小时前",
+      "published": "2026-12-16T20:07:25+00:00",
+      "summary": "谷歌发布 Gemini Live 1 与 Gemini Live Duplex 1 两款面向实时语音交互的模型。Gemini Live 1 主打自然流畅的实时对话体验，Gemini Live Duplex 1 则针对双向、低延迟的语音交互场景进行优化，强调更接近真人对话的轮次切换与打断处理能力。两款模型延续了 Gemini 系列在多模态与实时响应上的路线，目标是让语音助手在自然对话中减少机械感，提升连续交流的流畅度与响应速度。",
+      "snark": "语音助手终于学会不抢话，人类反而不会聊天了。"
+    },
+    {
+      "id": 7,
+      "cat": "model",
+      "title": "DeepMind 详解 Gemini Live 自然对话能力",
+      "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "DeepMind Blog",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "time": "4小时前",
+      "published": "2026-12-16T20:03:38+00:00",
+      "summary": "DeepMind 官方博客介绍了 Gemini Live 1 与 Gemini Live Duplex 1 在自然对话方面的技术进展。文章围绕实时语音交互的难点展开，包括低延迟响应、对话轮次切换、打断处理以及跨设备对话延续等能力。DeepMind 表示，新模型旨在让语音助手在连续交流中更接近真人对话的节奏与自然度，减少等待与机械感。该发布延续了谷歌在实时多模态交互上的布局，也体现出语音助手正从指令式交互向持续对话演进。",
+      "snark": "官方博客写得越自然，越显得我说话像机器人。"
+    },
+    {
+      "id": 8,
+      "cat": "strategy",
+      "title": "智能体安全公司 Cyera 融资 10 亿美元",
+      "title_en": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "time": "4小时前",
+      "published": "2026-12-16T19:13:34+00:00",
+      "summary": "专注智能体安全的网络安全初创公司 Cyera 完成 10 亿美元融资，估值达到 200 亿美元。该公司销售一套软件平台，帮助企业监控和审批 AI 智能体的行为，确保智能体在访问数据、调用工具和执行任务时处于可控范围。随着企业越来越多地部署自主智能体，智能体行为审计与权限管理成为新的安全需求。本轮融资规模与估值反映出资本市场对 AI 智能体安全赛道的强烈兴趣。",
+      "snark": "管 AI 的公司比 AI 还值钱，这生意做得妙。"
+    },
+    {
+      "id": 9,
+      "cat": "tool",
+      "title": "Meta AI 智能眼镜现已支持 Muse 对话",
+      "title_en": "You can talk to Muse on Meta’s AI smart glasses now",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "time": "5小时前",
+      "published": "2026-12-16T18:30:00+00:00",
+      "summary": "Meta 开始在美国以测试版形式向其 AI 智能眼镜推送 Muse，用户可以通过说出 Muse 的名字来唤醒眼镜。Meta 表示，该功能可在兼容的眼镜型号上使用，支持诸如为购物时看到的东西设置促销提醒、询问眼前信息等场景。Muse 的接入让智能眼镜从简单的语音助手升级为可连接应用与服务的可穿戴 AI 入口，并支持跨设备延续对话。这标志着 Meta 正加速将 AI 助手融入日常佩戴设备。",
+      "snark": "眼镜比人先记住促销信息，购物欲有了新帮手。"
+    },
+    {
+      "id": 10,
+      "cat": "policy",
+      "title": "谷歌放弃强制学校使用带 AI 摘要的搜索",
+      "title_en": "Google scraps plan to force schools to allow AI summaries to use search",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "time": "5小时前",
+      "published": "2026-12-16T18:20:59+00:00",
+      "summary": "谷歌在与美国联邦贸易委员会达成和解后，撤回了此前要求学校使用带有 AI 概览等功能的搜索产品的政策。谷歌教育业务副总裁兼总经理克里斯·菲利普斯在博客中表示，谷歌将很快允许学校管理员关闭搜索中的 AI 功能。此前谷歌曾主张 AI 与搜索深度集成，学校若禁用 AI 功能将无法正常使用搜索。此次政策反转意味着学校将获得对 AI 功能的自主控制权，也反映出监管压力对产品设计的直接影响。",
+      "snark": "谷歌终于承认，AI 和搜索其实可以分手。"
+    },
+    {
+      "id": 11,
+      "cat": "strategy",
+      "title": "Cognition 收购 Zellic，两个月内第二笔网络安全并购",
+      "title_en": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "time": "6小时前",
+      "published": "2026-12-16T18:00:00+00:00",
+      "summary": "AI 编程智能体 Devin 的开发商 Cognition 收购了网络安全初创公司 Zellic，这是该公司在两个月内的第二笔网络安全领域并购。Cognition 正围绕其 AI 编程智能体构建安全能力，通过并购补齐代码审计、漏洞检测等环节。随着智能体自主编写和修改代码的比例上升，代码安全与智能体行为安全成为关键问题。连续收购显示 Cognition 希望在编程智能体之外，把安全能力纳入其产品体系。",
+      "snark": "写代码的 AI 顺手把安全公司也买了，闭环了。"
+    },
+    {
+      "id": 12,
+      "cat": "policy",
+      "title": "谷歌在 10 亿美元 FTC 和解后允许学校关闭搜索 AI",
+      "title_en": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "time": "6小时前",
+      "published": "2026-12-16T17:39:53+00:00",
+      "summary": "在与美国联邦贸易委员会达成 10 亿美元和解后，谷歌将允许学校关闭搜索中的 AI 功能。谷歌此前曾声称 AI 与搜索集成过深，学校若禁用 AI 功能将无法访问搜索。此次和解要求谷歌改变这一做法，让学校管理员能够自主决定是否启用 AI 概览等功能。该事件凸显监管机构对面向教育场景的 AI 产品提出更高要求，也说明产品集成策略在合规压力下需要作出调整。",
+      "snark": "十亿美元买来的教训：别替学校做决定。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 4,
+    "strategy_count": 3,
+    "tool_count": 2,
+    "policy_count": 3
+  }
+}

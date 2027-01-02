@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T14:30:34.531609+08:00",
+  "highlight": "OpenAI 推出 Skydive 让 ChatGPT 直接操控电脑，DeepSeek 同日补上桌面操作与并行工具调用，电脑操作成为新一轮竞赛焦点。",
+  "fun": {
+    "lucky": "DeepSeek-V4.1-Flash-1214",
+    "advice": "宜：开源许可证下大胆商用，顺手把 API 价格再压一压\n忌：在终端基准测试上吹得太响，毕竟涨了 22 分不代表能替老板写周报",
+    "joke": "程序员问 AI：你为什么不睡觉？AI 答：我 sleep 了，只是没 await。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "strategy",
+      "title": "Perplexity 以 350 亿美元估值完成融资，英伟达参投",
+      "title_en": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "time": "9小时前",
+      "published": "2026-12-14T20:41:52+00:00",
+      "summary": "AI 搜索公司 Perplexity 在新一轮融资中估值达到 350 亿美元，芯片巨头英伟达参与投资。Perplexity 从消费级 AI 搜索向企业级 AI 的转型被证明行之有效，企业客户带来的订阅与 API 收入成为本轮估值抬升的核心支撑。英伟达的入局不仅提供资金，也意味着算力供应与推理部署上的深度绑定。此前 Perplexity 已与多家云厂商和模型供应商建立合作，试图在搜索、研究与工作流自动化之间找到差异化定位。350 亿美元的估值让其跻身全球估值最高的 AI 应用公司之列，也把压力转移到商业化落地速度上。",
+      "snark": "搜索公司估值三百五十亿，英伟达投的不是钱，是显卡的期货。"
+    },
+    {
+      "id": 2,
+      "cat": "tool",
+      "title": "OpenAI 与北美防空司令部合作，为“追踪圣诞老人”增添节日魔法",
+      "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "time": "10小时前",
+      "published": "2026-12-14T20:00:00+00:00",
+      "summary": "OpenAI 与北美防空司令部延续年度“追踪圣诞老人”活动，在节日工作坊中推出三项互动体验：给精灵换装、设计属于自己的玩具，以及对经典节日故事进行个性化改编。这些功能依托 OpenAI 的生成式模型，用户通过文本或语音输入即可获得图像与故事内容。北美防空司令部自 1955 年起每年圣诞夜追踪圣诞老人行踪，如今借助 AI 把单纯的雷达追踪扩展为可交互的创作场景。活动既是节日营销，也是一次面向大众的模型能力展示，覆盖家庭用户与儿童群体，降低了 AI 工具的尝试门槛。",
+      "snark": "军方雷达追踪圣诞老人，OpenAI 负责给驯鹿加滤镜，分工明确。"
+    },
+    {
+      "id": 3,
+      "cat": "tool",
+      "title": "OpenAI 的 Skydive 提供高速语音控制的电脑操作能力",
+      "title_en": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "time": "10小时前",
+      "published": "2026-12-14T19:38:11+00:00",
+      "summary": "OpenAI 推出名为 Skydive 的新功能，允许用户通过语音直接指挥模型操控电脑。用户说出指令后，模型可实时查看屏幕内容并执行点击、输入等操作，过程中用户还能随时介入引导。Skydive 主打“高速”体验，官方称其完成任务的速度远快于人工操作。该功能运行在 OpenAI 新一代 GPT-6.1 Terra 模型之上，具备视觉理解与动作规划能力，可跨应用完成多步骤任务。与传统的语音助手不同，Skydive 强调对桌面环境的连续感知与操作闭环，把语音交互从问答推进到实际执行层面。",
+      "snark": "语音指挥电脑干活，唯一的问题是它比你快，你还得给它打下手。"
+    },
+    {
+      "id": 4,
+      "cat": "tool",
+      "title": "苹果称 Siri 回顾与实时回放不会随最新软件更新推出",
+      "title_en": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "time": "10小时前",
+      "published": "2026-12-14T19:32:28+00:00",
+      "summary": "苹果确认 Siri 回顾与实时回放两项功能将不会随最新一轮软件更新上线。这两项功能原本计划让 Apple Watch Series 12 与 Ultra 4 变成持续监听设备，通过记录音频内容生成摘要与回放。苹果表示正在继续打磨音频智能相关能力，同时会在各应用与设备上分批推送新的 Siri 人工智能工具。推迟发布意味着苹果在隐私敏感场景下对常驻监听功能保持谨慎，也可能与语音数据处理合规审查有关。对用户而言，Siri 的智能化升级仍在推进，但涉及持续录音的卖点要再等一等。",
+      "snark": "常驻监听的手表先缓缓，苹果终于想起隐私这回事了。"
+    },
+    {
+      "id": 5,
+      "cat": "tool",
+      "title": "OpenAI 称 ChatGPT 用 Skydive 操作电脑比人更快",
+      "title_en": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "time": "11小时前",
+      "published": "2026-12-14T19:00:00+00:00",
+      "summary": "OpenAI 对 ChatGPT 的 macOS 桌面应用进行大幅升级，推出名为 Skydive 的界面，官方宣称其操控电脑完成任务的速度“只需人类所需时间的一小部分”。Skydive 基于 OpenAI 新的 GPT-6.1 Terra 模型运行，能够识别屏幕元素并执行点击、输入等动作，支持用户以文字或语音下达指令并在执行过程中随时接管引导。该功能把 ChatGPT 从对话窗口扩展为可操作系统的智能体，覆盖跨应用的多步骤工作流。OpenAI 将其定位为桌面生产力的加速器，但也引发关于权限边界与误操作风险的讨论。",
+      "snark": "比人快是好事，就怕它手快把没保存的文档给关了。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 6,
+      "cat": "tool",
+      "title": "苹果 iOS 27.3 更新扩展 Siri 人工智能能力",
+      "title_en": "Apple’s iOS 27.3 update expands Siri AI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "time": "11小时前",
+      "published": "2026-12-14T18:32:19+00:00",
+      "summary": "苹果发布 iOS 27.3 系统更新，为 Siri 人工智能带来更多能力扩展，同时更新了 Safari、健康与 Apple TV 等应用。这是继 9 月 iOS 27 推出 Siri 人工智能大改版之后的又一次重要软件迭代，彭博社此前报道苹果正加速补齐语音助手在上下文理解与跨应用调用上的短板。新版本强化了 Siri 对设备内数据的访问与任务编排能力，但部分音频智能功能仍处于打磨阶段。苹果采取分批推送策略，先覆盖基础应用场景，再逐步引入更复杂的智能体式交互，整体节奏仍被外界认为偏保守。",
+      "snark": "Siri 终于学会新技能，只是每次更新都像挤牙膏。"
+    },
+    {
+      "id": 7,
+      "cat": "model",
+      "title": "DeepSeek-V4.1-Flash-1214 新增电脑操作与并行工具调用",
+      "title_en": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+      "time": "12小时前",
+      "published": "2026-12-14T18:23:33+00:00",
+      "summary": "DeepSeek 发布 V4.1-Flash-1214，这是对 V4.1-Flash 的 MIT 许可证更新版本，新增桌面电脑操作与并行工具调用能力。在 Terminal-Bench 4.1 基准测试中，该模型得分从 39.2 提升至 61.1，涨幅超过 20 分，而 API 价格保持不变。并行工具调用意味着模型可同时发起多个外部工具请求，减少串行等待；桌面操作能力则使其能直接操控图形界面完成多步骤任务。MIT 许可证允许商业使用与二次分发，配合不变的定价策略，DeepSeek 显然想在开源智能体赛道用性价比抢份额。",
+      "snark": "分数涨了二十二，价格一分没涨，这波是拿开源当价格战打。"
+    },
+    {
+      "id": 8,
+      "cat": "tool",
+      "title": "苹果推迟 Siri 回顾与实时回放功能",
+      "title_en": "Apple is delaying Siri Recap and Live Rewind",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "time": "12小时前",
+      "published": "2026-12-14T18:16:12+00:00",
+      "summary": "苹果宣布推迟 Siri 回顾与实时回放两项功能的公开发布。这两项功能原本可让 Apple Watch Series 12 与 Ultra 4 变成常驻监听设备，持续记录音频并生成可回放的摘要。苹果表示推迟是为了继续打磨功能并处理用户与相关方的反馈。该决定与隐私合规压力密切相关，常驻麦克风录音涉及数据存储、同意机制与第三方访问等敏感问题。苹果在语音助手智能化上本就落后于竞争对手，此次延期进一步拉长了功能落地周期，也让可穿戴设备的 AI 卖点打了折扣。",
+      "snark": "手表一直听着你说话，苹果想了想，还是先别听了。"
+    },
+    {
+      "id": 9,
+      "cat": "tool",
+      "title": "认识 Skydive：让 ChatGPT 实时查看并操作你的 Mac",
+      "title_en": "Meet Skydive",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/meet-skydive",
+      "time": "12小时前",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "OpenAI 官方介绍 Skydive 功能：它让 ChatGPT 实时查看并操作 Mac 电脑。用户可以输入文字或语音指令，并在模型执行过程中随时引导。Skydive 依托视觉理解与动作规划能力，能够识别屏幕上的界面元素并完成点击、输入等操作，把对话式助手变成可实际动手的桌面智能体。官方强调其响应速度与连续执行能力，适合跨应用的多步骤任务。该功能也带来权限与安全层面的考量，用户需授权屏幕访问与操作控制，误操作与数据泄露风险成为讨论焦点。",
+      "snark": "把 Mac 交给 ChatGPT 操作，记得先备份，再祈祷。"
+    },
+    {
+      "id": 10,
+      "cat": "policy",
+      "title": "保险是答案吗？探讨前沿 AI 智能体失控风险的定价机制",
+      "title_en": "Is insurance the answer?",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "time": "12小时前",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "OpenAI 发布文章，由 Dean Ball 探讨保险机制能否用于管理前沿 AI 智能体的失控风险。文章设想由保险公司借助独立评估机构，对研究实验室内部部署的前沿智能体进行风险评估，并据此为“失去控制”这一极端情形定价。这一思路把 AI 安全从单纯的工程与监管问题转向风险转移与金融工具，通过保费激励实验室主动披露与加固防护。文章也指出难点在于损失难以量化、评估标准尚未统一，以及保险市场对新型系统性风险的承保意愿有限。",
+      "snark": "给 AI 失控上保险，理赔员大概得先学会跟智能体谈判。"
+    },
+    {
+      "id": 11,
+      "cat": "strategy",
+      "title": "苹果首席执行官约翰·特努斯称自己每天多次使用人工智能，且不只限于 Siri",
+      "title_en": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "time": "12小时前",
+      "published": "2026-12-14T17:37:01+00:00",
+      "summary": "苹果首席执行官约翰·特努斯在播客访谈中表示，他每天多次使用人工智能工具，且不限于 Siri。他回应外界对苹果在 AI 上“被动”的批评，称公司并非不作为，只是不愿“为技术而技术”地发布产品。特努斯今年接替蒂姆·库克出任首席执行官，苹果 AI 功能推进缓慢曾是其上任时面临的主要难题之一，公司在生成式 AI 竞赛中持续落后于竞争对手。此番表态试图传递苹果重视实用落地的立场，但在外界看来，节奏偏慢仍是其 AI 战略的核心争议。",
+      "snark": "CEO 每天用 AI 好几次，可惜发布会上的 Siri 还是那个 Siri。"
+    },
+    {
+      "id": 12,
+      "cat": "strategy",
+      "title": "Kara 融资 820 万美元，用实验室培育钻石为 AI 芯片散热",
+      "title_en": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "time": "13小时前",
+      "published": "2026-12-14T17:00:00+00:00",
+      "summary": "初创公司 Kara 完成 820 万美元融资，主打用实验室培育钻石为 AI 芯片散热。芯片散热已成为 AI 行业最顽固也最昂贵的瓶颈之一，随着 GPU 功率密度不断攀升，传统风冷与液冷方案在热流密度与成本上面临压力。钻石具有极高的热导率，Kara 试图将培育钻石制成散热层或热扩散材料，嵌入芯片封装附近以快速导出热量。该方案的关键在于材料成本、良率以及与现有封装工艺的兼容性。融资将用于扩大产能并推进与芯片厂商的验证合作。",
+      "snark": "用钻石给芯片降温，听着奢侈，但比起烧坏的 GPU 还算便宜。"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "model_count": 1,
+    "strategy_count": 3,
+    "tool_count": 7,
+    "policy_count": 1
+  }
+}
