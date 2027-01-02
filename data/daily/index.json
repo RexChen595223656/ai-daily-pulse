@@ -1,4 +1,28 @@
 {
+  "2027-01-02": {
+    "date": "2027-01-02",
+    "highlight": "Plaud 录音笔遭黑客入侵、Anthropic 误传聊天与位置数据，AI 隐私安全成今日最大隐患。",
+    "count": 7,
+    "stats": {
+      "total": 7,
+      "model_count": 1,
+      "strategy_count": 1,
+      "tool_count": 1,
+      "policy_count": 4
+    }
+  },
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "highlight": "阿里通义千问发布语音模型全家桶，迷你麦克斯-H3被卡内基梅隆大学研究提升至64.9%，AI模型开始主动检查许可证。",
+    "count": 8,
+    "stats": {
+      "total": 8,
+      "model_count": 2,
+      "strategy_count": 3,
+      "tool_count": 2,
+      "policy_count": 1
+    }
+  },
   "2026-12-31": {
     "date": "2026-12-31",
     "highlight": "谷歌开源代码图谱工具 SpannerCG 并遭 FBI 调查 Gemini 代码泄露，英伟达投资的新云厂商面临 2027 年动荡，阿里千问发布支持百轮编辑的图像模型。",
@@ -693,30 +717,6 @@
       "strategy_count": 6,
       "tool_count": 2,
       "policy_count": 3
-    }
-  },
-  "2026-11-02": {
-    "date": "2026-11-02",
-    "highlight": "OpenAI欲将数据中心改名为“AI算力园区”以缓解公众反感，DeepSeek开源编码智能体将任务完成时间缩短近半。",
-    "count": 7,
-    "stats": {
-      "total": 7,
-      "model_count": 1,
-      "strategy_count": 2,
-      "tool_count": 2,
-      "policy_count": 2
-    }
-  },
-  "2026-11-01": {
-    "date": "2026-11-01",
-    "highlight": "苹果CEO称不为AI而AI，OpenAI下调融资目标，AI行业从狂热转向务实。",
-    "count": 10,
-    "stats": {
-      "total": 10,
-      "model_count": 0,
-      "strategy_count": 4,
-      "tool_count": 4,
-      "policy_count": 2
     }
   }
 }

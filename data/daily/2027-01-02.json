@@ -1,0 +1,107 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T08:02:41.516537+08:00",
+  "highlight": "Plaud 录音笔遭黑客入侵、Anthropic 误传聊天与位置数据，AI 隐私安全成今日最大隐患。",
+  "fun": {
+    "lucky": "Claude",
+    "advice": "宜：检查隐私设置\n忌：把聊天标题当秘密",
+    "joke": "AI 去面试，HR 问：你最大的缺点？AI 答：我总把答案写在注释里。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "policy",
+      "title": "Plaud 承认黑客可能已访问用户私人录音与对话",
+      "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "time": "2小时前",
+      "published": "2027-01-01T21:08:31+00:00",
+      "summary": "AI 录音笔品牌 Plaud 宣布发生数据泄露事件，一名黑客可能已访问用户的完整录音、转写文本以及 AI 生成的摘要内容。Plaud 是最受欢迎的 AI 录音设备品牌之一，用户常将其用于会议记录、采访和个人备忘，因此泄露内容可能涉及敏感的商业信息与私人对话。公司已就此事发布公告，但尚未披露受影响用户规模与具体攻击路径。此次事件再次凸显可穿戴 AI 设备在云端存储与数据传输环节的安全风险，也提醒用户对录音数据的加密与访问权限保持警惕。",
+      "snark": "录音笔替你记住一切，黑客替你记住更多。"
+    },
+    {
+      "id": 2,
+      "cat": "strategy",
+      "title": "谷歌上调 Pixel 11 系列售价，最高涨 350 美元",
+      "title_en": "Google raises Pixel 11 prices by up to $350",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "time": "5小时前",
+      "published": "2027-01-01T18:03:32+00:00",
+      "summary": "谷歌对 Pixel 11 全系产品进行价格上调，其中 512GB 版本从 1019 美元涨至 1099 美元，涨幅最明显的是 Pixel 11 Pro 系列，256GB 基础版 Pixel 11 Pro 从 1099 美元起跳。此次涨价被媒体在正式发布前发现，涉及存储容量不同的多个型号。业内普遍认为，涨价与内存和存储芯片成本上升、以及端侧 AI 功能对硬件规格要求提高有关。对消费者而言，这意味着谷歌旗舰手机的性价比优势进一步收窄，也可能影响其在高端市场与苹果、三星的竞争格局。",
+      "snark": "AI 功能没多几个，账单倒是先涨了。"
+    },
+    {
+      "id": 3,
+      "cat": "tool",
+      "title": "不想戒掉社交媒体？教你夺回信息流控制权",
+      "title_en": "How to regain control of your feed if you’re sticking with social media",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "time": "6小时前",
+      "published": "2027-01-01T18:00:00+00:00",
+      "summary": "面对越来越难以摆脱的社交媒体，完全退出并不现实，但用户仍可通过一系列设置重新掌控自己的信息流。文章建议从关闭个性化推荐、调整关注列表、使用按时间排序的视图、清理算法推送的账号入手，并善用平台提供的静音、屏蔽与兴趣标签管理功能。核心思路是把被动接受算法投喂，转变为主动筛选信息源，让信息流重新服务于自己的真实兴趣而非平台留存目标。对于依赖社交媒体的创作者和普通用户，这套方法能在不完全断网的前提下降低信息焦虑。",
+      "snark": "算法喂你什么你吃什么，现在学会自己点菜了。"
+    },
+    {
+      "id": 4,
+      "cat": "policy",
+      "title": "Anthropic 承认“无意间”将聊天与位置数据发送给第三方",
+      "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "time": "7小时前",
+      "published": "2027-01-01T16:56:47+00:00",
+      "summary": "Anthropic 表示，公司在超过两年的时间里“无意间”将 Claude 的聊天标题和位置数据发送给了第三方欺诈预防平台 Sift。公司在周五的更新中承认，Sift 并不需要这些数据，他们也不应该发送。此事由媒体率先报道后引发关注，涉及用户对话的主题信息与地理位置等敏感内容。Anthropic 强调这是配置失误而非主动共享，但事件仍暴露出 AI 公司在与外部服务商对接时数据最小化原则执行不到位的问题，也让用户对聊天记录的隐私边界产生新的担忧。",
+      "snark": "说是无意，数据倒是很诚实地跑了两年。",
+      "multiSource": [
+        "The Verge",
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": 5,
+      "cat": "model",
+      "title": "Sabi 发布 Nimbus-1：非接触式脑电芯片，输入电容仅 0.5 皮法",
+      "title_en": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+      "time": "10小时前",
+      "published": "2027-01-01T13:30:39+00:00",
+      "summary": "Sabi 公布了名为 Nimbus-1 的非接触式脑电芯片，可在不涂抹导电凝胶的情况下透过头发读取脑信号。其输入电容低至 0.5 皮法，比德州仪器 ADS1299 低约 40 倍，这一指标意味着更高的信号灵敏度与更低的噪声干扰。不过公司尚未公开任何人体实测录音数据，实际性能仍有待验证。非接触式脑电方案若能落地，将大幅降低脑机接口设备的使用门槛，对可穿戴健康监测和消费级脑机交互具有潜在意义。",
+      "snark": "参数很漂亮，人体数据一个字没有，先画饼后验货。"
+    },
+    {
+      "id": 6,
+      "cat": "policy",
+      "title": "2027 年新科技法规盘点：AI 与社交媒体迎来新约束",
+      "title_en": "Meet the new tech laws of 2027",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "time": "11小时前",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "随着新一年到来，美国多州开始实施一批新的科技法规，重点针对在线心理健康风险、能源成本上升以及未披露的 AI 深度伪造内容。法规内容包括禁止面向儿童的算法推荐信息流、要求前沿 AI 模型公司提高透明度、规范深度伪造标识等。这些规则反映出监管重心正从平台内容治理扩展到 AI 生成内容的可追溯性与未成年人保护。对 AI 企业而言，合规成本上升，但也为行业建立了更清晰的边界，跨州运营的公司需要逐条对照各地要求调整产品设计。",
+      "snark": "法规年年上新，深度伪造倒是从不缺席。"
+    },
+    {
+      "id": 7,
+      "cat": "policy",
+      "title": "什么是蒸馏攻击？原理、规模与防御失效点解析",
+      "title_en": "What Is a Distillation Attack? How It Works and Defenses",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+      "time": "11小时前",
+      "published": "2027-01-01T12:28:34+00:00",
+      "summary": "蒸馏攻击是指未经许可复制 AI 模型能力的行为：攻击者向目标模型发送海量提示词，保存其返回的答案，再用这些数据训练一个竞争模型。文章梳理了这类攻击的工作机制、已报告的大规模攻击活动规模，以及现有防御手段在哪些环节失效。由于模型输出本身难以完全限制，蒸馏攻击在商业上直接威胁模型厂商的护城河，也涉及知识产权与使用条款的边界问题。防御思路包括输出水印、访问频率限制与异常查询检测，但均存在被绕过的可能。",
+      "snark": "问得多答得多，模型的能力就这么被“问”走了。"
+    }
+  ],
+  "stats": {
+    "total": 7,
+    "model_count": 1,
+    "strategy_count": 1,
+    "tool_count": 1,
+    "policy_count": 4
+  }
+}

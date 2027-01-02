@@ -1,0 +1,115 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:08:02.627408+08:00",
+  "highlight": "阿里通义千问发布语音模型全家桶，迷你麦克斯-H3被卡内基梅隆大学研究提升至64.9%，AI模型开始主动检查许可证。",
+  "fun": {
+    "lucky": "迷你麦克斯-H3",
+    "advice": "宜：接受来自学术界的免费性能提升\n忌：在许可证条款面前装傻",
+    "joke": "为什么AI模型从不违约？因为它每次读许可证都读到死循环。"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "cat": "policy",
+      "title": "Opus 5.5 突然开始严格检查许可证并拒绝违规使用",
+      "title_en": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "time": "1小时前",
+      "published": "2026-12-31T22:33:02+00:00",
+      "summary": "有开发者在 Hacker News 上反映，Anthropic 的 Opus 5.5 模型突然开始激进地检查许可证条款，并拒绝任何可能违反许可证的请求。例如该模型拒绝处理迷你麦克斯-H3，因为后者的许可证明确禁止在美国境内使用。该开发者表示，已经移除了所有可能导致这一行为的引导内容，包括 AGENTS.md 等配置文件，但模型仍然坚持执行许可证检查。这一现象引发了关于模型是否被内置了合规约束、以及这种约束是否会干扰正常开发流程的讨论。",
+      "snark": "模型比法务还敬业，程序员感动得想给它发工资。"
+    },
+    {
+      "id": 2,
+      "cat": "model",
+      "title": "AI 正在创造连专家都觉得奇怪的新数学",
+      "title_en": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "time": "4小时前",
+      "published": "2026-12-31T19:27:58+00:00",
+      "summary": "TechCrunch 报道称，AI 系统可能已经开始产生属于自己的原创想法，其中包括一种令数学专家都感到陌生的新型数学体系。文章指出，当前的 AI 模型不再只是复述和组合人类已有的数学知识，而是在探索一些人类研究者尚未涉足的形式化结构。这种“奇怪的新数学”虽然尚未被完全验证其价值，但已经引起了学术界的关注，因为如果 AI 能够自主提出新的数学框架，将可能改变数学研究的范式，也会带来如何验证和解释这些成果的新挑战。",
+      "snark": "数学家还没看懂，AI 已经把下一章写完了。"
+    },
+    {
+      "id": 3,
+      "cat": "strategy",
+      "title": "AI 坟场：一份持续更新的失败项目与初创公司名单",
+      "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "time": "5小时前",
+      "published": "2026-12-31T18:30:00+00:00",
+      "summary": "TechCrunch 整理了一份名为“AI 坟场”的持续更新名单，收录了那些已经关闭或未能达到预期的 AI 项目和初创公司。名单中包括苹果多次跳票的 Siri 人工智能功能，以及 OpenAI 那次混乱的“超级应用”发布。文章回顾了这些项目从高调亮相到最终失败或延期的时间线，试图总结 AI 行业在快速扩张中反复出现的模式：过度承诺、技术落地困难以及商业模式的脆弱性。这份名单也为观察 AI 行业的泡沫与真实进展提供了一个反向视角。",
+      "snark": "坟场名单比融资新闻更值得收藏，毕竟失败才是常态。"
+    },
+    {
+      "id": 4,
+      "cat": "model",
+      "title": "卡内基梅隆大学提出潜在空间编程，迷你麦克斯-H3 在物理智商测试上提升至 64.9%",
+      "title_en": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "time": "6小时前",
+      "published": "2026-12-31T17:58:14+00:00",
+      "summary": "卡内基梅隆大学的研究人员提出了一种名为“潜在空间编程”的无训练方法，让大语言模型直接编辑一个冻结的生成模型的潜在表示。该方法不需要重新训练生成模型，而是通过语言模型对潜在空间进行编程式操作来引导生成结果。作者报告称，在物理智商验证测试中，迷你麦克斯-H3 的得分从 39.8% 提升到了 64.9%。这一结果展示了在不改动模型权重的前提下，通过外部语言模型操控潜在空间来显著提升生成模型物理理解能力的可能性，为模型能力增强提供了一条低成本路径。",
+      "snark": "不训练、不改权重，只改潜空间，这波是给模型做微创手术。"
+    },
+    {
+      "id": 5,
+      "cat": "strategy",
+      "title": "2026 年最大的能源博弈：AI 数据中心与电网的角力",
+      "title_en": "2026’s biggest power play",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "time": "12小时前",
+      "published": "2026-12-31T12:00:00+00:00",
+      "summary": "The Verge 报道称，2026 年初 Meta 在路易斯安那州乡村新建的 AI 数据中心，预计每年耗电量将达到新奥尔良市用电量的三倍。当地公用事业公司 Entergy 原计划为这个耗资 270 亿美元的项目新建三座天然气发电厂以满足其能源需求。文章深入探讨了 AI 数据中心对当地电网、能源结构和社区带来的巨大压力，以及科技巨头、公用事业公司和监管机构之间围绕电力供应展开的博弈。这一案例被视为 AI 基础设施扩张与能源承载力之间矛盾的缩影。",
+      "snark": "数据中心一开，整个州的路灯都得闪三下。"
+    },
+    {
+      "id": 6,
+      "cat": "strategy",
+      "title": "2027 年的 AI 展望：从 2020 年走到今天，未来会怎样",
+      "title_en": "AI in 2027: What to Expect, and How We Got Here From 2020",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+      "time": "13小时前",
+      "published": "2026-12-31T10:33:17+00:00",
+      "summary": "MarkTechPost 发布了一篇关于 2027 年 AI 发展的展望文章，预测未来的 AI 智能体将能够持续工作更长时间、在同等质量下成本更低，但同时也需要更多的人工核查。文章回顾了从 2020 年到 2026 年 AI 行业的演变路径，梳理了 OpenAI、谷歌、Anthropic、Kimi、深度求索等主要参与者在此期间的关键动作，并对哪些 2027 年的预测值得信任、哪些可能只是炒作进行了分析。整体来看，文章强调智能体的可靠性和成本效率将成为下一阶段竞争的核心。",
+      "snark": "预测 2027 的文章写于 2026 年底，勇气可嘉。"
+    },
+    {
+      "id": 7,
+      "cat": "tool",
+      "title": "阿里巴巴通义千问发布 Qwen-Audio-4 实时、语音识别与语音合成模型",
+      "title_en": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+      "time": "15小时前",
+      "published": "2026-12-31T08:32:43+00:00",
+      "summary": "阿里巴巴通义千问团队发布了 Qwen-Audio-4 系列，包含三款托管语音模型。其中实时模型支持全双工对话，按活跃分钟计费，价格为每分钟 0.039 美元；语音识别模型覆盖 153 种语言；语音合成模型覆盖 138 种语言，并支持独立控制音色和风格。这组模型面向开发者提供开箱即用的语音交互能力，覆盖实时对话、多语言转写和个性化语音生成等场景，进一步丰富了通义千问在语音领域的产品矩阵。",
+      "snark": "每分钟三分九厘，连语音模型都开始卷性价比了。"
+    },
+    {
+      "id": 8,
+      "cat": "tool",
+      "title": "派早报：阿里巴巴推出通义千问系列新款模型等",
+      "title_en": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+      "source": "少数派",
+      "url": "https://sspai.com/post/121983",
+      "time": "23小时前",
+      "published": "2026-12-31T00:41:56+00:00",
+      "summary": "少数派“派早报”汇总了当日科技资讯，其中包括阿里巴巴推出通义千问系列新款模型的消息。此外还提到深度操作系统 27 正式版发布，以及 Pixel 系列手机将移除 AI 拍摄指导功能。这期早报以简讯形式覆盖了模型发布、操作系统更新和手机功能调整等多个方面，为读者提供了当日科技动态的快速概览。",
+      "snark": "早报一句话带过通义千问，阿里看了想加钱。"
+    }
+  ],
+  "stats": {
+    "total": 8,
+    "model_count": 2,
+    "strategy_count": 3,
+    "tool_count": 2,
+    "policy_count": 1
+  }
+}
